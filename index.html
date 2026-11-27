@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ey up! From Hello to Fluent · Anglès per a petits i joves a Sant Pere de Vilamajor</title>
+<meta name="description" content="Espai per a petits i joves on l’anglès es viu, no només s’aprèn. Grups de 3 a 6 alumnes a Sant Pere de Vilamajor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Fuzzy+Bubbles:wght@400;700&family=Montserrat:wght@400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rosa:#FFB5B5; --blau:#D7DAFF; --blau2:#C3C8FF; --taronja:#FFD691; --verd:#C5E6A8;
+  --fosc:#2E3158; --accent:#D9534F; --blanc:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Verdana,sans-serif;color:var(--fosc);background:var(--blanc);line-height:1.6;font-size:1.0625rem}
+h1,h2,h3{font-family:"Fuzzy Bubbles",Chewy,cursive;font-weight:700;line-height:1.2}
+section{padding:clamp(3rem,8vw,6rem) 1.5rem}
+.wrap{max-width:1000px;margin:0 auto}
+.c{text-align:center}
+:focus-visible{outline:3px solid var(--fosc);outline-offset:3px}
+
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:1.1rem;padding:.9rem 1.8rem;border-radius:999px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+
+/* Hero */
+.hero{background:var(--blau);padding-top:clamp(2.5rem,6vw,4.5rem)}
+.hero .sub{font-family:"Amatic SC",cursive;font-size:clamp(2rem,5vw,2.8rem);letter-spacing:.04em}
+.hero img{width:clamp(200px,38vw,320px);height:auto;display:block;margin:.5rem auto 1rem}
+.hero p.lead{font-family:"Fuzzy Bubbles",cursive;font-size:clamp(1.4rem,3.4vw,2rem);max-width:30ch;margin:0 auto 1.5rem}
+.tag{display:inline-block;background:var(--taronja);padding:.35rem 1.1rem;border-radius:999px;font-weight:700;margin-bottom:1.5rem}
+.hero .tel{display:block;margin-top:1.1rem;color:var(--fosc);font-weight:600;font-size:1.15rem}
+
+/* Frases */
+.quote{font-family:"Fuzzy Bubbles",cursive;font-size:clamp(1.5rem,3.6vw,2.2rem);max-width:24em;margin:0 auto}
+
+/* Pilars */
+.pillars{padding-top:0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.card{border-radius:28px 28px 28px 6px;padding:2rem 1.6rem}
+.card h3{font-size:1.8rem;margin-bottom:.6rem}
+.card.r{background:var(--rosa)} .card.v{background:var(--verd)} .card.t{background:var(--taronja)}
+
+.statement{background:var(--blau2)}
+.statement p{font-weight:700;font-size:clamp(1.2rem,2.8vw,1.6rem);max-width:30em;margin:0 auto}
+
+/* Galeria */
+.gallery{background:var(--verd)}
+.gallery h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:2rem}
+.tile{background:var(--blanc);border:2px dashed var(--fosc);border-radius:18px;display:grid;place-items:center;text-align:center;font-size:.9rem;padding:.5rem;aspect-ratio:1/1}
+.tile.big{aspect-ratio:16/9;max-width:640px;margin:0 auto 1rem}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:760px;margin:0 auto}
+@media(max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}}
+
+/* Contacte */
+.contact{background:var(--rosa)}
+.contact h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:.5rem}
+.contact p{margin-bottom:1.4rem}
+.contact .where{font-family:"Amatic SC",cursive;font-size:2rem;margin-top:1.6rem;margin-bottom:0}
+.contact a.link{color:var(--fosc);font-weight:700}
+.social{margin-top:3rem}
+
+footer{background:var(--fosc);color:#fff;text-align:center;padding:2rem 1.5rem}
+footer .sig{font-family:Sacramento,cursive;font-size:2rem}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<section class="hero c">
+  <div class="wrap">
+    <p class="sub">From hello to fluent</p>
+    <img src="logo.png" alt="Ey up!" width="597" height="508">
+    <p class="lead">Espai per petits i joves a on l’anglès es viu, no només s’aprèn.</p>
+    <span class="tag">Inscripcions obertes</span><br>
+    <a class="btn" href="https://wa.me/34611002210">Escriu-nos per WhatsApp</a>
+    <a class="tel" href="tel:+34611002210">611 00 22 10</a>
+  </div>
+</section>
+
+<section class="c">
+  <div class="wrap"><p class="quote">Creiem que nens i nenes aprenen millor quan estan implicats, curiosos i gaudint del que fan.</p></div>
+</section>
+
+<section class="pillars">
+  <div class="wrap grid3">
+    <article class="card r"><h3>Joc</h3><p>Aprenem fent, experimentant i divertint-nos.</p></article>
+    <article class="card v"><h3>Música</h3><p>La música ens ajuda a escoltar, recordar i expressar-nos.</p></article>
+    <!-- PROVISIONAL: text d’Immersió pendent de la Sheila -->
+    <article class="card t"><h3>Immersió</h3><p>Un toc britànic a cada classe, perquè l’anglès es visqui de veritat.</p></article>
+  </div>
+</section>
+
+<section class="statement c">
+  <div class="wrap"><p>Creem situacions on l’anglès passa de ser una llengua que estudies a una llengua que utilitzes.</p></div>
+</section>
+
+<section class="gallery c">
+  <div class="wrap">
+    <h2>Una finestreta al nostre espai:</h2>
+    <!-- Substituir cada .tile per <img src="fotos/nom.jpg" alt="..."> (materials i manualitats, sense nens identificables) -->
+    <div class="tile big">Foto de materials o manualitats</div>
+    <div class="tiles">
+      <div class="tile">Foto</div><div class="tile">Foto</div><div class="tile">Foto</div><div class="tile">Foto</div>
+      <div class="tile">Foto</div><div class="tile">Foto</div><div class="tile">Foto</div><div class="tile">Foto</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact c">
+  <div class="wrap">
+    <h2>Parlem?</h2>
+    <p>Expliqueu-nos què necessiten o què els interessa als vostres fills i filles, i ens coneixem.</p>
+    <a class="btn" href="https://wa.me/34611002210">Escriu-nos per WhatsApp</a>
+    <p class="where">Sant Pere de Vilamajor</p>
+    <div class="social">
+      <h2>Follow the fun!</h2>
+      <!-- PENDENT: posar l’URL d’Instagram -->
+      <a class="link" href="#" id="ig">Instagram</a>
+      <p style="margin:1rem 0 0"><a class="link" href="#" id="mail"></a></p>
+    </div>
+  </div>
+</section>
+
+<footer><p class="sig">Sheila · Ey up! From Hello to Fluent</p></footer>
+
+<script>
+  // El correu no s’escriu en text pla a l’HTML per evitar robots d’spam
+  var u="contact.eyup",d="gmail.com",m=document.getElementById("mail");
+  m.href="mailto:"+u+"@"+d;m.textContent=u+"@"+d;
+</script>
+</body>
+</html>
