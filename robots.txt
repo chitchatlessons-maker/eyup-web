@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /avis-legal/
+Sitemap: https://www.eyup.es/sitemap.xml
