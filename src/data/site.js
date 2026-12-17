@@ -72,7 +72,7 @@ export const PHOTOS = {
   ],
   teens: [
     ph('aula-verbs-frases', 'Adolescents relacionant verbs amb frases en anglès sobre la taula', 'Adolescentes relacionando verbos con frases en inglés sobre la mesa', 'Teenagers matching verbs to English sentences on the table'),
-    ph('aula-verbs-irregulars', 'Targetes de verbs irregulars en anglès', 'Tarjetas de verbos irregulares en inglés', 'English irregular verb cards'),
+    ph('aula-cluedo', 'Mans amb cartes d\'un joc de detectius en anglès', 'Manos con cartas de un juego de detectives en inglés', 'Hands holding cards from a detective game in English'),
     ph('aula-joc-estrategia', 'Joc d\'estratègia de taula a punt per jugar en anglès', 'Juego de estrategia de mesa listo para jugar en inglés', 'A strategy board game set up to play in English'),
   ],
   camps: [
