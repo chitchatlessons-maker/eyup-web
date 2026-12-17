@@ -167,7 +167,7 @@ export const T = {
           { id: 'estiu', img: 'summer', h: "Summer camp (casal d'estiu)", p: "Per jugar, crear i parlar anglès quan s'acaba el curs, amb jocs d'aigua per refrescar-nos." },
           { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curs fem un taller de Halloween, amb jocs i manualitats de temporada.' },
         ],
-        datesNote: 'Dates, edats i places: [PENDENT: dates del pròxim casal]. Escriviu-nos i us avisem.',
+        datesNote: 'Anirem anunciant les dates de cada casal a mesura que s\'acostin. Escriviu-nos i us avisarem quan s\'obrin les places.',
       },
       about: {
         title: "Qui soc: Sheila, professora d'anglès a Vilamajor | Ey up!",
@@ -318,7 +318,7 @@ export const T = {
           { id: 'verano', img: 'summer', h: 'Summer camp (casal de verano)', p: 'Para jugar, crear y hablar inglés cuando termina el curso, con juegos de agua para refrescarnos.' },
           { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curso hacemos un taller de Halloween, con juegos y manualidades de temporada.' },
         ],
-        datesNote: 'Fechas, edades y plazas: [PENDENT: fechas del próximo casal]. Escríbenos y te avisamos.',
+        datesNote: 'Iremos anunciando las fechas de cada casal a medida que se acerquen. Escríbenos y te avisaremos cuando se abran las plazas.',
       },
       about: {
         title: 'Quién soy: Sheila, profesora de inglés en Vilamajor | Ey up!',
@@ -469,7 +469,7 @@ export const T = {
           { id: 'summer', img: 'summer', h: 'Summer camp', p: 'To play, make things and speak English when the school year ends, with water games to cool off.' },
           { id: 'halloween', img: 'halloween', h: 'Halloween workshop', p: 'Every year we run a Halloween workshop, with games and seasonal crafts.' },
         ],
-        datesNote: 'Dates, ages and places: [PENDENT: next camp dates]. Message us and we will let you know.',
+        datesNote: "We'll announce the dates of each camp as they get closer. Message us and we'll let you know when places open.",
       },
       about: {
         title: 'About me: Sheila, English teacher in Vilamajor | Ey up!',
