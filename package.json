@@ -1,0 +1,21 @@
+{
+  "name": "eyup-web",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chitchatlessons-maker/eyup-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chitchatlessons-maker/eyup-web/issues"
+  },
+  "homepage": "https://github.com/chitchatlessons-maker/eyup-web#readme",
+  "dependencies": {
+    "astro": "^5.18.2"
+  },
+  "private": true,
+  "type": "module"
+}

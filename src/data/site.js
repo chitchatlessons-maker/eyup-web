@@ -1,0 +1,514 @@
+// Dades i textos de la web en els tres idiomes.
+// Per canviar un text, busca'l aquí: totes les pàgines es generen a partir d'aquest fitxer.
+
+export const SITE = 'https://www.eyup.es';
+export const PHONE = '+34611002210';
+export const PHONE_TXT = '611 002 210';
+export const EMAIL = 'contact.eyup@gmail.com';
+export const BRAND = 'Ey up! From Hello to Fluent';
+export const LANGS = ['ca', 'es', 'en'];
+
+export const ROUTES = {
+  ca: { home: '/', babies: '/babies-toddlers.html', kids: '/infants.html', teens: '/adolescents.html', camps: '/casals-i-tallers.html', about: '/qui-soc.html', legal: '/avis-legal.html', privacy: '/privacitat.html' },
+  es: { home: '/es/', babies: '/es/bebes.html', kids: '/es/ninos.html', teens: '/es/adolescentes.html', camps: '/es/casales-y-talleres.html', about: '/es/quien-soy.html', legal: '/es/aviso-legal.html', privacy: '/es/privacidad.html' },
+  en: { home: '/en/', babies: '/en/babies-toddlers.html', kids: '/en/kids.html', teens: '/en/teens.html', camps: '/en/camps-and-workshops.html', about: '/en/about.html', legal: '/en/legal-notice.html', privacy: '/en/privacy.html' },
+};
+
+export const NOINDEX = ['legal', 'privacy'];
+
+export const TOWNS = ['Sant Pere de Vilamajor', 'Sant Antoni de Vilamajor', 'Cardedeu', 'Llinars del Vallès', 'Santa Maria de Palautordera', 'Sant Esteve de Palautordera', 'Cànoves i Samalús'];
+
+// Personatges: un per etapa, amb el color de la seva targeta.
+export const CHARS = {
+  eggy: { img: '/img/eggy.webp', w: 383, h: 480, color: 'r', tag: 'Eggy is tall, curious and always the first to put a hand up.' },
+  minty: { img: '/img/minty.webp', w: 411, h: 480, color: 'v', tag: 'Minty is calm and cool, and always has a song ready.' },
+  spud: { img: '/img/spud.webp', w: 480, h: 357, color: 't', tag: 'Spud is big-hearted, a little clumsy and always ready for a laugh.' },
+  berry: { img: '/img/berry.webp', w: 480, h: 459, color: 'b', tag: 'Berry is small and quick, and never says no to a game.' },
+};
+
+export const IMG = {
+  postbox: { src: '/img/bustia-contacte.webp' },
+  music: { src: '/img/cancons-i-musica.webp' },
+  talk: { src: '/img/dues-persones-conversant.webp' },
+  listen: { src: '/img/escolta-audio.webp' },
+  cards: { src: '/img/jocs-cartes.webp' },
+  reading: { src: '/img/lectura-bus.webp' },
+  notebook: { src: '/img/llibreta-homework.webp' },
+  board: { src: '/img/un-joc-taula.webp' },
+};
+
+// Ressenyes reals aportades per la Sheila. No es marquen com a dades estructurades.
+export const REVIEWS = [
+  { name: 'Anna', lang: 'ca', text: "La meva filla va començar classes d'anglès a Ey Up! al setembre i he comprovat com evoluciona a nivell de vocabulari, pronunciació, comprensió i expressió oral. M'explica que a les classes juguen a diferents jocs mentre parlen anglès i que les classes són divertides. Com que són classes reduïdes, la mestra pot estar per l'alumnat. Cada setmana hi ha un parell de fitxes de deures i un llibre senzill que han de llegir, sempre programat per la Sheila i d'acord amb l'edat i el nivell. La veritat és que estem molt contents a casa amb la seva millora!" },
+  { name: 'Judith', lang: 'es', text: 'Excelente profesora. Clases amenas y dinámicas. Mi hijo de 13 años va encantado a sus clases, se nota que tiene vocación. Prepara muy bien cada sesión. Totalmente recomendable.' },
+  { name: 'Shiba', lang: 'ca', text: "La nostra experiència amb la Sheila és fantàstica: la meva filla hi va molt contenta i està aprenent molt. Penso que posa una quantitat de deures adequada, i el fet de fer-li llegir contes en anglès l'està ajudant molt! Nosaltres la recomanem!" },
+  { name: 'Luisa', lang: 'es', text: 'Mi hijo no quería ir a academias, se aburría, se inventaba excusas para no asistir el día que tocaba; en cambio, con Sheila está contento, motivado y hace sus "homeworks" con interés. 100% recomiendo su academia.' },
+];
+
+const WA_MSG = {
+  ca: "Hola Sheila! M'agradaria informació sobre les classes d'Ey up!",
+  es: 'Hola Sheila! Me gustaría información sobre las clases de Ey up!',
+  en: "Hi Sheila! I'd like some information about the classes at Ey up!",
+};
+export const wa = (lang) => `https://wa.me/34611002210?text=${encodeURIComponent(WA_MSG[lang])}`;
+
+export const T = {
+  ca: {
+    langName: 'Català', skip: 'Salta al contingut', menu: 'Principal', langNav: 'Idioma',
+    nav: { home: 'Inici', babies: 'Babies & toddlers', kids: 'Infants', teens: 'Adolescents', camps: 'Casals i tallers', about: 'Qui soc' },
+    waBtn: 'Escriviu-nos per WhatsApp', waShort: 'Escriviu-nos', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
+    footerLegal: 'Avís legal', footerPrivacy: 'Privacitat',
+    otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes.',
+    contactTitle: 'Parlem?', contactText: "Expliqueu-me l'edat i el nivell del vostre fill o filla i us dic quin grup hi pot encaixar. Els horaris i les quotes els parlem en privat.",
+    where: 'Sant Pere de Vilamajor',
+    charAlt: (n) => `${n}, personatge d'Ey up!`,
+    pages: {
+      home: {
+        title: "Classes d'anglès a Sant Pere de Vilamajor | Ey up!",
+        desc: "Classes d'anglès en grups de 3 a 6 alumnes a Sant Pere de Vilamajor, des d'1 any fins a l'adolescència. Jocs, cançons, contes i un toc britànic. Escriviu-nos.",
+        h1: "Classes d'anglès per a infants i joves a Sant Pere de Vilamajor",
+        lead: "Un espai on l'anglès es viu des d'1 any fins a l'adolescència, en grups petits i sense pressió.",
+        quote: 'Creiem que els nens, les nenes i els joves aprenen millor quan estan implicats, curiosos i gaudint del que fan, sense pressió.',
+        stagesTitle: 'Qui ve a classe?',
+        towns: 'Venen famílies de Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera i Cànoves i Samalús.',
+        whyTitle: 'Per què Ey up!',
+        why: [
+          "Vaig viure **8 anys a Anglaterra**, on van néixer els meus fills. L'anglès no el conec només dels llibres: l'he viscut a casa, a l'escola i al carrer.",
+          "Porto a classe **les cançons, els contes i les tradicions** que vaig viure allà. Com a mare, sé com n'és d'important que un infant se senti a gust abans de llançar-se a parlar.",
+          "Amb **grups petits** conec cada alumne: sé què li agrada i què li costa, i preparo activitats pensades per a la seva edat.",
+        ],
+        whyLink: 'Coneix la Sheila',
+        howTitle: 'Com treballem',
+        how: [
+          { img: 'cards', alt: '', h: 'Jocs i manualitats', p: "Aprenem jugant, creant i experimentant per entendre l'anglès en situacions reals i properes." },
+          { img: 'reading', alt: '', h: 'Cançons i lectura', p: 'La música i les històries ajuden a escoltar, recordar i expressar-se amb naturalitat.' },
+          { img: 'notebook', alt: '', h: 'Homework segons edat', p: "Propostes i lectura a casa adaptades a cada etapa per mantenir el contacte amb l'idioma sense pressió." },
+        ],
+        stepsTitle: 'Com començar',
+        steps: [
+          { h: 'Escriviu-nos', p: "Per WhatsApp o correu, amb l'edat del vostre fill o filla." },
+          { h: 'Trobem el grup', p: 'Mirem quin grup encaixa per edat, nivell i disponibilitat.' },
+          { h: 'Primera classe', p: 'Cada setmana, el mateix dia i a la mateixa hora, de setembre a juny.' },
+        ],
+        gangTitle: 'Coneix la colla',
+        gangText: "L'Eggy, la Minty, l'Spud i la Berry ens acompanyen a classe. Cadascun té la seva manera de ser, com els nostres alumnes.",
+        campsTitle: 'Casals i tallers',
+        campsText: "Nadal, Easter, summer camp i Halloween: durant l'any també compartim estones d'anglès, jocs i creativitat.",
+        campsLink: 'Veure casals i tallers',
+        faqTitle: 'Preguntes freqüents',
+        faq: [
+          ['Des de quina edat?', "Des d'1 any fins a l'adolescència. Els grups són de la mateixa edat i d'un nivell similar."],
+          ['Quants alumnes hi ha per grup?', "De 3 a 6 alumnes a partir de 3 anys. A Babies & toddlers, de 3 a 4 nadons, cadascun acompanyat del seu adult."],
+          ['Quant duren les sessions?', "Babies & toddlers: 45 minuts setmanals. Infants (des d'I3): 1 hora setmanal. Adolescents: generalment 1 hora i mitja."],
+          ['Quan és el curs i com es paga?', 'De setembre a juny, segons el calendari escolar, amb horari fix setmanal. El pagament és mensual o trimestral per avançat.'],
+          ['Com puc saber horaris, places i quotes?', `Escriviu-nos per WhatsApp al 611 002 210 o a ${'contact.eyup@gmail.com'}. Busquem junts l'horari que us va bé i us expliquem les quotes.`],
+          ['I si algun dia no pot venir?', "Les sessions a les quals l'alumne no pugui assistir no són recuperables ni reemborsables."],
+          ['Per a qui no és Ey up!?', "Si busqueu un aprenentatge centrat a memoritzar regles i omplir fitxes, només aprovar exàmens o classes soltes sense continuïtat, probablement no som el que busqueu."],
+        ],
+      },
+      babies: {
+        title: "Anglès per a nadons d'1 a 2 anys a Vilamajor | Ey up!",
+        desc: "Anglès per a nadons d'1 a 2 anys a Sant Pere de Vilamajor: cançons amb gestos, contes i activitats tàctils. 45 minuts amb el seu adult, grups de 3 a 4.",
+        h1: "Anglès per a nadons d'1 a 2 anys, amb cançons i contes",
+        lead: "Descobrir l'anglès jugant, amb melodies, imatges i el seu adult al costat.",
+        cta: 'Consulteu disponibilitat', char: 'eggy',
+        cards: [
+          { img: 'cards', h: 'Activitats tàctils', p: 'Objectes de textures i formes diferents per descobrir paraules en anglès.' },
+          { img: 'music', h: 'Cançons amb gestos', p: 'Melodies senzilles i ritmes per escoltar i moure’s junts.' },
+          { img: 'reading', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
+        ],
+        facts: ['45 minuts setmanals', 'De 3 a 4 nadons de la mateixa edat', 'Cada nadó amb el seu adult', 'Horari fix de setembre a juny'],
+      },
+      kids: {
+        title: "Classes d'anglès per a nens a Vilamajor (des de 3 anys) | Ey up!",
+        desc: "Classes d'anglès per a infants des de 3 anys a Sant Pere de Vilamajor: manualitats, jocs, cançons i lectura en grups de 3 a 6 alumnes. Escriviu-nos.",
+        h1: "Classes d'anglès per a infants: manualitats, jocs i cançons",
+        lead: "A partir d'Infantil I3 (3 anys), perquè estimin l'anglès sense pressió.",
+        cta: 'Busquem grup per al vostre fill', char: 'minty',
+        cards: [
+          { img: 'board', h: 'Manualitats i jocs', p: 'Viure el vocabulari en situacions properes i divertides.' },
+          { img: 'music', h: 'Cançons i lectura', p: 'Escoltar, cantar i descobrir històries junts.' },
+          { img: 'notebook', h: 'Homework segons edat', p: "Un parell de fitxes i un llibre senzill cada setmana, segons l'edat i el nivell." },
+        ],
+        facts: ['1 hora setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Des d’Infantil I3 (3 anys)', 'Horari fix de setembre a juny'],
+      },
+      teens: {
+        title: 'Anglès per a adolescents a Sant Pere de Vilamajor | Ey up!',
+        desc: 'Anglès per a adolescents a Sant Pere de Vilamajor: conversa, jocs de taula, gramàtica, listening i writing en grups de 3 a 6. Parlem de grups i horaris.',
+        h1: 'Anglès per a adolescents: conversa, jocs de taula i gramàtica',
+        lead: 'Més conversa i pràctica real, amb un toc britànic i sense pressió.',
+        cta: 'Parlem de grups i horaris', char: 'spud',
+        cards: [
+          { img: 'talk', h: 'Conversa', p: 'Parlar en anglès amb naturalitat per guanyar soltesa i confiança.' },
+          { img: 'board', h: 'Jocs de taula', p: 'Dinàmiques en grup per pensar i comunicar-se jugant.' },
+          { img: 'listen', h: 'Gramàtica, listening i writing', p: "Consolidem l'estructura de l'idioma, amb lectura i homework segons l'edat." },
+        ],
+        facts: ['Generalment 1 hora i mitja setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Horari fix de setembre a juny'],
+      },
+      camps: {
+        title: "Casals i tallers d'anglès a Sant Pere de Vilamajor | Ey up!",
+        desc: "Casals i tallers d'anglès a Sant Pere de Vilamajor: Nadal, Easter, summer camp i Halloween, amb jocs, cançons i manualitats. Consulteu dates i places.",
+        h1: "Casals i tallers d'anglès durant tot l'any",
+        lead: "Uns dies per viure l'anglès jugant, tant si ja veniu a classe com si encara no. Anem publicant les dates quan es concreten.",
+        cta: 'Pregunteu dates i places', char: 'berry',
+        items: [
+          { id: 'nadal', img: 'postbox', h: 'Casal de Nadal', p: 'Uns dies d’anglès durant les vacances de Nadal, amb cançons, jocs i manualitats de temporada, com fer postals de Nadal.' },
+          { id: 'easter', img: 'cards', h: "Taller d'Easter (Setmana Santa)", p: "Celebrem l'Easter a l'anglesa, amb jocs, manualitats i, és clar, la seva Easter egg hunt." },
+          { id: 'estiu', img: 'board', h: "Summer camp (casal d'estiu)", p: "Per jugar, crear i parlar anglès quan s'acaba el curs, amb jocs d'aigua per refrescar-nos." },
+          { id: 'halloween', img: 'reading', h: 'Taller de Halloween', p: 'Cada curs fem un taller de Halloween, amb jocs i manualitats de temporada.' },
+        ],
+        datesNote: 'Dates, edats i places: [PENDENT: dates del pròxim casal]. Escriviu-nos i us avisem.',
+      },
+      about: {
+        title: "Qui soc: Sheila, professora d'anglès a Vilamajor | Ey up!",
+        desc: "Soc la Sheila, d'Ey up!: vaig viure 8 anys a Anglaterra i porto a classe les cançons, els contes i les tradicions que hi vaig viure amb els meus fills.",
+        h1: 'Hola! Soc la Sheila',
+        lead: "Faig classes d'anglès a Sant Pere de Vilamajor perquè els infants el visquin i en gaudeixin.",
+        body: [
+          "Vaig viure **8 anys a Anglaterra**, on van néixer els meus fills. L'anglès no el conec només dels llibres: l'he viscut a casa, a l'escola i al carrer.",
+          "M'apassiona la llengua, soc creativa i sempre he estat envoltada de jocs i infants. M'encanta veure com evolucionen, des del primer \"Hello!\" fins que s'atreveixen a parlar.",
+          "Com a mare, sé com n'és d'important que un infant se senti a gust i segur abans de llançar-se a parlar. Per això treballo en **grups de 3 a 6 alumnes**, on conec cada alumne i sé què li agrada i què li costa.",
+          "Porto a classe **les cançons, els contes i les tradicions** que vaig viure allà, i preparo activitats i manualitats pensades per a l'edat i els interessos de cada grup.",
+        ],
+        notForTitle: 'Potser no som per a vosaltres si…',
+        notFor: [
+          'Busqueu un aprenentatge tradicional, centrat a memoritzar regles.',
+          "Per a vosaltres, aprendre anglès és només aprovar exàmens.",
+          'Busqueu classes aïllades, sense continuïtat durant el curs.',
+          'Voleu que omplin fitxes, però no que es llancin a parlar.',
+        ],
+      },
+      legal: {
+        title: 'Avís legal | Ey up!', desc: "Avís legal del web d'Ey up! From Hello to Fluent.", h1: 'Avís legal',
+        draft: "Esborrany pendent de revisió per un professional abans de publicar.",
+        sections: [
+          ['Titular del web', `Nom: [PENDENT: nom i cognoms o raó social]. NIF: [PENDENT]. Domicili: [PENDENT: domicili que indiqui el gestor]. Correu: contact.eyup@gmail.com. Telèfon: 611 002 210.`],
+          ['Activitat', "Classes d'anglès per a infants i joves a Sant Pere de Vilamajor i rodalia."],
+          ['Condicions d’ús', 'Aquest web és informatiu. Qui el visita es compromet a fer-ne un ús correcte i d’acord amb la llei.'],
+          ['Propietat intel·lectual', "Els textos, les il·lustracions, els personatges (Eggy, Minty, Spud i Berry) i el logotip són d'Ey up! From Hello to Fluent. No se'n permet la reproducció sense autorització."],
+          ['Enllaços externs', 'Els botons de WhatsApp porten a un servei extern (WhatsApp), amb les seves pròpies condicions.'],
+          ['Legislació', 'Aquest avís es regeix per la legislació espanyola (Llei 34/2002, LSSI).'],
+        ],
+      },
+      privacy: {
+        title: 'Política de privacitat | Ey up!', desc: "Política de privacitat del web d'Ey up! From Hello to Fluent.", h1: 'Política de privacitat',
+        draft: "Esborrany pendent de revisió per un professional abans de publicar.",
+        sections: [
+          ['Responsable', 'Ey up! From Hello to Fluent. Titular: [PENDENT: nom i NIF]. Correu: contact.eyup@gmail.com.'],
+          ['Quines dades tractem', 'Aquest web no té formularis ni recull dades. Si ens escriviu per WhatsApp, correu o telèfon, tractarem les dades que ens doneu (nom, telèfon, correu i edat de l’alumne) només per respondre-us i, si us inscriviu, per gestionar les classes.'],
+          ['Base legal', 'El vostre consentiment en contactar-nos i, si us inscriviu, la relació de prestació del servei.'],
+          ['Conservació', 'Mentre duri la relació i, després, el temps que exigeixi la llei.'],
+          ['Destinataris', 'No cedim les dades a ningú, tret d’obligació legal. WhatsApp i Gmail són serveis externs amb les seves pròpies polítiques.'],
+          ['Drets', "Podeu demanar l'accés, la rectificació, la supressió, la limitació, l'oposició i la portabilitat escrivint a contact.eyup@gmail.com. També podeu reclamar a l'Autoritat Catalana de Protecció de Dades o a l'Agència Espanyola de Protecció de Dades."],
+          ['Galetes', 'Aquest web no fa servir galetes ni eines d’analítica, i les tipografies són al mateix servidor.'],
+        ],
+      },
+    },
+  },
+
+  es: {
+    langName: 'Castellano', skip: 'Saltar al contenido', menu: 'Principal', langNav: 'Idioma',
+    nav: { home: 'Inicio', babies: 'Bebés', kids: 'Niños', teens: 'Adolescentes', camps: 'Casales y talleres', about: 'Quién soy' },
+    waBtn: 'Escríbenos por WhatsApp', waShort: 'Escríbenos', waAria: 'Escríbenos por WhatsApp', callAria: 'Llama al',
+    footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad',
+    otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos.',
+    contactTitle: '¿Hablamos?', contactText: 'Cuéntame la edad y el nivel de tu hijo o hija y te digo qué grupo puede encajar. Los horarios y las cuotas los hablamos en privado.',
+    where: 'Sant Pere de Vilamajor',
+    charAlt: (n) => `${n}, personaje de Ey up!`,
+    pages: {
+      home: {
+        title: 'Clases de inglés en Sant Pere de Vilamajor | Ey up!',
+        desc: 'Clases de inglés en grupos de 3 a 6 alumnos en Sant Pere de Vilamajor, desde 1 año hasta la adolescencia. Juegos, canciones, cuentos y un toque británico.',
+        h1: 'Clases de inglés para niños y jóvenes en Sant Pere de Vilamajor',
+        lead: 'Un espacio donde el inglés se vive desde 1 año hasta la adolescencia, en grupos pequeños y sin presión.',
+        quote: 'Creemos que niños, niñas y jóvenes aprenden mejor cuando están implicados, curiosos y disfrutando de lo que hacen, sin presión.',
+        stagesTitle: '¿Quién viene a clase?',
+        towns: 'Vienen familias de Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera y Cànoves i Samalús.',
+        whyTitle: '¿Por qué Ey up!?',
+        why: [
+          'Viví **8 años en Inglaterra**, donde nacieron mis hijos. El inglés no lo conozco solo de los libros: lo he vivido en casa, en el colegio y en la calle.',
+          'Llevo a clase **las canciones, los cuentos y las tradiciones** que viví allí. Como madre, sé lo importante que es que un niño se sienta a gusto antes de lanzarse a hablar.',
+          'Con **grupos pequeños** conozco a cada alumno: sé qué le gusta y qué le cuesta, y preparo actividades pensadas para su edad.',
+        ],
+        whyLink: 'Conoce a Sheila',
+        howTitle: 'Cómo trabajamos',
+        how: [
+          { img: 'cards', h: 'Juegos y manualidades', p: 'Aprendemos jugando, creando y experimentando para entender el inglés en situaciones reales y cercanas.' },
+          { img: 'reading', h: 'Canciones y lectura', p: 'La música y las historias ayudan a escuchar, recordar y expresarse con naturalidad.' },
+          { img: 'notebook', h: 'Homework según la edad', p: 'Propuestas y lectura en casa adaptadas a cada etapa para mantener el contacto con el idioma sin presión.' },
+        ],
+        stepsTitle: 'Cómo empezar',
+        steps: [
+          { h: 'Escríbenos', p: 'Por WhatsApp o correo, con la edad de tu hijo o hija.' },
+          { h: 'Buscamos el grupo', p: 'Vemos qué grupo encaja por edad, nivel y disponibilidad.' },
+          { h: 'Primera clase', p: 'Cada semana, el mismo día y a la misma hora, de septiembre a junio.' },
+        ],
+        gangTitle: 'Conoce a la pandilla',
+        gangText: 'Eggy, Minty, Spud y Berry nos acompañan en clase. Cada uno tiene su manera de ser, como nuestros alumnos.',
+        campsTitle: 'Casales y talleres',
+        campsText: 'Navidad, Easter, summer camp y Halloween: durante el año también compartimos ratos de inglés, juegos y creatividad.',
+        campsLink: 'Ver casales y talleres',
+        faqTitle: 'Preguntas frecuentes',
+        faq: [
+          ['¿Desde qué edad?', 'Desde 1 año hasta la adolescencia. Los grupos son de la misma edad y de un nivel similar.'],
+          ['¿Cuántos alumnos hay por grupo?', 'De 3 a 6 alumnos a partir de 3 años. En Bebés, de 3 a 4, cada uno acompañado de su adulto.'],
+          ['¿Cuánto duran las sesiones?', 'Bebés: 45 minutos semanales. Niños (desde I3): 1 hora semanal. Adolescentes: generalmente 1 hora y media.'],
+          ['¿Cuándo es el curso y cómo se paga?', 'De septiembre a junio, según el calendario escolar, con horario fijo semanal. El pago es mensual o trimestral por adelantado.'],
+          ['¿Cómo sé horarios, plazas y cuotas?', 'Escríbenos por WhatsApp al 611 002 210 o a contact.eyup@gmail.com. Buscamos juntos el horario que os va bien y os explicamos las cuotas.'],
+          ['¿Y si algún día no puede venir?', 'Las sesiones a las que el alumno no pueda asistir no son recuperables ni reembolsables.'],
+          ['¿Para quién no es Ey up!?', 'Si buscáis un aprendizaje centrado en memorizar reglas y rellenar fichas, solo aprobar exámenes o clases sueltas sin continuidad, probablemente no somos lo que buscáis.'],
+        ],
+      },
+      babies: {
+        title: 'Inglés para bebés de 1 a 2 años en Vilamajor | Ey up!',
+        desc: 'Inglés para bebés de 1 a 2 años en Sant Pere de Vilamajor: canciones con gestos, cuentos y actividades táctiles. 45 minutos con su adulto, grupos de 3 a 4.',
+        h1: 'Inglés para bebés de 1 a 2 años, con canciones y cuentos',
+        lead: 'Descubrir el inglés jugando, con melodías, imágenes y su adulto al lado.',
+        cta: 'Consulta disponibilidad', char: 'eggy',
+        cards: [
+          { img: 'cards', h: 'Actividades táctiles', p: 'Objetos de texturas y formas diferentes para descubrir palabras en inglés.' },
+          { img: 'music', h: 'Canciones con gestos', p: 'Melodías sencillas y ritmos para escuchar y moverse juntos.' },
+          { img: 'reading', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
+        ],
+        facts: ['45 minutos semanales', 'De 3 a 4 bebés de la misma edad', 'Cada bebé con su adulto', 'Horario fijo de septiembre a junio'],
+      },
+      kids: {
+        title: 'Clases de inglés para niños en Vilamajor (desde 3 años) | Ey up!',
+        desc: 'Clases de inglés para niños desde 3 años en Sant Pere de Vilamajor: manualidades, juegos, canciones y lectura en grupos de 3 a 6 alumnos. Escríbenos.',
+        h1: 'Clases de inglés para niños: manualidades, juegos y canciones',
+        lead: 'A partir de Infantil I3 (3 años), para que disfruten del inglés sin presión.',
+        cta: 'Buscamos grupo para tu hijo', char: 'minty',
+        cards: [
+          { img: 'board', h: 'Manualidades y juegos', p: 'Vivir el vocabulario en situaciones cercanas y divertidas.' },
+          { img: 'music', h: 'Canciones y lectura', p: 'Escuchar, cantar y descubrir historias juntos.' },
+          { img: 'notebook', h: 'Homework según la edad', p: 'Un par de fichas y un libro sencillo cada semana, según la edad y el nivel.' },
+        ],
+        facts: ['1 hora semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Desde Infantil I3 (3 años)', 'Horario fijo de septiembre a junio'],
+      },
+      teens: {
+        title: 'Inglés para adolescentes en Sant Pere de Vilamajor | Ey up!',
+        desc: 'Inglés para adolescentes en Sant Pere de Vilamajor: conversación, juegos de mesa, gramática, listening y writing en grupos de 3 a 6. Hablemos de horarios.',
+        h1: 'Inglés para adolescentes: conversación, juegos de mesa y gramática',
+        lead: 'Más conversación y práctica real, con un toque británico y sin presión.',
+        cta: 'Hablemos de grupos y horarios', char: 'spud',
+        cards: [
+          { img: 'talk', h: 'Conversación', p: 'Hablar en inglés con naturalidad para ganar soltura y confianza.' },
+          { img: 'board', h: 'Juegos de mesa', p: 'Dinámicas en grupo para pensar y comunicarse jugando.' },
+          { img: 'listen', h: 'Gramática, listening y writing', p: 'Consolidamos la estructura del idioma, con lectura y homework según la edad.' },
+        ],
+        facts: ['Generalmente 1 hora y media semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Horario fijo de septiembre a junio'],
+      },
+      camps: {
+        title: 'Casales y talleres de inglés en Sant Pere de Vilamajor | Ey up!',
+        desc: 'Casales y talleres de inglés en Sant Pere de Vilamajor: Navidad, Easter, summer camp y Halloween, con juegos, canciones y manualidades. Pregunta fechas.',
+        h1: 'Casales y talleres de inglés durante todo el año',
+        lead: 'Unos días para vivir el inglés jugando, tanto si ya venís a clase como si todavía no. Publicamos las fechas cuando se concretan.',
+        cta: 'Pregunta fechas y plazas', char: 'berry',
+        items: [
+          { id: 'navidad', img: 'postbox', h: 'Casal de Navidad', p: 'Unos días de inglés durante las vacaciones de Navidad, con canciones, juegos y manualidades de temporada, como hacer postales navideñas.' },
+          { id: 'easter', img: 'cards', h: 'Taller de Easter (Semana Santa)', p: 'Celebramos la Easter a la inglesa, con juegos, manualidades y, por supuesto, su Easter egg hunt.' },
+          { id: 'verano', img: 'board', h: 'Summer camp (casal de verano)', p: 'Para jugar, crear y hablar inglés cuando termina el curso, con juegos de agua para refrescarnos.' },
+          { id: 'halloween', img: 'reading', h: 'Taller de Halloween', p: 'Cada curso hacemos un taller de Halloween, con juegos y manualidades de temporada.' },
+        ],
+        datesNote: 'Fechas, edades y plazas: [PENDENT: fechas del próximo casal]. Escríbenos y te avisamos.',
+      },
+      about: {
+        title: 'Quién soy: Sheila, profesora de inglés en Vilamajor | Ey up!',
+        desc: 'Soy Sheila, de Ey up!: viví 8 años en Inglaterra y llevo a clase las canciones, los cuentos y las tradiciones que viví allí con mis hijos.',
+        h1: '¡Hola! Soy Sheila',
+        lead: 'Doy clases de inglés en Sant Pere de Vilamajor para que los niños lo vivan y lo disfruten.',
+        body: [
+          'Viví **8 años en Inglaterra**, donde nacieron mis hijos. El inglés no lo conozco solo de los libros: lo he vivido en casa, en el colegio y en la calle.',
+          'Me apasiona la lengua, soy creativa y siempre he estado rodeada de juegos y niños. Me encanta ver cómo evolucionan, desde el primer "Hello!" hasta que se atreven a hablar.',
+          'Como madre, sé lo importante que es que un niño se sienta a gusto y seguro antes de lanzarse a hablar. Por eso trabajo en **grupos de 3 a 6 alumnos**, donde conozco a cada uno y sé qué le gusta y qué le cuesta.',
+          'Llevo a clase **las canciones, los cuentos y las tradiciones** que viví allí, y preparo actividades y manualidades pensadas para la edad y los intereses de cada grupo.',
+        ],
+        notForTitle: 'Quizá no somos para vosotros si…',
+        notFor: [
+          'Buscáis un aprendizaje tradicional, centrado en memorizar reglas.',
+          'Para vosotros, aprender inglés es solo aprobar exámenes.',
+          'Buscáis clases sueltas, sin continuidad durante el curso.',
+          'Queréis que rellenen fichas, pero no que se lancen a hablar.',
+        ],
+      },
+      legal: {
+        title: 'Aviso legal | Ey up!', desc: 'Aviso legal de la web de Ey up! From Hello to Fluent.', h1: 'Aviso legal',
+        draft: 'Borrador pendiente de revisión por un profesional antes de publicar.',
+        sections: [
+          ['Titular de la web', 'Nombre: [PENDENT: nombre y apellidos o razón social]. NIF: [PENDENT]. Domicilio: [PENDENT: domicilio que indique el gestor]. Correo: contact.eyup@gmail.com. Teléfono: 611 002 210.'],
+          ['Actividad', 'Clases de inglés para niños y jóvenes en Sant Pere de Vilamajor y alrededores.'],
+          ['Condiciones de uso', 'Esta web es informativa. Quien la visita se compromete a hacer un uso correcto y conforme a la ley.'],
+          ['Propiedad intelectual', 'Los textos, las ilustraciones, los personajes (Eggy, Minty, Spud y Berry) y el logotipo son de Ey up! From Hello to Fluent. No se permite su reproducción sin autorización.'],
+          ['Enlaces externos', 'Los botones de WhatsApp llevan a un servicio externo (WhatsApp), con sus propias condiciones.'],
+          ['Legislación', 'Este aviso se rige por la legislación española (Ley 34/2002, LSSI).'],
+        ],
+      },
+      privacy: {
+        title: 'Política de privacidad | Ey up!', desc: 'Política de privacidad de la web de Ey up! From Hello to Fluent.', h1: 'Política de privacidad',
+        draft: 'Borrador pendiente de revisión por un profesional antes de publicar.',
+        sections: [
+          ['Responsable', 'Ey up! From Hello to Fluent. Titular: [PENDENT: nombre y NIF]. Correo: contact.eyup@gmail.com.'],
+          ['Qué datos tratamos', 'Esta web no tiene formularios ni recoge datos. Si nos escribes por WhatsApp, correo o teléfono, trataremos los datos que nos des (nombre, teléfono, correo y edad del alumno) solo para responderte y, si te inscribes, para gestionar las clases.'],
+          ['Base legal', 'Tu consentimiento al contactarnos y, si te inscribes, la relación de prestación del servicio.'],
+          ['Conservación', 'Mientras dure la relación y, después, el tiempo que exija la ley.'],
+          ['Destinatarios', 'No cedemos los datos a nadie, salvo obligación legal. WhatsApp y Gmail son servicios externos con sus propias políticas.'],
+          ['Derechos', 'Puedes pedir el acceso, la rectificación, la supresión, la limitación, la oposición y la portabilidad escribiendo a contact.eyup@gmail.com. También puedes reclamar ante la Autoritat Catalana de Protecció de Dades o la Agencia Española de Protección de Datos.'],
+          ['Cookies', 'Esta web no usa cookies ni herramientas de analítica, y las tipografías están en el mismo servidor.'],
+        ],
+      },
+    },
+  },
+
+  en: {
+    langName: 'English', skip: 'Skip to content', menu: 'Main', langNav: 'Language',
+    nav: { home: 'Home', babies: 'Babies & toddlers', kids: 'Kids', teens: 'Teens', camps: 'Camps & workshops', about: 'About me' },
+    waBtn: 'Message us on WhatsApp', waShort: 'Message us', waAria: 'Message us on WhatsApp', callAria: 'Call',
+    footerLegal: 'Legal notice', footerPrivacy: 'Privacy',
+    otherStages: 'Other ages', reviewsTitle: 'What families say', reviewsNote: 'Real reviews from our students’ families (originals in Catalan and Spanish).',
+    contactTitle: 'Shall we talk?', contactText: "Tell me your child's age and level and I'll tell you which group could fit. We'll talk about times and fees privately.",
+    where: 'Sant Pere de Vilamajor',
+    charAlt: (n) => `${n}, an Ey up! character`,
+    pages: {
+      home: {
+        title: 'English classes for kids in Sant Pere de Vilamajor | Ey up!',
+        desc: 'English classes in groups of 3 to 6 in Sant Pere de Vilamajor, from age 1 to teens. Games, songs, stories and a British touch. Message us on WhatsApp.',
+        h1: 'English classes for children and teens in Sant Pere de Vilamajor',
+        lead: 'A place to live English, from age 1 to the teenage years, in small groups and with no pressure.',
+        quote: 'We believe children and teenagers learn best when they are involved, curious and enjoying what they do, with no pressure.',
+        stagesTitle: 'Who comes to class?',
+        towns: 'Families come from Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera and Cànoves i Samalús.',
+        whyTitle: 'Why Ey up!?',
+        why: [
+          "I lived in **England for 8 years**, where my children were born. I don't just know English from books: I've lived it at home, at school and out and about.",
+          'I bring **the songs, stories and traditions** I lived there into class. As a mum, I know how important it is for a child to feel at ease before they dare to speak.',
+          'In **small groups** I get to know every student: what they enjoy and what they find hard, and I plan activities for their age.',
+        ],
+        whyLink: 'Meet Sheila',
+        howTitle: 'How we work',
+        how: [
+          { img: 'cards', h: 'Games and crafts', p: 'We learn by playing, making and trying things out, using English in real, familiar situations.' },
+          { img: 'reading', h: 'Songs and reading', p: 'Music and stories help children listen, remember and express themselves naturally.' },
+          { img: 'notebook', h: 'Age-appropriate homework', p: 'Activities and reading at home, suited to each stage, to keep in touch with English with no pressure.' },
+        ],
+        stepsTitle: 'How to start',
+        steps: [
+          { h: 'Message us', p: "On WhatsApp or by email, with your child's age." },
+          { h: 'We find the group', p: 'We look at which group fits by age, level and availability.' },
+          { h: 'First class', p: 'Every week, same day and time, from September to June.' },
+        ],
+        gangTitle: 'Meet the gang',
+        gangText: 'Eggy, Minty, Spud and Berry join us in class. Each of them has their own personality, just like our students.',
+        campsTitle: 'Camps and workshops',
+        campsText: 'Christmas, Easter, summer camp and Halloween: throughout the year we also share English, games and creativity.',
+        campsLink: 'See camps and workshops',
+        faqTitle: 'Frequently asked questions',
+        faq: [
+          ['From what age?', 'From age 1 up to the teenage years. Groups are the same age and a similar level.'],
+          ['How many students per group?', 'From 3 to 6 students from age 3. In Babies & toddlers, 3 to 4, each with their adult.'],
+          ['How long are the sessions?', 'Babies & toddlers: 45 minutes a week. Kids (from age 3): 1 hour a week. Teens: usually 1 hour and a half.'],
+          ['When is the course and how do I pay?', 'From September to June, following the school calendar, with a fixed weekly time. Payment is monthly or quarterly in advance.'],
+          ['How can I find out times, places and fees?', 'Message us on WhatsApp on +34 611 002 210 or email contact.eyup@gmail.com. We find a time that suits you together and explain the fees.'],
+          ['What if my child misses a class?', 'Missed sessions cannot be made up or refunded.'],
+          ['Who is Ey up! not for?', "If you're looking for learning based on memorising rules and filling in worksheets, just passing exams, or one-off classes with no continuity, we're probably not what you're looking for."],
+        ],
+      },
+      babies: {
+        title: 'English for babies aged 1-2 in Vilamajor | Ey up!',
+        desc: 'English for babies aged 1 to 2 in Sant Pere de Vilamajor: songs with actions, stories and sensory play. 45 minutes with their adult, groups of 3 to 4.',
+        h1: 'English for babies aged 1 to 2, with songs and stories',
+        lead: 'Discovering English through play, tunes and pictures, with their adult by their side.',
+        cta: 'Ask about availability', char: 'eggy',
+        cards: [
+          { img: 'cards', h: 'Sensory play', p: 'Objects with different textures and shapes to discover words in English.' },
+          { img: 'music', h: 'Songs with actions', p: 'Simple tunes and rhythms to listen and move together.' },
+          { img: 'reading', h: 'Short stories', p: 'Short stories with big, interactive pictures, like lift-the-flap books.' },
+        ],
+        facts: ['45 minutes a week', '3 to 4 babies of the same age', 'Each baby with their adult', 'Fixed weekly time, September to June'],
+      },
+      kids: {
+        title: 'English classes for kids in Vilamajor (age 3+) | Ey up!',
+        desc: 'English classes for kids from age 3 in Sant Pere de Vilamajor: crafts, games, songs and reading in groups of 3 to 6. Message us on WhatsApp.',
+        h1: 'English classes for kids: crafts, games and songs',
+        lead: 'From age 3 (I3), so they learn to love English with no pressure.',
+        cta: 'Find a group for your child', char: 'minty',
+        cards: [
+          { img: 'board', h: 'Crafts and games', p: 'Using new words in fun, familiar situations.' },
+          { img: 'music', h: 'Songs and reading', p: 'Listening, singing and discovering stories together.' },
+          { img: 'notebook', h: 'Age-appropriate homework', p: 'A couple of worksheets and an easy reader each week, matched to age and level.' },
+        ],
+        facts: ['1 hour a week', '3 to 6 students of the same age and similar level', 'From age 3 (I3)', 'Fixed weekly time, September to June'],
+      },
+      teens: {
+        title: 'English for teenagers in Sant Pere de Vilamajor | Ey up!',
+        desc: 'English for teens in Sant Pere de Vilamajor: conversation, board games, grammar, listening and writing in groups of 3 to 6. Ask about groups and times.',
+        h1: 'English for teens: conversation, board games and grammar',
+        lead: 'More conversation and real practice, with a British touch and no pressure.',
+        cta: 'Ask about groups and times', char: 'spud',
+        cards: [
+          { img: 'talk', h: 'Conversation', p: 'Speaking English naturally to gain fluency and confidence.' },
+          { img: 'board', h: 'Board games', p: 'Group activities to think and communicate through play.' },
+          { img: 'listen', h: 'Grammar, listening and writing', p: 'We build a solid structure, with reading and age-appropriate homework.' },
+        ],
+        facts: ['Usually 1 hour and a half a week', '3 to 6 students of the same age and similar level', 'Fixed weekly time, September to June'],
+      },
+      camps: {
+        title: 'English camps and workshops in Sant Pere de Vilamajor | Ey up!',
+        desc: 'English camps and workshops in Sant Pere de Vilamajor: Christmas, Easter, summer camp and Halloween, with games, songs and crafts. Ask about dates.',
+        h1: 'English camps and workshops all year round',
+        lead: 'A few days to live English through play, whether you already come to class or not. We post the dates as soon as they are set.',
+        cta: 'Ask about dates and places', char: 'berry',
+        items: [
+          { id: 'christmas', img: 'postbox', h: 'Christmas camp', p: 'A few days of English during the Christmas holidays, with songs, games and seasonal crafts, like making Christmas cards.' },
+          { id: 'easter', img: 'cards', h: 'Easter workshop', p: 'We celebrate Easter the British way, with games, crafts and, of course, an Easter egg hunt.' },
+          { id: 'summer', img: 'board', h: 'Summer camp', p: 'To play, make things and speak English when the school year ends, with water games to cool off.' },
+          { id: 'halloween', img: 'reading', h: 'Halloween workshop', p: 'Every year we run a Halloween workshop, with games and seasonal crafts.' },
+        ],
+        datesNote: 'Dates, ages and places: [PENDENT: next camp dates]. Message us and we will let you know.',
+      },
+      about: {
+        title: 'About me: Sheila, English teacher in Vilamajor | Ey up!',
+        desc: "I'm Sheila from Ey up!: I lived in England for 8 years and I bring the songs, stories and traditions I lived there with my children into class.",
+        h1: "Hi! I'm Sheila",
+        lead: 'I teach English in Sant Pere de Vilamajor so children can live it and enjoy it.',
+        body: [
+          "I lived in **England for 8 years**, where my children were born. I don't just know English from books: I've lived it at home, at school and out and about.",
+          "I love languages, I'm creative and I've always been surrounded by games and children. I love watching them grow, from their first \"Hello!\" until they dare to speak.",
+          'As a mum, I know how important it is for a child to feel comfortable and safe before they start speaking. That’s why I work in **groups of 3 to 6**, where I know every student, what they enjoy and what they find hard.',
+          'I bring **the songs, stories and traditions** I lived there into class, and I plan activities and crafts for the age and interests of each group.',
+        ],
+        notForTitle: "We might not be for you if…",
+        notFor: [
+          'You want traditional learning based on memorising rules.',
+          'For you, learning English is only about passing exams.',
+          'You want one-off classes, with no continuity during the year.',
+          'You want them to fill in worksheets rather than dare to speak.',
+        ],
+      },
+      legal: {
+        title: 'Legal notice | Ey up!', desc: 'Legal notice for the Ey up! From Hello to Fluent website.', h1: 'Legal notice',
+        draft: 'Draft to be reviewed by a professional before publishing.',
+        sections: [
+          ['Website owner', 'Name: [PENDENT: full name or company name]. Tax ID (NIF): [PENDENT]. Address: [PENDENT: address advised by the accountant]. Email: contact.eyup@gmail.com. Phone: +34 611 002 210.'],
+          ['Activity', 'English classes for children and teenagers in Sant Pere de Vilamajor and nearby towns.'],
+          ['Terms of use', 'This website is for information. Visitors agree to use it properly and lawfully.'],
+          ['Intellectual property', 'The texts, illustrations, characters (Eggy, Minty, Spud and Berry) and logo belong to Ey up! From Hello to Fluent. They may not be reproduced without permission.'],
+          ['External links', 'The WhatsApp buttons lead to an external service (WhatsApp), with its own terms.'],
+          ['Applicable law', 'This notice is governed by Spanish law (Law 34/2002, LSSI).'],
+        ],
+      },
+      privacy: {
+        title: 'Privacy policy | Ey up!', desc: 'Privacy policy for the Ey up! From Hello to Fluent website.', h1: 'Privacy policy',
+        draft: 'Draft to be reviewed by a professional before publishing.',
+        sections: [
+          ['Data controller', 'Ey up! From Hello to Fluent. Owner: [PENDENT: name and tax ID]. Email: contact.eyup@gmail.com.'],
+          ['What data we process', "This website has no forms and collects no data. If you contact us by WhatsApp, email or phone, we use the data you give us (name, phone, email and the student's age) only to reply and, if you enrol, to manage the classes."],
+          ['Legal basis', 'Your consent when contacting us and, if you enrol, the service relationship.'],
+          ['Retention', 'For as long as the relationship lasts and then for the period required by law.'],
+          ['Recipients', 'We do not share your data with anyone unless required by law. WhatsApp and Gmail are external services with their own policies.'],
+          ['Your rights', 'You can request access, rectification, erasure, restriction, objection and portability by emailing contact.eyup@gmail.com. You can also complain to the Catalan Data Protection Authority or the Spanish Data Protection Agency.'],
+          ['Cookies', 'This website uses no cookies or analytics tools, and the fonts are hosted on the same server.'],
+        ],
+      },
+    },
+  },
+};

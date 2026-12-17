@@ -1,0 +1,295 @@
+---
+import Base from '../layouts/Base.astro';
+import WaIcon from '../components/WaIcon.astro';
+import { ROUTES, T, CHARS, IMG, REVIEWS, PHONE, PHONE_TXT, EMAIL, wa } from '../data/site.js';
+
+export function getStaticPaths() {
+  const out = [];
+  for (const lang of Object.keys(ROUTES)) {
+    for (const [key, route] of Object.entries(ROUTES[lang])) {
+      let path = route.replace(/^\//, '').replace(/\.html$/, '');
+      if (path === '') path = undefined;
+      else if (path.endsWith('/')) path += 'index';
+      out.push({ params: { path }, props: { lang, key } });
+    }
+  }
+  return out;
+}
+
+const { lang, key } = Astro.props;
+const t = T[lang];
+const p = t.pages[key];
+const R = ROUTES[lang];
+const waUrl = wa(lang);
+const md = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const stageKeys = ['babies', 'kids', 'teens'];
+const isStage = stageKeys.includes(key);
+const charName = (c) => c[0].toUpperCase() + c.slice(1);
+const ill = (k) => IMG[k].src;
+---
+<Base lang={lang} key={key}>
+
+{key === 'home' && (
+  <>
+    <section class="hero c tear">
+      <div class="wrap">
+        <p class="sub">From Hello to Fluent</p>
+        <img class="logo" src="/logo.webp" alt="Ey up! From Hello to Fluent" width="597" height="508" fetchpriority="high">
+        <h1>{p.h1}</h1>
+        <p class="lead">{p.lead}</p>
+        <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.waBtn}</a>
+        <a class="tel" href={`tel:${PHONE}`} data-track="tel" aria-label={`${t.callAria} ${PHONE_TXT}`}>{PHONE_TXT}</a>
+        <div class="gang-row" aria-hidden="true">
+          {Object.entries(CHARS).map(([n, c]) => <img src={c.img} alt="" width={c.w} height={c.h}>)}
+        </div>
+      </div>
+    </section>
+
+    <section class="c">
+      <div class="wrap"><p class="quote">{p.quote}</p></div>
+    </section>
+
+    <section class="c">
+      <div class="wrap">
+        <h2>{p.stagesTitle}</h2>
+        <div class="grid3">
+          {stageKeys.map((k) => {
+            const sp = t.pages[k]; const c = CHARS[sp.char];
+            return (
+              <a class={`card stage ${c.color}`} href={R[k]}>
+                <img class="card-char" src={c.img} alt="" width={c.w} height={c.h} loading="lazy">
+                <h3>{t.nav[k]}</h3>
+                <p>{sp.lead}</p>
+                <ul class="mini">{sp.facts.slice(0, 2).map((f) => <li>{f}</li>)}</ul>
+              </a>
+            );
+          })}
+        </div>
+        <p class="towns">{p.towns}</p>
+      </div>
+    </section>
+
+    <section class="alt tear">
+      <div class="wrap why">
+        <div>
+          <h2>{p.whyTitle}</h2>
+          {p.why.map((x) => <p set:html={md(x)} />)}
+          <p><a class="more" href={R.about}>{p.whyLink} →</a></p>
+        </div>
+        <ul class="reviews" aria-label={t.reviewsTitle}>
+          {REVIEWS.slice(0, 2).map((r) => (
+            <li><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="c">
+      <div class="wrap">
+        <h2>{p.howTitle}</h2>
+        <div class="grid3">
+          {p.how.map((h, i) => (
+            <div class={`card ${['r', 'b', 't'][i]}`}>
+              <img class="card-illo" src={ill(h.img)} alt="" width="520" height="390" loading="lazy">
+              <h3>{h.h}</h3><p>{h.p}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="collage c tear">
+      <div class="wrap">
+        <h2>{p.stepsTitle}</h2>
+        <ol class="steps">
+          {p.steps.map((s) => <li><h3>{s.h}</h3><p>{s.p}</p></li>)}
+        </ol>
+        <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.waBtn}</a>
+      </div>
+    </section>
+
+    <section class="c">
+      <div class="wrap">
+        <h2>{p.gangTitle}</h2>
+        <p class="intro">{p.gangText}</p>
+        <ul class="gang">
+          {Object.entries(CHARS).map(([n, c]) => (
+            <li class={c.color}>
+              <img src={c.img} alt={t.charAlt(charName(n))} width={c.w} height={c.h} loading="lazy">
+              <h3>{charName(n)}</h3>
+              <p lang="en">{c.tag}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="alt c tear">
+      <div class="wrap">
+        <h2>{t.reviewsTitle}</h2>
+        <ul class="reviews grid2">
+          {REVIEWS.slice(2).map((r) => (
+            <li><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
+          ))}
+        </ul>
+        <p class="small">{t.reviewsNote}</p>
+      </div>
+    </section>
+
+    <section class="collage c">
+      <div class="wrap">
+        <img class="camp-char" src={CHARS.berry.img} alt="" width={CHARS.berry.w} height={CHARS.berry.h} loading="lazy">
+        <h2>{p.campsTitle}</h2>
+        <p class="intro">{p.campsText}</p>
+        <a class="btn alt-btn" href={R.camps}>{p.campsLink}</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 class="c">{p.faqTitle}</h2>
+        <div class="faq">
+          {p.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+        </div>
+      </div>
+    </section>
+  </>
+)}
+
+{isStage && (
+  <>
+    <section class="hero c tear">
+      <div class="wrap">
+        <p class="sub">From Hello to Fluent</p>
+        <img class="hero-char" src={CHARS[p.char].img} alt={t.charAlt(charName(p.char))} width={CHARS[p.char].w} height={CHARS[p.char].h} fetchpriority="high">
+        <h1>{p.h1}</h1>
+        <p class="lead">{p.lead}</p>
+        <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{p.cta}</a>
+        <a class="tel" href={`tel:${PHONE}`} data-track="tel" aria-label={`${t.callAria} ${PHONE_TXT}`}>{PHONE_TXT}</a>
+      </div>
+    </section>
+    <section>
+      <div class="wrap c">
+        <ul class="facts">{p.facts.map((f) => <li>{f}</li>)}</ul>
+        <div class="grid3">
+          {p.cards.map((h, i) => (
+            <div class={`card ${['r', 'b', 't'][i]}`}>
+              <img class="card-illo" src={ill(h.img)} alt="" width="520" height="390" loading="lazy">
+              <h2 class="h3">{h.h}</h2><p>{h.p}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+    <section class="alt c tear">
+      <div class="wrap">
+        <h2>{t.reviewsTitle}</h2>
+        <ul class="reviews grid2">
+          {(key === 'teens' ? [REVIEWS[1], REVIEWS[3]] : [REVIEWS[0], REVIEWS[2]]).map((r) => (
+            <li><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+    <section class="c">
+      <div class="wrap">
+        <h2>{t.otherStages}</h2>
+        <div class="grid3">
+          {[...stageKeys.filter((k) => k !== key), 'camps'].map((k) => {
+            const sp = t.pages[k]; const c = CHARS[sp.char];
+            return (
+              <a class={`card stage ${c.color}`} href={R[k]}>
+                <img class="card-char" src={c.img} alt="" width={c.w} height={c.h} loading="lazy">
+                <h3>{t.nav[k]}</h3><p>{sp.lead}</p>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  </>
+)}
+
+{key === 'camps' && (
+  <>
+    <section class="hero c tear">
+      <div class="wrap">
+        <p class="sub">From Hello to Fluent</p>
+        <img class="hero-char" src={CHARS.berry.img} alt={t.charAlt('Berry')} width={CHARS.berry.w} height={CHARS.berry.h} fetchpriority="high">
+        <h1>{p.h1}</h1>
+        <p class="lead">{p.lead}</p>
+        <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{p.cta}</a>
+      </div>
+    </section>
+    <section>
+      <div class="wrap grid2 camps">
+        {p.items.map((it, i) => (
+          <article class={`card ${['r', 'b', 'v', 't'][i]}`} id={it.id}>
+            <img class="card-illo" src={ill(it.img)} alt="" width="520" height="390" loading="lazy">
+            <h2 class="h3">{it.h}</h2><p>{it.p}</p>
+          </article>
+        ))}
+      </div>
+      <p class="c note">{p.datesNote}</p>
+    </section>
+  </>
+)}
+
+{key === 'about' && (
+  <>
+    <section class="hero c tear">
+      <div class="wrap">
+        <p class="sub">From Hello to Fluent</p>
+        <h1>{p.h1}</h1>
+        <p class="lead">{p.lead}</p>
+        <p class="photo-slot">[PENDENT: foto de la Sheila]</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap prose">
+        {p.body.map((x) => <p set:html={md(x)} />)}
+      </div>
+    </section>
+    <section class="alt tear">
+      <div class="wrap prose">
+        <h2>{p.notForTitle}</h2>
+        <ul class="f">{p.notFor.map((x) => <li>{x}</li>)}</ul>
+      </div>
+    </section>
+    <section class="c">
+      <div class="wrap">
+        <h2>{t.reviewsTitle}</h2>
+        <ul class="reviews grid2">
+          {REVIEWS.map((r) => (
+            <li><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  </>
+)}
+
+{(key === 'legal' || key === 'privacy') && (
+  <section>
+    <div class="wrap prose">
+      <h1>{p.h1}</h1>
+      <p class="draft">{p.draft}</p>
+      {p.sections.map(([h, x]) => <><h2>{h}</h2><p>{x}</p></>)}
+    </div>
+  </section>
+)}
+
+{key !== 'legal' && key !== 'privacy' && (
+  <section class="contact c">
+    <div class="wrap">
+      <img class="illo" src={ill('postbox')} alt="" width="520" height="390" loading="lazy">
+      <h2>{t.contactTitle}</h2>
+      <p class="intro">{t.contactText}</p>
+      <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.waShort}</a>
+      <p class="where">{t.where}</p>
+      <p><a href={`tel:${PHONE}`} data-track="tel">{PHONE_TXT}</a> · <a href={`mailto:${EMAIL}`} data-track="email">{EMAIL}</a></p>
+    </div>
+  </section>
+)}
+
+</Base>

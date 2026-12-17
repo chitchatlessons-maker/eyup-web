@@ -1,0 +1,84 @@
+---
+import '../styles/global.css';
+import { SITE, ROUTES, LANGS, T, NOINDEX, PHONE, PHONE_TXT, EMAIL, BRAND, TOWNS, wa } from '../data/site.js';
+import WaIcon from '../components/WaIcon.astro';
+
+const { lang, key } = Astro.props;
+const t = T[lang];
+const p = t.pages[key];
+const url = SITE + ROUTES[lang][key];
+const noindex = NOINDEX.includes(key);
+const ogLocale = { ca: 'ca_ES', es: 'es_ES', en: 'en_GB' }[lang];
+const navKeys = ['home', 'babies', 'kids', 'teens', 'camps', 'about'];
+
+const jsonld = key === 'home' ? {
+  '@context': 'https://schema.org',
+  '@type': 'EducationalOrganization',
+  name: BRAND,
+  alternateName: 'Ey up!',
+  url: SITE + ROUTES[lang].home,
+  logo: SITE + '/logo.webp',
+  image: SITE + '/og-eyup.jpg',
+  telephone: PHONE,
+  email: EMAIL,
+  description: p.desc,
+  address: { '@type': 'PostalAddress', addressLocality: 'Sant Pere de Vilamajor', addressRegion: 'Barcelona', addressCountry: 'ES' },
+  areaServed: TOWNS.map((n) => ({ '@type': 'City', name: n })),
+  inLanguage: lang,
+} : null;
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>{p.title}</title>
+  <meta name="description" content={p.desc}>
+  {noindex && <meta name="robots" content="noindex, follow">}
+  <link rel="canonical" href={url}>
+  {!noindex && LANGS.map((l) => <link rel="alternate" hreflang={l} href={SITE + ROUTES[l][key]}>)}
+  {!noindex && <link rel="alternate" hreflang="x-default" href={SITE + ROUTES.ca[key]}>}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/fuzzy-bubbles-v9-latin_latin-ext-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/montserrat-v31-latin_latin-ext-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content={ogLocale}>
+  <meta property="og:site_name" content="Ey up!">
+  <meta property="og:title" content={p.title}>
+  <meta property="og:description" content={p.desc}>
+  <meta property="og:url" content={url}>
+  <meta property="og:image" content={SITE + '/og-eyup.jpg'}>
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="theme-color" content="#D7DAFF">
+  {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+</head>
+<body>
+  <a class="skip" href="#main">{t.skip}</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href={ROUTES[lang].home} aria-label={BRAND}><img src="/logo.webp" alt="" width="597" height="508"><span>Ey up!</span></a>
+      <nav class="langs" aria-label={t.langNav}>
+        {LANGS.map((l) => l === lang
+          ? <span aria-current="true" lang={l}>{l.toUpperCase()}</span>
+          : <a href={ROUTES[l][key]} hreflang={l} lang={l} title={T[l].langName}>{l.toUpperCase()}</a>)}
+      </nav>
+    </div>
+    <nav class="main" aria-label={t.menu}>
+      {navKeys.map((k) => <a href={ROUTES[lang][k]} aria-current={k === key ? 'page' : undefined}>{t.nav[k]}</a>)}
+    </nav>
+  </header>
+  <main id="main">
+    <slot />
+  </main>
+  <footer>
+    <p class="sig">Sheila d'Ey up!</p>
+    <p class="lema">From Hello to Fluent</p>
+    <p><a href={`tel:${PHONE}`} data-track="tel">{PHONE_TXT}</a> · <a href={`mailto:${EMAIL}`} data-track="email">{EMAIL}</a></p>
+    <p>{t.where} · <a href={ROUTES[lang].legal}>{t.footerLegal}</a> · <a href={ROUTES[lang].privacy}>{t.footerPrivacy}</a></p>
+  </footer>
+  <a class="wafab" href={wa(lang)} aria-label={t.waAria} data-track="whatsapp"><WaIcon /></a>
+</body>
+</html>
