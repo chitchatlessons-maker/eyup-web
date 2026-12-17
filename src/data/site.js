@@ -190,7 +190,6 @@ export const T = {
       },
       legal: {
         title: 'Avís legal | Ey up!', desc: "Avís legal del web d'Ey up! From Hello to Fluent.", h1: 'Avís legal',
-        draft: "Esborrany pendent de revisió per un professional abans de publicar.",
         sections: [
           ['Titular del web', `Nom: [PENDENT: nom i cognoms o raó social]. NIF: [PENDENT]. Domicili: [PENDENT: domicili que indiqui el gestor]. Correu: contact.eyup@gmail.com. Telèfon: 611 002 210.`],
           ['Activitat', "Classes d'anglès per a infants i joves a Sant Pere de Vilamajor i rodalia."],
@@ -202,7 +201,6 @@ export const T = {
       },
       privacy: {
         title: 'Política de privacitat | Ey up!', desc: "Política de privacitat del web d'Ey up! From Hello to Fluent.", h1: 'Política de privacitat',
-        draft: "Esborrany pendent de revisió per un professional abans de publicar.",
         sections: [
           ['Responsable', 'Ey up! From Hello to Fluent. Titular: [PENDENT: nom i NIF]. Correu: contact.eyup@gmail.com.'],
           ['Quines dades tractem', 'Aquest web no té formularis ni recull dades. Si ens escriviu per WhatsApp, correu o telèfon, tractarem les dades que ens doneu (nom, telèfon, correu i edat de l’alumne) només per respondre-us i, si us inscriviu, per gestionar les classes.'],
@@ -343,7 +341,6 @@ export const T = {
       },
       legal: {
         title: 'Aviso legal | Ey up!', desc: 'Aviso legal de la web de Ey up! From Hello to Fluent.', h1: 'Aviso legal',
-        draft: 'Borrador pendiente de revisión por un profesional antes de publicar.',
         sections: [
           ['Titular de la web', 'Nombre: [PENDENT: nombre y apellidos o razón social]. NIF: [PENDENT]. Domicilio: [PENDENT: domicilio que indique el gestor]. Correo: contact.eyup@gmail.com. Teléfono: 611 002 210.'],
           ['Actividad', 'Clases de inglés para niños y jóvenes en Sant Pere de Vilamajor y alrededores.'],
@@ -355,7 +352,6 @@ export const T = {
       },
       privacy: {
         title: 'Política de privacidad | Ey up!', desc: 'Política de privacidad de la web de Ey up! From Hello to Fluent.', h1: 'Política de privacidad',
-        draft: 'Borrador pendiente de revisión por un profesional antes de publicar.',
         sections: [
           ['Responsable', 'Ey up! From Hello to Fluent. Titular: [PENDENT: nombre y NIF]. Correo: contact.eyup@gmail.com.'],
           ['Qué datos tratamos', 'Esta web no tiene formularios ni recoge datos. Si nos escribes por WhatsApp, correo o teléfono, trataremos los datos que nos des (nombre, teléfono, correo y edad del alumno) solo para responderte y, si te inscribes, para gestionar las clases.'],
@@ -496,7 +492,6 @@ export const T = {
       },
       legal: {
         title: 'Legal notice | Ey up!', desc: 'Legal notice for the Ey up! From Hello to Fluent website.', h1: 'Legal notice',
-        draft: 'Draft to be reviewed by a professional before publishing.',
         sections: [
           ['Website owner', 'Name: [PENDENT: full name or company name]. Tax ID (NIF): [PENDENT]. Address: [PENDENT: address advised by the accountant]. Email: contact.eyup@gmail.com. Phone: +34 611 002 210.'],
           ['Activity', 'English classes for children and teenagers in Sant Pere de Vilamajor and nearby towns.'],
@@ -508,7 +503,6 @@ export const T = {
       },
       privacy: {
         title: 'Privacy policy | Ey up!', desc: 'Privacy policy for the Ey up! From Hello to Fluent website.', h1: 'Privacy policy',
-        draft: 'Draft to be reviewed by a professional before publishing.',
         sections: [
           ['Data controller', 'Ey up! From Hello to Fluent. Owner: [PENDENT: name and tax ID]. Email: contact.eyup@gmail.com.'],
           ['What data we process', "This website has no forms and collects no data. If you contact us by WhatsApp, email or phone, we use the data you give us (name, phone, email and the student's age) only to reply and, if you enrol, to manage the classes."],
