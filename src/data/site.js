@@ -62,8 +62,8 @@ export const PHOTOS = {
   ],
   babies: [
     ph('aula-roda-emocions', 'Roda de les emocions amb cares i paraules en anglès', 'Rueda de las emociones con caras y palabras en inglés', 'Feelings wheel with faces and English words'),
-    ph('aula-puzzles-animals', 'Trencaclosques de fusta d\'animals amb el nom en anglès', 'Puzles de madera de animales con el nombre en inglés', 'Wooden animal puzzles with their English names')
     ph('aula-pintura', 'Mans pintant amb pots de pintura de colors', 'Manos pintando con botes de pintura de colores', 'Hands painting with pots of colourful paint'),
+    ph('aula-puzzles-animals', 'Trencaclosques de fusta d\'animals amb el nom en anglès', 'Puzles de madera de animales con el nombre en inglés', 'Wooden animal puzzles with their English names'),
   ],
   kids: [
     ph('aula-fonetica', 'Targetes de fonètica per completar paraules curtes', 'Tarjetas de fonética para completar palabras cortas', 'Phonics cards to complete short words'),
