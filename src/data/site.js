@@ -43,6 +43,7 @@ export const IMG = {
   babyBook: { src: '/img/nadons-llibre.webp' },
   babySing: { src: '/img/nadons-cancons-gestos.webp' },
   summer: { src: '/img/summer-camp-globus-aigua.webp' },
+  tactile: { src: '/img/nadons-activitats-tactils.webp' },
   flap: { src: '/img/nadons-conte-solapa.webp' },
 };
 
@@ -122,7 +123,7 @@ export const T = {
         lead: "Descobrir l'anglès jugant, amb melodies, imatges i el seu adult al costat.",
         cta: 'Consulteu disponibilitat', char: 'spud',
         cards: [
-          { img: 'cards', h: 'Activitats tàctils', p: 'Objectes de textures i formes diferents per descobrir paraules en anglès.' },
+          { img: 'tactile', h: 'Activitats tàctils', p: 'Objectes de textures i formes diferents per descobrir paraules en anglès.' },
           { img: 'babySing', h: 'Cançons amb gestos', p: 'Melodies senzilles i ritmes per escoltar i moure’s junts.' },
           { img: 'flap', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
         ],
@@ -275,7 +276,7 @@ export const T = {
         lead: 'Descubrir el inglés jugando, con melodías, imágenes y su adulto al lado.',
         cta: 'Consulta disponibilidad', char: 'spud',
         cards: [
-          { img: 'cards', h: 'Actividades táctiles', p: 'Objetos de texturas y formas diferentes para descubrir palabras en inglés.' },
+          { img: 'tactile', h: 'Actividades táctiles', p: 'Objetos de texturas y formas diferentes para descubrir palabras en inglés.' },
           { img: 'babySing', h: 'Canciones con gestos', p: 'Melodías sencillas y ritmos para escuchar y moverse juntos.' },
           { img: 'flap', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
         ],
@@ -428,7 +429,7 @@ export const T = {
         lead: 'Discovering English through play, tunes and pictures, with their adult by their side.',
         cta: 'Ask about availability', char: 'spud',
         cards: [
-          { img: 'cards', h: 'Sensory play', p: 'Objects with different textures and shapes to discover words in English.' },
+          { img: 'tactile', h: 'Sensory play', p: 'Objects with different textures and shapes to discover words in English.' },
           { img: 'babySing', h: 'Songs with actions', p: 'Simple tunes and rhythms to listen and move together.' },
           { img: 'flap', h: 'Short stories', p: 'Short stories with big, interactive pictures, like lift-the-flap books.' },
         ],
