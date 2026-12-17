@@ -273,7 +273,7 @@ const ill = (k) => IMG[k].src;
   <section>
     <div class="wrap prose">
       <h1>{p.h1}</h1>
-      <p class="draft">{p.draft}</p>
+      {p.draft && <p class="draft">{p.draft}</p>}
       {p.sections.map(([h, x]) => <><h2>{h}</h2><p>{x}</p></>)}
     </div>
   </section>
