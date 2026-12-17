@@ -35,6 +35,14 @@ export const IMG = {
   reading: { src: '/img/lectura-bus.webp' },
   notebook: { src: '/img/llibreta-homework.webp' },
   board: { src: '/img/un-joc-taula.webp' },
+  halloween: { src: '/img/halloween-carbassa.webp' },
+  easter: { src: '/img/easter-cistella-ous.webp' },
+  origami: { src: '/img/manualitats-origami.webp' },
+  crown: { src: '/img/manualitats-corona.webp' },
+  kidsSing: { src: '/img/infants-canten-llibre.webp' },
+  babyBook: { src: '/img/nadons-llibre.webp' },
+  babySing: { src: '/img/nadons-cancons-gestos.webp' },
+  flap: { src: '/img/nadons-conte-solapa.webp' },
 };
 
 // Ressenyes reals aportades per la Sheila. No es marquen com a dades estructurades.
@@ -80,7 +88,7 @@ export const T = {
         whyLink: 'Coneix la Sheila',
         howTitle: 'Com treballem',
         how: [
-          { img: 'cards', alt: '', h: 'Jocs i manualitats', p: "Aprenem jugant, creant i experimentant per entendre l'anglès en situacions reals i properes." },
+          { img: 'origami', alt: '', h: 'Jocs i manualitats', p: "Aprenem jugant, creant i experimentant per entendre l'anglès en situacions reals i properes." },
           { img: 'reading', alt: '', h: 'Cançons i lectura', p: 'La música i les històries ajuden a escoltar, recordar i expressar-se amb naturalitat.' },
           { img: 'notebook', alt: '', h: 'Homework segons edat', p: "Propostes i lectura a casa adaptades a cada etapa per mantenir el contacte amb l'idioma sense pressió." },
         ],
@@ -114,8 +122,8 @@ export const T = {
         cta: 'Consulteu disponibilitat', char: 'spud',
         cards: [
           { img: 'cards', h: 'Activitats tàctils', p: 'Objectes de textures i formes diferents per descobrir paraules en anglès.' },
-          { img: 'music', h: 'Cançons amb gestos', p: 'Melodies senzilles i ritmes per escoltar i moure’s junts.' },
-          { img: 'reading', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
+          { img: 'babySing', h: 'Cançons amb gestos', p: 'Melodies senzilles i ritmes per escoltar i moure’s junts.' },
+          { img: 'flap', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
         ],
         facts: ['45 minuts setmanals', 'De 3 a 4 nadons de la mateixa edat', 'Cada nadó amb el seu adult', 'Horari fix de setembre a juny'],
       },
@@ -126,8 +134,8 @@ export const T = {
         lead: "A partir d'Infantil I3 (3 anys), perquè estimin l'anglès sense pressió.",
         cta: 'Busquem grup per al vostre fill', char: 'eggy',
         cards: [
-          { img: 'board', h: 'Manualitats i jocs', p: 'Viure el vocabulari en situacions properes i divertides.' },
-          { img: 'music', h: 'Cançons i lectura', p: 'Escoltar, cantar i descobrir històries junts.' },
+          { img: 'crown', h: 'Manualitats i jocs', p: 'Viure el vocabulari en situacions properes i divertides.' },
+          { img: 'kidsSing', h: 'Cançons i lectura', p: 'Escoltar, cantar i descobrir històries junts.' },
           { img: 'notebook', h: 'Homework segons edat', p: "Un parell de fitxes i un llibre senzill cada setmana, segons l'edat i el nivell." },
         ],
         facts: ['1 hora setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Des d’Infantil I3 (3 anys)', 'Horari fix de setembre a juny'],
@@ -153,9 +161,9 @@ export const T = {
         cta: 'Pregunteu dates i places', char: 'berry',
         items: [
           { id: 'nadal', img: 'postbox', h: 'Casal de Nadal', p: 'Uns dies d’anglès durant les vacances de Nadal, amb cançons, jocs i manualitats de temporada, com fer postals de Nadal.' },
-          { id: 'easter', img: 'cards', h: "Taller d'Easter (Setmana Santa)", p: "Celebrem l'Easter a l'anglesa, amb jocs, manualitats i, és clar, la seva Easter egg hunt." },
+          { id: 'easter', img: 'easter', h: "Taller d'Easter (Setmana Santa)", p: "Celebrem l'Easter a l'anglesa, amb jocs, manualitats i, és clar, la seva Easter egg hunt." },
           { id: 'estiu', img: 'board', h: "Summer camp (casal d'estiu)", p: "Per jugar, crear i parlar anglès quan s'acaba el curs, amb jocs d'aigua per refrescar-nos." },
-          { id: 'halloween', img: 'reading', h: 'Taller de Halloween', p: 'Cada curs fem un taller de Halloween, amb jocs i manualitats de temporada.' },
+          { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curs fem un taller de Halloween, amb jocs i manualitats de temporada.' },
         ],
         datesNote: 'Dates, edats i places: [PENDENT: dates del pròxim casal]. Escriviu-nos i us avisem.',
       },
@@ -233,7 +241,7 @@ export const T = {
         whyLink: 'Conoce a Sheila',
         howTitle: 'Cómo trabajamos',
         how: [
-          { img: 'cards', h: 'Juegos y manualidades', p: 'Aprendemos jugando, creando y experimentando para entender el inglés en situaciones reales y cercanas.' },
+          { img: 'origami', h: 'Juegos y manualidades', p: 'Aprendemos jugando, creando y experimentando para entender el inglés en situaciones reales y cercanas.' },
           { img: 'reading', h: 'Canciones y lectura', p: 'La música y las historias ayudan a escuchar, recordar y expresarse con naturalidad.' },
           { img: 'notebook', h: 'Homework según la edad', p: 'Propuestas y lectura en casa adaptadas a cada etapa para mantener el contacto con el idioma sin presión.' },
         ],
@@ -267,8 +275,8 @@ export const T = {
         cta: 'Consulta disponibilidad', char: 'spud',
         cards: [
           { img: 'cards', h: 'Actividades táctiles', p: 'Objetos de texturas y formas diferentes para descubrir palabras en inglés.' },
-          { img: 'music', h: 'Canciones con gestos', p: 'Melodías sencillas y ritmos para escuchar y moverse juntos.' },
-          { img: 'reading', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
+          { img: 'babySing', h: 'Canciones con gestos', p: 'Melodías sencillas y ritmos para escuchar y moverse juntos.' },
+          { img: 'flap', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
         ],
         facts: ['45 minutos semanales', 'De 3 a 4 bebés de la misma edad', 'Cada bebé con su adulto', 'Horario fijo de septiembre a junio'],
       },
@@ -279,8 +287,8 @@ export const T = {
         lead: 'A partir de Infantil I3 (3 años), para que disfruten del inglés sin presión.',
         cta: 'Buscamos grupo para tu hijo', char: 'eggy',
         cards: [
-          { img: 'board', h: 'Manualidades y juegos', p: 'Vivir el vocabulario en situaciones cercanas y divertidas.' },
-          { img: 'music', h: 'Canciones y lectura', p: 'Escuchar, cantar y descubrir historias juntos.' },
+          { img: 'crown', h: 'Manualidades y juegos', p: 'Vivir el vocabulario en situaciones cercanas y divertidas.' },
+          { img: 'kidsSing', h: 'Canciones y lectura', p: 'Escuchar, cantar y descubrir historias juntos.' },
           { img: 'notebook', h: 'Homework según la edad', p: 'Un par de fichas y un libro sencillo cada semana, según la edad y el nivel.' },
         ],
         facts: ['1 hora semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Desde Infantil I3 (3 años)', 'Horario fijo de septiembre a junio'],
@@ -306,9 +314,9 @@ export const T = {
         cta: 'Pregunta fechas y plazas', char: 'berry',
         items: [
           { id: 'navidad', img: 'postbox', h: 'Casal de Navidad', p: 'Unos días de inglés durante las vacaciones de Navidad, con canciones, juegos y manualidades de temporada, como hacer postales navideñas.' },
-          { id: 'easter', img: 'cards', h: 'Taller de Easter (Semana Santa)', p: 'Celebramos la Easter a la inglesa, con juegos, manualidades y, por supuesto, su Easter egg hunt.' },
+          { id: 'easter', img: 'easter', h: 'Taller de Easter (Semana Santa)', p: 'Celebramos la Easter a la inglesa, con juegos, manualidades y, por supuesto, su Easter egg hunt.' },
           { id: 'verano', img: 'board', h: 'Summer camp (casal de verano)', p: 'Para jugar, crear y hablar inglés cuando termina el curso, con juegos de agua para refrescarnos.' },
-          { id: 'halloween', img: 'reading', h: 'Taller de Halloween', p: 'Cada curso hacemos un taller de Halloween, con juegos y manualidades de temporada.' },
+          { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curso hacemos un taller de Halloween, con juegos y manualidades de temporada.' },
         ],
         datesNote: 'Fechas, edades y plazas: [PENDENT: fechas del próximo casal]. Escríbenos y te avisamos.',
       },
@@ -386,7 +394,7 @@ export const T = {
         whyLink: 'Meet Sheila',
         howTitle: 'How we work',
         how: [
-          { img: 'cards', h: 'Games and crafts', p: 'We learn by playing, making and trying things out, using English in real, familiar situations.' },
+          { img: 'origami', h: 'Games and crafts', p: 'We learn by playing, making and trying things out, using English in real, familiar situations.' },
           { img: 'reading', h: 'Songs and reading', p: 'Music and stories help children listen, remember and express themselves naturally.' },
           { img: 'notebook', h: 'Age-appropriate homework', p: 'Activities and reading at home, suited to each stage, to keep in touch with English with no pressure.' },
         ],
@@ -420,8 +428,8 @@ export const T = {
         cta: 'Ask about availability', char: 'spud',
         cards: [
           { img: 'cards', h: 'Sensory play', p: 'Objects with different textures and shapes to discover words in English.' },
-          { img: 'music', h: 'Songs with actions', p: 'Simple tunes and rhythms to listen and move together.' },
-          { img: 'reading', h: 'Short stories', p: 'Short stories with big, interactive pictures, like lift-the-flap books.' },
+          { img: 'babySing', h: 'Songs with actions', p: 'Simple tunes and rhythms to listen and move together.' },
+          { img: 'flap', h: 'Short stories', p: 'Short stories with big, interactive pictures, like lift-the-flap books.' },
         ],
         facts: ['45 minutes a week', '3 to 4 babies of the same age', 'Each baby with their adult', 'Fixed weekly time, September to June'],
       },
@@ -432,8 +440,8 @@ export const T = {
         lead: 'From age 3 (I3), so they learn to love English with no pressure.',
         cta: 'Find a group for your child', char: 'eggy',
         cards: [
-          { img: 'board', h: 'Crafts and games', p: 'Using new words in fun, familiar situations.' },
-          { img: 'music', h: 'Songs and reading', p: 'Listening, singing and discovering stories together.' },
+          { img: 'crown', h: 'Crafts and games', p: 'Using new words in fun, familiar situations.' },
+          { img: 'kidsSing', h: 'Songs and reading', p: 'Listening, singing and discovering stories together.' },
           { img: 'notebook', h: 'Age-appropriate homework', p: 'A couple of worksheets and an easy reader each week, matched to age and level.' },
         ],
         facts: ['1 hour a week', '3 to 6 students of the same age and similar level', 'From age 3 (I3)', 'Fixed weekly time, September to June'],
@@ -459,9 +467,9 @@ export const T = {
         cta: 'Ask about dates and places', char: 'berry',
         items: [
           { id: 'christmas', img: 'postbox', h: 'Christmas camp', p: 'A few days of English during the Christmas holidays, with songs, games and seasonal crafts, like making Christmas cards.' },
-          { id: 'easter', img: 'cards', h: 'Easter workshop', p: 'We celebrate Easter the British way, with games, crafts and, of course, an Easter egg hunt.' },
+          { id: 'easter', img: 'easter', h: 'Easter workshop', p: 'We celebrate Easter the British way, with games, crafts and, of course, an Easter egg hunt.' },
           { id: 'summer', img: 'board', h: 'Summer camp', p: 'To play, make things and speak English when the school year ends, with water games to cool off.' },
-          { id: 'halloween', img: 'reading', h: 'Halloween workshop', p: 'Every year we run a Halloween workshop, with games and seasonal crafts.' },
+          { id: 'halloween', img: 'halloween', h: 'Halloween workshop', p: 'Every year we run a Halloween workshop, with games and seasonal crafts.' },
         ],
         datesNote: 'Dates, ages and places: [PENDENT: next camp dates]. Message us and we will let you know.',
       },
