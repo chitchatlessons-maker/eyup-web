@@ -18,11 +18,11 @@ export const NOINDEX = ['legal', 'privacy'];
 
 export const TOWNS = ['Sant Pere de Vilamajor', 'Sant Antoni de Vilamajor', 'Cardedeu', 'Llinars del Vallès', 'Santa Maria de Palautordera', 'Sant Esteve de Palautordera', 'Cànoves i Samalús'];
 
-// Personatges: un per etapa, amb el color de la seva targeta.
+// Personatges: Spud nadons, Eggy infants, Minty adolescents, Berry casals; un per etapa, amb el color de la seva targeta.
 export const CHARS = {
+  spud: { img: '/img/spud.webp', w: 480, h: 357, color: 't', tag: 'Spud is big-hearted, a little clumsy and always ready for a laugh.' },
   eggy: { img: '/img/eggy.webp', w: 383, h: 480, color: 'r', tag: 'Eggy is tall, curious and always the first to put a hand up.' },
   minty: { img: '/img/minty.webp', w: 411, h: 480, color: 'v', tag: 'Minty is calm and cool, and always has a song ready.' },
-  spud: { img: '/img/spud.webp', w: 480, h: 357, color: 't', tag: 'Spud is big-hearted, a little clumsy and always ready for a laugh.' },
   berry: { img: '/img/berry.webp', w: 480, h: 459, color: 'b', tag: 'Berry is small and quick, and never says no to a game.' },
 };
 
@@ -91,7 +91,7 @@ export const T = {
           { h: 'Primera classe', p: 'Cada setmana, el mateix dia i a la mateixa hora, de setembre a juny.' },
         ],
         gangTitle: 'Coneix la colla',
-        gangText: "L'Eggy, la Minty, l'Spud i la Berry ens acompanyen a classe. Cadascun té la seva manera de ser, com els nostres alumnes.",
+        gangText: "L'Spud, l'Eggy, la Minty i la Berry ens acompanyen a classe. Cadascun té la seva manera de ser, com els nostres alumnes.",
         campsTitle: 'Casals i tallers',
         campsText: "Nadal, Easter, summer camp i Halloween: durant l'any també compartim estones d'anglès, jocs i creativitat.",
         campsLink: 'Veure casals i tallers',
@@ -111,7 +111,7 @@ export const T = {
         desc: "Anglès per a nadons d'1 a 2 anys a Sant Pere de Vilamajor: cançons amb gestos, contes i activitats tàctils. 45 minuts amb el seu adult, grups de 3 a 4.",
         h1: "Anglès per a nadons d'1 a 2 anys, amb cançons i contes",
         lead: "Descobrir l'anglès jugant, amb melodies, imatges i el seu adult al costat.",
-        cta: 'Consulteu disponibilitat', char: 'eggy',
+        cta: 'Consulteu disponibilitat', char: 'spud',
         cards: [
           { img: 'cards', h: 'Activitats tàctils', p: 'Objectes de textures i formes diferents per descobrir paraules en anglès.' },
           { img: 'music', h: 'Cançons amb gestos', p: 'Melodies senzilles i ritmes per escoltar i moure’s junts.' },
@@ -124,7 +124,7 @@ export const T = {
         desc: "Classes d'anglès per a infants des de 3 anys a Sant Pere de Vilamajor: manualitats, jocs, cançons i lectura en grups de 3 a 6 alumnes. Escriviu-nos.",
         h1: "Classes d'anglès per a infants: manualitats, jocs i cançons",
         lead: "A partir d'Infantil I3 (3 anys), perquè estimin l'anglès sense pressió.",
-        cta: 'Busquem grup per al vostre fill', char: 'minty',
+        cta: 'Busquem grup per al vostre fill', char: 'eggy',
         cards: [
           { img: 'board', h: 'Manualitats i jocs', p: 'Viure el vocabulari en situacions properes i divertides.' },
           { img: 'music', h: 'Cançons i lectura', p: 'Escoltar, cantar i descobrir històries junts.' },
@@ -137,7 +137,7 @@ export const T = {
         desc: 'Anglès per a adolescents a Sant Pere de Vilamajor: conversa, jocs de taula, gramàtica, listening i writing en grups de 3 a 6. Parlem de grups i horaris.',
         h1: 'Anglès per a adolescents: conversa, jocs de taula i gramàtica',
         lead: 'Més conversa i pràctica real, amb un toc britànic i sense pressió.',
-        cta: 'Parlem de grups i horaris', char: 'spud',
+        cta: 'Parlem de grups i horaris', char: 'minty',
         cards: [
           { img: 'talk', h: 'Conversa', p: 'Parlar en anglès amb naturalitat per guanyar soltesa i confiança.' },
           { img: 'board', h: 'Jocs de taula', p: 'Dinàmiques en grup per pensar i comunicar-se jugant.' },
@@ -244,7 +244,7 @@ export const T = {
           { h: 'Primera clase', p: 'Cada semana, el mismo día y a la misma hora, de septiembre a junio.' },
         ],
         gangTitle: 'Conoce a la pandilla',
-        gangText: 'Eggy, Minty, Spud y Berry nos acompañan en clase. Cada uno tiene su manera de ser, como nuestros alumnos.',
+        gangText: 'Spud, Eggy, Minty y Berry nos acompañan en clase. Cada uno tiene su manera de ser, como nuestros alumnos.',
         campsTitle: 'Casales y talleres',
         campsText: 'Navidad, Easter, summer camp y Halloween: durante el año también compartimos ratos de inglés, juegos y creatividad.',
         campsLink: 'Ver casales y talleres',
@@ -264,7 +264,7 @@ export const T = {
         desc: 'Inglés para bebés de 1 a 2 años en Sant Pere de Vilamajor: canciones con gestos, cuentos y actividades táctiles. 45 minutos con su adulto, grupos de 3 a 4.',
         h1: 'Inglés para bebés de 1 a 2 años, con canciones y cuentos',
         lead: 'Descubrir el inglés jugando, con melodías, imágenes y su adulto al lado.',
-        cta: 'Consulta disponibilidad', char: 'eggy',
+        cta: 'Consulta disponibilidad', char: 'spud',
         cards: [
           { img: 'cards', h: 'Actividades táctiles', p: 'Objetos de texturas y formas diferentes para descubrir palabras en inglés.' },
           { img: 'music', h: 'Canciones con gestos', p: 'Melodías sencillas y ritmos para escuchar y moverse juntos.' },
@@ -277,7 +277,7 @@ export const T = {
         desc: 'Clases de inglés para niños desde 3 años en Sant Pere de Vilamajor: manualidades, juegos, canciones y lectura en grupos de 3 a 6 alumnos. Escríbenos.',
         h1: 'Clases de inglés para niños: manualidades, juegos y canciones',
         lead: 'A partir de Infantil I3 (3 años), para que disfruten del inglés sin presión.',
-        cta: 'Buscamos grupo para tu hijo', char: 'minty',
+        cta: 'Buscamos grupo para tu hijo', char: 'eggy',
         cards: [
           { img: 'board', h: 'Manualidades y juegos', p: 'Vivir el vocabulario en situaciones cercanas y divertidas.' },
           { img: 'music', h: 'Canciones y lectura', p: 'Escuchar, cantar y descubrir historias juntos.' },
@@ -290,7 +290,7 @@ export const T = {
         desc: 'Inglés para adolescentes en Sant Pere de Vilamajor: conversación, juegos de mesa, gramática, listening y writing en grupos de 3 a 6. Hablemos de horarios.',
         h1: 'Inglés para adolescentes: conversación, juegos de mesa y gramática',
         lead: 'Más conversación y práctica real, con un toque británico y sin presión.',
-        cta: 'Hablemos de grupos y horarios', char: 'spud',
+        cta: 'Hablemos de grupos y horarios', char: 'minty',
         cards: [
           { img: 'talk', h: 'Conversación', p: 'Hablar en inglés con naturalidad para ganar soltura y confianza.' },
           { img: 'board', h: 'Juegos de mesa', p: 'Dinámicas en grupo para pensar y comunicarse jugando.' },
@@ -397,7 +397,7 @@ export const T = {
           { h: 'First class', p: 'Every week, same day and time, from September to June.' },
         ],
         gangTitle: 'Meet the gang',
-        gangText: 'Eggy, Minty, Spud and Berry join us in class. Each of them has their own personality, just like our students.',
+        gangText: 'Spud, Eggy, Minty and Berry join us in class. Each of them has their own personality, just like our students.',
         campsTitle: 'Camps and workshops',
         campsText: 'Christmas, Easter, summer camp and Halloween: throughout the year we also share English, games and creativity.',
         campsLink: 'See camps and workshops',
@@ -417,7 +417,7 @@ export const T = {
         desc: 'English for babies aged 1 to 2 in Sant Pere de Vilamajor: songs with actions, stories and sensory play. 45 minutes with their adult, groups of 3 to 4.',
         h1: 'English for babies aged 1 to 2, with songs and stories',
         lead: 'Discovering English through play, tunes and pictures, with their adult by their side.',
-        cta: 'Ask about availability', char: 'eggy',
+        cta: 'Ask about availability', char: 'spud',
         cards: [
           { img: 'cards', h: 'Sensory play', p: 'Objects with different textures and shapes to discover words in English.' },
           { img: 'music', h: 'Songs with actions', p: 'Simple tunes and rhythms to listen and move together.' },
@@ -430,7 +430,7 @@ export const T = {
         desc: 'English classes for kids from age 3 in Sant Pere de Vilamajor: crafts, games, songs and reading in groups of 3 to 6. Message us on WhatsApp.',
         h1: 'English classes for kids: crafts, games and songs',
         lead: 'From age 3 (I3), so they learn to love English with no pressure.',
-        cta: 'Find a group for your child', char: 'minty',
+        cta: 'Find a group for your child', char: 'eggy',
         cards: [
           { img: 'board', h: 'Crafts and games', p: 'Using new words in fun, familiar situations.' },
           { img: 'music', h: 'Songs and reading', p: 'Listening, singing and discovering stories together.' },
@@ -443,7 +443,7 @@ export const T = {
         desc: 'English for teens in Sant Pere de Vilamajor: conversation, board games, grammar, listening and writing in groups of 3 to 6. Ask about groups and times.',
         h1: 'English for teens: conversation, board games and grammar',
         lead: 'More conversation and real practice, with a British touch and no pressure.',
-        cta: 'Ask about groups and times', char: 'spud',
+        cta: 'Ask about groups and times', char: 'minty',
         cards: [
           { img: 'talk', h: 'Conversation', p: 'Speaking English naturally to gain fluency and confidence.' },
           { img: 'board', h: 'Board games', p: 'Group activities to think and communicate through play.' },
