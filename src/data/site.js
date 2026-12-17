@@ -42,6 +42,7 @@ export const IMG = {
   kidsSing: { src: '/img/infants-canten-llibre.webp' },
   babyBook: { src: '/img/nadons-llibre.webp' },
   babySing: { src: '/img/nadons-cancons-gestos.webp' },
+  summer: { src: '/img/summer-camp-globus-aigua.webp' },
   flap: { src: '/img/nadons-conte-solapa.webp' },
 };
 
@@ -162,7 +163,7 @@ export const T = {
         items: [
           { id: 'nadal', img: 'postbox', h: 'Casal de Nadal', p: 'Uns dies d’anglès durant les vacances de Nadal, amb cançons, jocs i manualitats de temporada, com fer postals de Nadal.' },
           { id: 'easter', img: 'easter', h: "Taller d'Easter (Setmana Santa)", p: "Celebrem l'Easter a l'anglesa, amb jocs, manualitats i, és clar, la seva Easter egg hunt." },
-          { id: 'estiu', img: 'board', h: "Summer camp (casal d'estiu)", p: "Per jugar, crear i parlar anglès quan s'acaba el curs, amb jocs d'aigua per refrescar-nos." },
+          { id: 'estiu', img: 'summer', h: "Summer camp (casal d'estiu)", p: "Per jugar, crear i parlar anglès quan s'acaba el curs, amb jocs d'aigua per refrescar-nos." },
           { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curs fem un taller de Halloween, amb jocs i manualitats de temporada.' },
         ],
         datesNote: 'Dates, edats i places: [PENDENT: dates del pròxim casal]. Escriviu-nos i us avisem.',
@@ -315,7 +316,7 @@ export const T = {
         items: [
           { id: 'navidad', img: 'postbox', h: 'Casal de Navidad', p: 'Unos días de inglés durante las vacaciones de Navidad, con canciones, juegos y manualidades de temporada, como hacer postales navideñas.' },
           { id: 'easter', img: 'easter', h: 'Taller de Easter (Semana Santa)', p: 'Celebramos la Easter a la inglesa, con juegos, manualidades y, por supuesto, su Easter egg hunt.' },
-          { id: 'verano', img: 'board', h: 'Summer camp (casal de verano)', p: 'Para jugar, crear y hablar inglés cuando termina el curso, con juegos de agua para refrescarnos.' },
+          { id: 'verano', img: 'summer', h: 'Summer camp (casal de verano)', p: 'Para jugar, crear y hablar inglés cuando termina el curso, con juegos de agua para refrescarnos.' },
           { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curso hacemos un taller de Halloween, con juegos y manualidades de temporada.' },
         ],
         datesNote: 'Fechas, edades y plazas: [PENDENT: fechas del próximo casal]. Escríbenos y te avisamos.',
@@ -468,7 +469,7 @@ export const T = {
         items: [
           { id: 'christmas', img: 'postbox', h: 'Christmas camp', p: 'A few days of English during the Christmas holidays, with songs, games and seasonal crafts, like making Christmas cards.' },
           { id: 'easter', img: 'easter', h: 'Easter workshop', p: 'We celebrate Easter the British way, with games, crafts and, of course, an Easter egg hunt.' },
-          { id: 'summer', img: 'board', h: 'Summer camp', p: 'To play, make things and speak English when the school year ends, with water games to cool off.' },
+          { id: 'summer', img: 'summer', h: 'Summer camp', p: 'To play, make things and speak English when the school year ends, with water games to cool off.' },
           { id: 'halloween', img: 'halloween', h: 'Halloween workshop', p: 'Every year we run a Halloween workshop, with games and seasonal crafts.' },
         ],
         datesNote: 'Dates, ages and places: [PENDENT: next camp dates]. Message us and we will let you know.',
