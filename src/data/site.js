@@ -67,7 +67,7 @@ export const PHOTOS = {
   ],
   kids: [
     ph('aula-fonetica', 'Targetes de fonètica per completar paraules curtes', 'Tarjetas de fonética para completar palabras cortas', 'Phonics cards to complete short words'),
-    ph('aula-families-paraules', 'Targetes giratòries de famílies de paraules', 'Tarjetas giratorias de familias de palabras', 'Flip cards with word families'),
+    ph('aula-verbs-dibuixos', 'Targetes il·lustrades de verbs en anglès', 'Tarjetas ilustradas de verbos en inglés', 'Illustrated English verb cards'),
     ph('aula-joc-taula', 'Dos infants jugant a un joc de taula a classe', 'Dos niños jugando a un juego de mesa en clase', 'Two children playing a table game in class'),
   ],
   teens: [
