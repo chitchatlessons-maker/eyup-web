@@ -547,9 +547,9 @@ a.more{font-weight:700}
 .reviews .who{font-weight:700;margin-top:.6rem}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1.4rem}
 .small{font-size:.9rem;margin-top:1rem}
-.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin:0 auto 2rem;counter-reset:s;text-align:left}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin:0 auto 2rem;counter-reset:s;text-align:center}
 .steps li{background:var(--blanc);border-radius:22px;padding:1.4rem;position:relative;counter-increment:s;padding-top:3.4rem}
-.steps li::before{content:counter(s);position:absolute;top:.9rem;left:1.4rem;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--fosc);color:var(--blanc);display:flex;align-items:center;justify-content:center;font-weight:700}
+.steps li::before{content:counter(s);position:absolute;top:.9rem;left:50%;transform:translateX(-50%);width:2.1rem;height:2.1rem;border-radius:50%;background:var(--fosc);color:var(--blanc);display:flex;align-items:center;justify-content:center;font-weight:700}
 .steps h3{font-size:1.4rem}
 .gang{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
 .gang li{border-radius:26px;padding:1.4rem;border:2px solid rgba(46,49,88,.12)}
