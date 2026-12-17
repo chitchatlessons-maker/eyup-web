@@ -191,7 +191,7 @@ export const T = {
       legal: {
         title: 'Avís legal | Ey up!', desc: "Avís legal del web d'Ey up! From Hello to Fluent.", h1: 'Avís legal',
         sections: [
-          ['Titular del web', `Nom: [PENDENT: nom i cognoms o raó social]. NIF: [PENDENT]. Domicili: [PENDENT: domicili que indiqui el gestor]. Correu: contact.eyup@gmail.com. Telèfon: 611 002 210.`],
+          ['Titular del web', `Nom: Sheila Soria Caudet. NIF: 47818351V. Domicili: Carrer Catalunya 12, 08458 Sant Pere de Vilamajor (Barcelona). Correu: contact.eyup@gmail.com. Telèfon: 611 002 210.`],
           ['Activitat', "Classes d'anglès per a infants i joves a Sant Pere de Vilamajor i rodalia."],
           ['Condicions d’ús', 'Aquest web és informatiu. Qui el visita es compromet a fer-ne un ús correcte i d’acord amb la llei.'],
           ['Propietat intel·lectual', "Els textos, les il·lustracions, els personatges (Eggy, Minty, Spud i Berry) i el logotip són d'Ey up! From Hello to Fluent. No se'n permet la reproducció sense autorització."],
@@ -202,7 +202,7 @@ export const T = {
       privacy: {
         title: 'Política de privacitat | Ey up!', desc: "Política de privacitat del web d'Ey up! From Hello to Fluent.", h1: 'Política de privacitat',
         sections: [
-          ['Responsable', 'Ey up! From Hello to Fluent. Titular: [PENDENT: nom i NIF]. Correu: contact.eyup@gmail.com.'],
+          ['Responsable', 'Ey up! From Hello to Fluent. Titular: Sheila Soria Caudet (NIF 47818351V). Correu: contact.eyup@gmail.com.'],
           ['Quines dades tractem', 'Aquest web no té formularis ni recull dades. Si ens escriviu per WhatsApp, correu o telèfon, tractarem les dades que ens doneu (nom, telèfon, correu i edat de l’alumne) només per respondre-us i, si us inscriviu, per gestionar les classes.'],
           ['Base legal', 'El vostre consentiment en contactar-nos i, si us inscriviu, la relació de prestació del servei.'],
           ['Conservació', 'Mentre duri la relació i, després, el temps que exigeixi la llei.'],
@@ -342,7 +342,7 @@ export const T = {
       legal: {
         title: 'Aviso legal | Ey up!', desc: 'Aviso legal de la web de Ey up! From Hello to Fluent.', h1: 'Aviso legal',
         sections: [
-          ['Titular de la web', 'Nombre: [PENDENT: nombre y apellidos o razón social]. NIF: [PENDENT]. Domicilio: [PENDENT: domicilio que indique el gestor]. Correo: contact.eyup@gmail.com. Teléfono: 611 002 210.'],
+          ['Titular de la web', 'Nombre: Sheila Soria Caudet. NIF: 47818351V. Domicilio: Carrer Catalunya 12, 08458 Sant Pere de Vilamajor (Barcelona). Correo: contact.eyup@gmail.com. Teléfono: 611 002 210.'],
           ['Actividad', 'Clases de inglés para niños y jóvenes en Sant Pere de Vilamajor y alrededores.'],
           ['Condiciones de uso', 'Esta web es informativa. Quien la visita se compromete a hacer un uso correcto y conforme a la ley.'],
           ['Propiedad intelectual', 'Los textos, las ilustraciones, los personajes (Eggy, Minty, Spud y Berry) y el logotipo son de Ey up! From Hello to Fluent. No se permite su reproducción sin autorización.'],
@@ -353,7 +353,7 @@ export const T = {
       privacy: {
         title: 'Política de privacidad | Ey up!', desc: 'Política de privacidad de la web de Ey up! From Hello to Fluent.', h1: 'Política de privacidad',
         sections: [
-          ['Responsable', 'Ey up! From Hello to Fluent. Titular: [PENDENT: nombre y NIF]. Correo: contact.eyup@gmail.com.'],
+          ['Responsable', 'Ey up! From Hello to Fluent. Titular: Sheila Soria Caudet (NIF 47818351V). Correo: contact.eyup@gmail.com.'],
           ['Qué datos tratamos', 'Esta web no tiene formularios ni recoge datos. Si nos escribes por WhatsApp, correo o teléfono, trataremos los datos que nos des (nombre, teléfono, correo y edad del alumno) solo para responderte y, si te inscribes, para gestionar las clases.'],
           ['Base legal', 'Tu consentimiento al contactarnos y, si te inscribes, la relación de prestación del servicio.'],
           ['Conservación', 'Mientras dure la relación y, después, el tiempo que exija la ley.'],
@@ -493,7 +493,7 @@ export const T = {
       legal: {
         title: 'Legal notice | Ey up!', desc: 'Legal notice for the Ey up! From Hello to Fluent website.', h1: 'Legal notice',
         sections: [
-          ['Website owner', 'Name: [PENDENT: full name or company name]. Tax ID (NIF): [PENDENT]. Address: [PENDENT: address advised by the accountant]. Email: contact.eyup@gmail.com. Phone: +34 611 002 210.'],
+          ['Website owner', 'Name: Sheila Soria Caudet. Tax ID (NIF): 47818351V. Address: Carrer Catalunya 12, 08458 Sant Pere de Vilamajor (Barcelona), Spain. Email: contact.eyup@gmail.com. Phone: +34 611 002 210.'],
           ['Activity', 'English classes for children and teenagers in Sant Pere de Vilamajor and nearby towns.'],
           ['Terms of use', 'This website is for information. Visitors agree to use it properly and lawfully.'],
           ['Intellectual property', 'The texts, illustrations, characters (Eggy, Minty, Spud and Berry) and logo belong to Ey up! From Hello to Fluent. They may not be reproduced without permission.'],
@@ -504,7 +504,7 @@ export const T = {
       privacy: {
         title: 'Privacy policy | Ey up!', desc: 'Privacy policy for the Ey up! From Hello to Fluent website.', h1: 'Privacy policy',
         sections: [
-          ['Data controller', 'Ey up! From Hello to Fluent. Owner: [PENDENT: name and tax ID]. Email: contact.eyup@gmail.com.'],
+          ['Data controller', 'Ey up! From Hello to Fluent. Owner: Sheila Soria Caudet (NIF 47818351V). Email: contact.eyup@gmail.com.'],
           ['What data we process', "This website has no forms and collects no data. If you contact us by WhatsApp, email or phone, we use the data you give us (name, phone, email and the student's age) only to reply and, if you enrol, to manage the classes."],
           ['Legal basis', 'Your consent when contacting us and, if you enrol, the service relationship.'],
           ['Retention', 'For as long as the relationship lasts and then for the period required by law.'],
