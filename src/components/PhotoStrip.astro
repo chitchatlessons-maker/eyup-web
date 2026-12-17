@@ -1,0 +1,17 @@
+---
+import { PHOTOS, PHOTO_TITLE } from '../data/site.js';
+const { lang, page } = Astro.props;
+const list = PHOTOS[page] || [];
+const tt = PHOTO_TITLE[lang];
+---
+{list.length > 0 && (
+  <section class="c photos">
+    <div class="wrap">
+      <h2>{tt.h}</h2>
+      <p class="intro">{tt.p}</p>
+      <ul class="photo-grid">
+        {list.map((f) => <li><img src={f.src} alt={f.alt[lang]} width="720" height="720" loading="lazy" decoding="async"></li>)}
+      </ul>
+    </div>
+  </section>
+)}

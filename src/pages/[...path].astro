@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import PhotoStrip from '../components/PhotoStrip.astro';
 import WaIcon from '../components/WaIcon.astro';
 import { ROUTES, T, CHARS, IMG, REVIEWS, PHONE, PHONE_TXT, EMAIL, wa } from '../data/site.js';
 
@@ -98,6 +99,8 @@ const ill = (k) => IMG[k].src;
       </div>
     </section>
 
+    <PhotoStrip lang={lang} page="home" />
+
     <section class="collage c tear">
       <div class="wrap">
         <h2>{p.stepsTitle}</h2>
@@ -181,6 +184,7 @@ const ill = (k) => IMG[k].src;
         </div>
       </div>
     </section>
+    <PhotoStrip lang={lang} page={key} />
     <section class="alt c tear">
       <div class="wrap">
         <h2>{t.reviewsTitle}</h2>
@@ -232,6 +236,7 @@ const ill = (k) => IMG[k].src;
       </div>
       <p class="c note">{p.datesNote}</p>
     </section>
+    <PhotoStrip lang={lang} page="camps" />
   </>
 )}
 

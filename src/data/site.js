@@ -47,6 +47,41 @@ export const IMG = {
   flap: { src: '/img/nadons-conte-solapa.webp' },
 };
 
+// Fotos reals de l'aula ("finestreta"). Retallades a 720x720.
+export const PHOTO_TITLE = {
+  ca: { h: 'Una finestra a l\'aula', p: 'Així són les nostres classes: jocs, cartes i materials per aprendre anglès fent.' },
+  es: { h: 'Una ventana a nuestra aula', p: 'Así son nuestras clases: juegos, cartas y materiales para aprender inglés haciendo.' },
+  en: { h: 'A peek into our classroom', p: 'This is what our lessons look like: games, cards and hands-on materials to learn English by doing.' },
+};
+const ph = (f, ca, es, en) => ({ src: `/img/fotos/${f}.webp`, alt: { ca, es, en } });
+export const PHOTOS = {
+  home: [
+    ph('aula-puzzles-terra', 'Dos infants fent trencaclosques asseguts a terra', 'Dos niños haciendo puzles sentados en el suelo', 'Two children doing puzzles on the floor'),
+    ph('aula-lletres', 'Mans formant paraules en anglès amb fitxes de lletres', 'Manos formando palabras en inglés con fichas de letras', 'Hands building English words with letter tiles'),
+    ph('aula-qui-es-qui', 'Tauler del joc Who is it? preparat per jugar', 'Tablero del juego Who is it? listo para jugar', 'A Who is it? board ready to play'),
+  ],
+  babies: [
+    ph('aula-roda-emocions', 'Roda de les emocions amb cares i paraules en anglès', 'Rueda de las emociones con caras y palabras en inglés', 'Feelings wheel with faces and English words'),
+    ph('aula-botiga-joc', 'Joc de la botiga amb caixa enregistradora de joguina i fruites', 'Juego de la tienda con caja registradora de juguete y frutas', 'Shop game with a toy till and fruit cards'),
+    ph('aula-pintura', 'Mans pintant amb pots de pintura de colors', 'Manos pintando con botes de pintura de colores', 'Hands painting with pots of colourful paint'),
+  ],
+  kids: [
+    ph('aula-fonetica', 'Targetes de fonètica per completar paraules curtes', 'Tarjetas de fonética para completar palabras cortas', 'Phonics cards to complete short words'),
+    ph('aula-families-paraules', 'Targetes giratòries de famílies de paraules', 'Tarjetas giratorias de familias de palabras', 'Flip cards with word families'),
+    ph('aula-joc-taula', 'Dos infants jugant a un joc de taula a classe', 'Dos niños jugando a un juego de mesa en clase', 'Two children playing a table game in class'),
+  ],
+  teens: [
+    ph('aula-verbs-irregulars', 'Targetes de verbs irregulars en anglès', 'Tarjetas de verbos irregulares en inglés', 'English irregular verb cards'),
+    ph('aula-cluedo', 'Partida de cartes de detectius en anglès', 'Partida de cartas de detectives en inglés', 'A detective card game played in English'),
+    ph('aula-joc-estrategia', 'Joc d\'estratègia de taula a punt per jugar en anglès', 'Juego de estrategia de mesa listo para jugar en inglés', 'A strategy board game set up to play in English'),
+  ],
+  camps: [
+    ph('aula-memory', 'Joc de memòria amb cartes sobre la taula', 'Juego de memoria con cartas sobre la mesa', 'Memory game cards laid out on the table'),
+    ph('aula-preposicions', 'Targetes de preposicions en anglès', 'Tarjetas de preposiciones en inglés', 'English prepositions flashcards'),
+    ph('aula-parts-cos', 'Joc de memòria de les parts del cos', 'Juego de memoria de las partes del cuerpo', 'Body parts memory game'),
+  ],
+};
+
 // Ressenyes reals aportades per la Sheila. No es marquen com a dades estructurades.
 export const REVIEWS = [
   { name: 'Anna', lang: 'ca', text: "La meva filla va començar classes d'anglès a Ey Up! al setembre i he comprovat com evoluciona a nivell de vocabulari, pronunciació, comprensió i expressió oral. M'explica que a les classes juguen a diferents jocs mentre parlen anglès i que les classes són divertides. Com que són classes reduïdes, la mestra pot estar per l'alumnat. Cada setmana hi ha un parell de fitxes de deures i un llibre senzill que han de llegir, sempre programat per la Sheila i d'acord amb l'edat i el nivell. La veritat és que estem molt contents a casa amb la seva millora!" },
