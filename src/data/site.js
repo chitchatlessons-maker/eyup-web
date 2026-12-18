@@ -114,7 +114,7 @@ export const T = {
     waBtn: 'Escriviu-nos per WhatsApp', waShort: 'Escriviu-nos', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
     footerLegal: 'Avís legal', footerPrivacy: 'Privacitat',
     otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes.',
-    contactTitle: 'Parlem?', contactText: "Expliqueu-me l'edat i el nivell del vostre fill o filla i us dic quin grup hi pot encaixar.",
+    contactTitle: 'Parlem?', contactText: "Cada infant és diferent. Expliqueu-me com és el vostre i buscarem junts on encaixa millor.",
     where: 'Sant Pere de Vilamajor i rodalies',
     charAlt: (n) => `${n}, personatge d'Ey up!`,
     pages: {
@@ -139,7 +139,7 @@ export const T = {
           { img: 'songs', alt: '', h: 'Cançons i lectura', p: 'La música i les històries ajuden a escoltar, recordar i expressar-se amb naturalitat.' },
           { img: 'notebook', alt: '', h: 'Homework segons edat', p: "Propostes i lectura a casa adaptades a cada etapa per mantenir el contacte amb l'idioma entre classe i classe." },
         ],
-        stepsTitle: 'Com començar',
+        stepsTitle: 'Com començar', stepsText: 'Us ve de gust provar-ho? Escriviu-me i us explico com funcionen els grups.',
         steps: [
           { h: 'Escriviu-nos', p: "Per WhatsApp o correu, amb l'edat del vostre fill o filla." },
           { h: 'Trobem el grup', p: 'Mirem quin grup encaixa per edat, nivell i disponibilitat.' },
@@ -283,7 +283,7 @@ export const T = {
     waBtn: 'Escríbenos por WhatsApp', waShort: 'Escríbenos', waAria: 'Escríbenos por WhatsApp', callAria: 'Llama al',
     footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad',
     otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos.',
-    contactTitle: '¿Hablamos?', contactText: 'Cuéntame la edad y el nivel de tu hijo o hija y te digo qué grupo puede encajar.',
+    contactTitle: '¿Hablamos?', contactText: 'Cada niño es diferente. Cuéntame cómo es el tuyo y buscaremos juntos dónde encaja mejor.',
     where: 'Sant Pere de Vilamajor y alrededores',
     charAlt: (n) => `${n}, personaje de Ey up!`,
     pages: {
@@ -308,7 +308,7 @@ export const T = {
           { img: 'songs', h: 'Canciones y lectura', p: 'La música y las historias ayudan a escuchar, recordar y expresarse con naturalidad.' },
           { img: 'notebook', h: 'Homework según la edad', p: 'Propuestas y lectura en casa adaptadas a cada etapa para mantener el contacto con el idioma entre clase y clase.' },
         ],
-        stepsTitle: 'Cómo empezar',
+        stepsTitle: 'Cómo empezar', stepsText: '¿Os apetece probarlo? Escribidme y os explico cómo funcionan los grupos.',
         steps: [
           { h: 'Escríbenos', p: 'Por WhatsApp o correo, con la edad de tu hijo o hija.' },
           { h: 'Buscamos el grupo', p: 'Vemos qué grupo encaja por edad, nivel y disponibilidad.' },
@@ -452,7 +452,7 @@ export const T = {
     waBtn: 'Message us on WhatsApp', waShort: 'Message us', waAria: 'Message us on WhatsApp', callAria: 'Call',
     footerLegal: 'Legal notice', footerPrivacy: 'Privacy',
     otherStages: 'Other ages', reviewsTitle: 'What families say', reviewsNote: 'Real reviews from our students’ families (originals in Catalan and Spanish).',
-    contactTitle: 'Shall we talk?', contactText: "Tell me your child's age and level and I'll tell you which group could fit.",
+    contactTitle: 'Shall we talk?', contactText: "Every child is different. Tell me about yours and together we'll find where they fit best.",
     where: 'Sant Pere de Vilamajor and nearby towns',
     charAlt: (n) => `${n}, an Ey up! character`,
     pages: {
@@ -477,7 +477,7 @@ export const T = {
           { img: 'songs', h: 'Songs and reading', p: 'Music and stories help children listen, remember and express themselves naturally.' },
           { img: 'notebook', h: 'Age-appropriate homework', p: 'Activities and reading at home, suited to each stage, to keep in touch with English between lessons.' },
         ],
-        stepsTitle: 'How to start',
+        stepsTitle: 'How to start', stepsText: "Fancy giving it a try? Drop me a message and I'll explain how the groups work.",
         steps: [
           { h: 'Message us', p: "On WhatsApp or by email, with your child's age." },
           { h: 'We find the group', p: 'We look at which group fits by age, level and availability.' },
