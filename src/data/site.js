@@ -165,7 +165,7 @@ export const T = {
         ],
       },
       babies: {
-        contactBtn: 'Reserveu la vostra plaça',
+        contactBtn: 'Reserveu la vostra plaça', contactText: 'Us ve de gust compartir una estona en anglès amb el vostre petit?', cardsIntro: "Voleu descobrir l'anglès junts, cantant i jugant?",
         title: "Anglès per a nadons d'1 a 2 anys a Vilamajor | Ey up!",
         desc: "Anglès per a nadons d'1 a 2 anys a Sant Pere de Vilamajor: cançons amb gestos, contes i activitats tàctils. 45 minuts amb el seu adult, grups de 3 a 4.",
         h1: "Anglès per a nadons d'1 a 2 anys, amb cançons i contes",
@@ -340,7 +340,7 @@ export const T = {
         ],
       },
       babies: {
-        contactBtn: 'Reserva tu plaza',
+        contactBtn: 'Reserva tu plaza', contactText: '¿Te apetece compartir un rato en inglés con tu peque?', cardsIntro: '¿Queréis descubrir el inglés juntos, cantando y jugando?',
         title: 'Inglés para bebés de 1 a 2 años en Vilamajor | Ey up!',
         desc: 'Inglés para bebés de 1 a 2 años en Sant Pere de Vilamajor: canciones con gestos, cuentos y actividades táctiles. 45 minutos con su adulto, grupos de 3 a 4.',
         h1: 'Inglés para bebés de 1 a 2 años, con canciones y cuentos',
@@ -515,7 +515,7 @@ export const T = {
         ],
       },
       babies: {
-        contactBtn: 'Book your place',
+        contactBtn: 'Book your place', contactText: 'Fancy sharing some time in English with your little one?', cardsIntro: 'Want to discover English together, singing and playing?',
         title: 'English for babies aged 1-2 in Vilamajor | Ey up!',
         desc: 'English for babies aged 1 to 2 in Sant Pere de Vilamajor: songs with actions, stories and sensory play. 45 minutes with their adult, groups of 3 to 4.',
         h1: 'English for babies aged 1 to 2, with songs and stories',
