@@ -243,7 +243,7 @@ export const T = {
           "## Amb les famílies",
           "Parlem sovint, i veieu en el dia a dia el que anem treballant. Si no coincidim gaire, us faig un petit informe o ens reunim sempre que ho necessiteu.",
         ],
-        notForTitle: 'Potser no som per a vosaltres si…',
+        notForTitle: 'Les nostres classes no encaixaran amb vosaltres si…',
         notFor: [
           'Busqueu un aprenentatge tradicional, centrat a memoritzar regles.',
           "Per a vosaltres, aprendre anglès és només aprovar exàmens.",
@@ -412,7 +412,7 @@ export const T = {
           "## Con las familias",
           "Hablamos a menudo, y veis en el día a día lo que vamos trabajando. Si no coincidimos mucho, os hago un pequeño informe o nos reunimos siempre que lo necesitéis.",
         ],
-        notForTitle: 'Quizá no somos para vosotros si…',
+        notForTitle: 'Nuestras clases no encajarán con vosotros si…',
         notFor: [
           'Buscáis un aprendizaje tradicional, centrado en memorizar reglas.',
           'Para vosotros, aprender inglés es solo aprobar exámenes.',
@@ -581,7 +581,7 @@ export const T = {
           "## With families",
           "We talk often, and you can see day to day what we're working on. If we don't see each other much, I write a short report or we meet whenever you need.",
         ],
-        notForTitle: "We might not be for you if…",
+        notForTitle: "Our classes won't be the right fit for you if…",
         notFor: [
           'You want traditional learning based on memorising rules.',
           'For you, learning English is only about passing exams.',
