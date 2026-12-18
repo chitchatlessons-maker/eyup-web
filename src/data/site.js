@@ -473,7 +473,7 @@ export const T = {
         desc: 'English classes in groups of 3 to 6 in Sant Pere de Vilamajor, from age 1 to teens. Games, songs, stories and a British touch. Message us on WhatsApp.',
         h1: 'English classes for children and teens in Sant Pere de Vilamajor',
         lead: 'A place where English is part of the fun, from age 1 to the teenage years, in small groups and at each child’s own pace.',
-        quote: 'We believe children and teenagers learn best when they are involved, curious and enjoying what they do, with no pressure.',
+        quote: 'We believe children and teenagers learn best when they’re fully engaged, curious and enjoying what they do, with no pressure.',
         stagesTitle: 'Who comes to class?',
         towns: 'Families come from Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera and Cànoves i Samalús.',
         whyTitle: 'Why Ey up!?',
