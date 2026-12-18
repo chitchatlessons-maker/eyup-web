@@ -244,7 +244,7 @@ export const T = {
         title: 'Avís legal | Ey up!', desc: "Avís legal del web d'Ey up! From Hello to Fluent.", h1: 'Avís legal',
         sections: [
           ['Titular del web', `Nom: Sheila Soria Caudet. NIF: 47818351V. Domicili: Carrer Catalunya 12, 08458 Sant Pere de Vilamajor (Barcelona). Correu: contact.eyup@gmail.com. Telèfon: 611 002 210.`],
-          ['Activitat', "Classes d'anglès per a infants i joves a Sant Pere de Vilamajor i rodalia."],
+          ['Activitat', "Classes d'anglès per a infants i joves a Sant Pere de Vilamajor i rodalies."],
           ['Condicions d’ús', 'Aquest web és informatiu. Qui el visita es compromet a fer-ne un ús correcte i d’acord amb la llei.'],
           ['Propietat intel·lectual', "Els textos, les il·lustracions, els personatges (Eggy, Minty, Spud i Berry) i el logotip són d'Ey up! From Hello to Fluent. No se'n permet la reproducció sense autorització."],
           ['Enllaços externs', 'Els botons de WhatsApp porten a un servei extern (WhatsApp), amb les seves pròpies condicions.'],
