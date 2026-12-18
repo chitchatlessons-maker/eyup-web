@@ -45,6 +45,7 @@ export const IMG = {
   summer: { src: '/img/summer-camp-globus-aigua.webp' },
   tactile: { src: '/img/nadons-activitats-tactils.webp' },
   xmas: { src: '/img/nadal-postals.webp' },
+  songs: { src: '/img/cancons-mans-amunt.webp' },
   flap: { src: '/img/nadons-conte-solapa.webp' },
 };
 
@@ -130,7 +131,7 @@ export const T = {
         howTitle: 'Com treballem',
         how: [
           { img: 'origami', alt: '', h: 'Jocs i manualitats', p: "Aprenem jugant, creant i experimentant per entendre l'anglès en situacions reals i properes." },
-          { img: 'reading', alt: '', h: 'Cançons i lectura', p: 'La música i les històries ajuden a escoltar, recordar i expressar-se amb naturalitat.' },
+          { img: 'songs', alt: '', h: 'Cançons i lectura', p: 'La música i les històries ajuden a escoltar, recordar i expressar-se amb naturalitat.' },
           { img: 'notebook', alt: '', h: 'Homework segons edat', p: "Propostes i lectura a casa adaptades a cada etapa per mantenir el contacte amb l'idioma sense pressió." },
         ],
         stepsTitle: 'Com començar',
@@ -281,7 +282,7 @@ export const T = {
         howTitle: 'Cómo trabajamos',
         how: [
           { img: 'origami', h: 'Juegos y manualidades', p: 'Aprendemos jugando, creando y experimentando para entender el inglés en situaciones reales y cercanas.' },
-          { img: 'reading', h: 'Canciones y lectura', p: 'La música y las historias ayudan a escuchar, recordar y expresarse con naturalidad.' },
+          { img: 'songs', h: 'Canciones y lectura', p: 'La música y las historias ayudan a escuchar, recordar y expresarse con naturalidad.' },
           { img: 'notebook', h: 'Homework según la edad', p: 'Propuestas y lectura en casa adaptadas a cada etapa para mantener el contacto con el idioma sin presión.' },
         ],
         stepsTitle: 'Cómo empezar',
@@ -432,7 +433,7 @@ export const T = {
         howTitle: 'How we work',
         how: [
           { img: 'origami', h: 'Games and crafts', p: 'We learn by playing, making and trying things out, using English in real, familiar situations.' },
-          { img: 'reading', h: 'Songs and reading', p: 'Music and stories help children listen, remember and express themselves naturally.' },
+          { img: 'songs', h: 'Songs and reading', p: 'Music and stories help children listen, remember and express themselves naturally.' },
           { img: 'notebook', h: 'Age-appropriate homework', p: 'Activities and reading at home, suited to each stage, to keep in touch with English with no pressure.' },
         ],
         stepsTitle: 'How to start',
