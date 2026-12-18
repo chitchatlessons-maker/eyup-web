@@ -143,7 +143,7 @@ export const T = {
         steps: [
           { h: 'Escriviu-nos', p: "Per WhatsApp o correu, amb l'edat del vostre fill o filla i la vostra disponibilitat horària. Us resoldrem tots els dubtes que tingueu." },
           { h: 'Trobem el grup', p: 'Mirem quin grup encaixa per edat, nivell i disponibilitat.' },
-          { h: 'Primera classe', p: 'Comenceu quan hi hagi plaça i, a partir d’aquí, cada setmana el mateix dia i a la mateixa hora, de setembre a juny.' },
+          { h: 'Primera classe', p: 'Us donem la benvinguda al grup!' },
         ],
         gangTitle: 'Coneix la colla',
         gangText: "L'Spud, l'Eggy, la Minty i la Berry ens acompanyen a classe. Cadascun té la seva manera de ser, com els nostres alumnes.",
@@ -313,7 +313,7 @@ export const T = {
         steps: [
           { h: 'Escríbenos', p: 'Por WhatsApp o correo, con la edad de tu hijo o hija y tu disponibilidad horaria. Resolveremos todas tus dudas.' },
           { h: 'Buscamos el grupo', p: 'Vemos qué grupo encaja por edad, nivel y disponibilidad.' },
-          { h: 'Primera clase', p: 'Empezáis en cuanto haya plaza y, a partir de ahí, cada semana el mismo día y a la misma hora, de septiembre a junio.' },
+          { h: 'Primera clase', p: '¡Os damos la bienvenida al grupo!' },
         ],
         gangTitle: 'Conoce a la pandilla',
         gangText: 'Spud, Eggy, Minty y Berry nos acompañan en clase. Cada uno tiene su manera de ser, como nuestros alumnos.',
@@ -483,7 +483,7 @@ export const T = {
         steps: [
           { h: 'Message us', p: "On WhatsApp or by email, with your child's age and the times that suit you. We'll answer any questions you have." },
           { h: 'We find the group', p: 'We look at which group fits by age, level and availability.' },
-          { h: 'First class', p: 'Start as soon as there’s a place, then every week on the same day and time, from September to June.' },
+          { h: 'First class', p: 'Welcome to the group!' },
         ],
         gangTitle: 'Meet the gang',
         gangText: 'Spud, Eggy, Minty and Berry join us in class. Each of them has their own personality, just like our students.',
