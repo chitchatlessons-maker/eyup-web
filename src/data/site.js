@@ -111,7 +111,7 @@ export const T = {
   ca: {
     langName: 'Català', skip: 'Salta al contingut', menu: 'Principal', langNav: 'Idioma',
     nav: { home: 'Inici', babies: 'Babies & toddlers', kids: 'Infants', teens: 'Adolescents', camps: 'Casals i tallers', about: 'Qui soc' },
-    waBtn: 'Escriviu-nos per WhatsApp', waShort: 'Escriviu-nos', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
+    waBtn: 'Escriviu-nos', waShort: 'Escriviu-nos', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
     footerLegal: 'Avís legal', footerPrivacy: 'Privacitat',
     otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes.',
     contactTitle: 'Parlem?', contactText: "Cada infant és diferent. Expliqueu-me com és el vostre i buscarem junts on encaixa millor.",
@@ -281,7 +281,7 @@ export const T = {
   es: {
     langName: 'Castellano', skip: 'Saltar al contenido', menu: 'Principal', langNav: 'Idioma',
     nav: { home: 'Inicio', babies: 'Bebés', kids: 'Niños', teens: 'Adolescentes', camps: 'Casales y talleres', about: 'Quién soy' },
-    waBtn: 'Escríbenos por WhatsApp', waShort: 'Escríbenos', waAria: 'Escríbenos por WhatsApp', callAria: 'Llama al',
+    waBtn: 'Escríbenos', waShort: 'Escríbenos', waAria: 'Escríbenos por WhatsApp', callAria: 'Llama al',
     footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad',
     otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos.',
     contactTitle: '¿Hablamos?', contactText: 'Cada niño es diferente. Cuéntame cómo es el tuyo y buscaremos juntos dónde encaja mejor.',
@@ -451,7 +451,7 @@ export const T = {
   en: {
     langName: 'English', skip: 'Skip to content', menu: 'Main', langNav: 'Language',
     nav: { home: 'Home', babies: 'Babies & toddlers', kids: 'Kids', teens: 'Teens', camps: 'Camps & workshops', about: 'About me' },
-    waBtn: 'Message us on WhatsApp', waShort: 'Message us', waAria: 'Message us on WhatsApp', callAria: 'Call',
+    waBtn: 'Message us', waShort: 'Message us', waAria: 'Message us on WhatsApp', callAria: 'Call',
     footerLegal: 'Legal notice', footerPrivacy: 'Privacy',
     otherStages: 'Other ages', reviewsTitle: 'What families say', reviewsNote: 'Real reviews from our students’ families (originals in Catalan and Spanish).',
     contactTitle: 'Shall we talk?', contactText: "Every child is different. Tell me about yours and together we'll find where they fit best.",
