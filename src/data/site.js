@@ -141,7 +141,7 @@ export const T = {
         ],
         stepsTitle: 'Com començar', stepsText: 'Us ve de gust provar-ho? Escriviu-me i us explico com funcionen els grups.',
         steps: [
-          { h: 'Escriviu-nos', p: "Per WhatsApp o correu, amb l'edat del vostre fill o filla." },
+          { h: 'Escriviu-nos', p: "Per WhatsApp o correu, amb l'edat del vostre fill o filla i la vostra disponibilitat horària." },
           { h: 'Trobem el grup', p: 'Mirem quin grup encaixa per edat, nivell i disponibilitat.' },
           { h: 'Primera classe', p: 'Comenceu quan hi hagi plaça i, a partir d’aquí, cada setmana el mateix dia i a la mateixa hora, de setembre a juny.' },
         ],
@@ -311,7 +311,7 @@ export const T = {
         ],
         stepsTitle: 'Cómo empezar', stepsText: '¿Te apetece probarlo? Escríbeme y te explico cómo funcionan los grupos.',
         steps: [
-          { h: 'Escríbenos', p: 'Por WhatsApp o correo, con la edad de tu hijo o hija.' },
+          { h: 'Escríbenos', p: 'Por WhatsApp o correo, con la edad de tu hijo o hija y tu disponibilidad horaria.' },
           { h: 'Buscamos el grupo', p: 'Vemos qué grupo encaja por edad, nivel y disponibilidad.' },
           { h: 'Primera clase', p: 'Empezáis en cuanto haya plaza y, a partir de ahí, cada semana el mismo día y a la misma hora, de septiembre a junio.' },
         ],
@@ -481,7 +481,7 @@ export const T = {
         ],
         stepsTitle: 'How to start', stepsText: "Fancy giving it a try? Drop me a message and I'll explain how the groups work.",
         steps: [
-          { h: 'Message us', p: "On WhatsApp or by email, with your child's age." },
+          { h: 'Message us', p: "On WhatsApp or by email, with your child's age and the times that suit you." },
           { h: 'We find the group', p: 'We look at which group fits by age, level and availability.' },
           { h: 'First class', p: 'Start as soon as there’s a place, then every week on the same day and time, from September to June.' },
         ],
