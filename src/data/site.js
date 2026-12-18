@@ -55,6 +55,11 @@ export const PHOTO_TITLE = {
   es: { h: 'Una ventana a nuestra aula', p: 'Así son nuestras clases: juegos, cartas y materiales para aprender inglés haciendo.' },
   en: { h: 'A peek into our classroom', p: 'This is what our lessons look like: games, cards and hands-on materials to learn English by doing.' },
 };
+export const PHOTO_TITLE_CAMPS = {
+  ca: { h: 'Així són els nostres casals', p: 'Jocs a la gespa, aigua, manualitats i molt d\'anglès.' },
+  es: { h: 'Así son nuestros casales', p: 'Juegos en el césped, agua, manualidades y mucho inglés.' },
+  en: { h: 'A peek at our camps', p: 'Games on the grass, water play, crafts and plenty of English.' },
+};
 const ph = (f, ca, es, en) => ({ src: `/img/fotos/${f}.webp`, alt: { ca, es, en } });
 export const PHOTOS = {
   home: [
@@ -138,7 +143,7 @@ export const T = {
         steps: [
           { h: 'Escriviu-nos', p: "Per WhatsApp o correu, amb l'edat del vostre fill o filla." },
           { h: 'Trobem el grup', p: 'Mirem quin grup encaixa per edat, nivell i disponibilitat.' },
-          { h: 'Primera classe', p: 'Cada setmana, el mateix dia i a la mateixa hora, de setembre a juny.' },
+          { h: 'Primera classe', p: 'Comenceu quan hi hagi plaça i, a partir d’aquí, cada setmana el mateix dia i a la mateixa hora, de setembre a juny.' },
         ],
         gangTitle: 'Coneix la colla',
         gangText: "L'Spud, l'Eggy, la Minty i la Berry ens acompanyen a classe. Cadascun té la seva manera de ser, com els nostres alumnes.",
@@ -174,7 +179,7 @@ export const T = {
         desc: "Classes d'anglès per a infants des de 3 anys a Sant Pere de Vilamajor: manualitats, jocs, cançons i lectura en grups de 3 a 6 alumnes. Escriviu-nos.",
         h1: "Classes d'anglès per a infants: manualitats, jocs i cançons",
         lead: "A partir d'Infantil I3 (3 anys), perquè s'enamorin de l'anglès des de ben petits.",
-        cta: 'Busquem grup per al vostre fill', char: 'eggy',
+        cta: 'Busquem el seu grup', char: 'eggy',
         cards: [
           { img: 'crown', h: 'Manualitats i jocs', p: 'Fer servir el vocabulari mentre retallem, enganxem i juguem.' },
           { img: 'kidsSing', h: 'Cançons i lectura', p: 'Escoltar, cantar i descobrir històries junts.' },
@@ -191,7 +196,7 @@ export const T = {
         cards: [
           { img: 'talk', h: 'Conversa', p: 'Parlar en anglès amb naturalitat per guanyar soltesa i confiança.' },
           { img: 'board', h: 'Jocs de taula', p: 'Dinàmiques en grup per pensar i comunicar-se jugant.' },
-          { img: 'listen', h: 'Gramàtica, listening i writing', p: "Consolidem l'estructura de l'idioma, amb lectura i homework segons l'edat." },
+          { img: 'listen', h: 'Gramàtica, listening i writing', p: "Consolidem l'estructura de l'idioma, amb lectura i homework segons el nivell." },
         ],
         facts: ['Generalment 1 hora i mitja setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Horari fix de setembre a juny'],
       },
@@ -199,11 +204,11 @@ export const T = {
         title: "Casals i tallers d'anglès a Sant Pere de Vilamajor | Ey up!",
         desc: "Casals i tallers d'anglès a Sant Pere de Vilamajor: Nadal, Easter, summer camp i Halloween, amb jocs, cançons i manualitats. Consulteu dates i places.",
         h1: "Casals i tallers d'anglès durant tot l'any",
-        lead: "Una manera diferent de gaudir de l'anglès a les vacances, tant si ja veniu a classe com si encara no. Anem publicant les dates quan es concreten.",
+        lead: "Una manera diferent de gaudir de l'anglès a les vacances, tant si ja veniu a classe com si encara no.",
         cta: 'Pregunteu dates i places', char: 'berry',
         items: [
           { id: 'nadal', img: 'xmas', h: 'Casal de Nadal', p: 'Cançons, jocs i manualitats nadalenques en anglès durant les festes, com fer i escriure postals de Nadal.' },
-          { id: 'easter', img: 'easter', h: "Taller d'Easter (Setmana Santa)", p: "Celebrem l'Easter a l'anglesa, amb jocs, manualitats i, és clar, la seva Easter egg hunt." },
+          { id: 'easter', img: 'easter', h: "Taller d'Easter (Setmana Santa)", p: "Celebrem l'Easter a l'anglesa, amb jocs, manualitats i, és clar, l’Easter egg hunt de tradició." },
           { id: 'estiu', img: 'summer', h: "Summer camp (casal d'estiu)", p: "Per jugar, crear i parlar anglès quan s'acaba el curs, amb jocs d'aigua per refrescar-nos." },
           { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curs celebrem Halloween amb un taller ple d’activitats i vocabulari terrorífic.' },
         ],
@@ -211,9 +216,9 @@ export const T = {
       },
       about: {
         title: "Qui soc: Sheila, professora d'anglès a Vilamajor | Ey up!",
-        desc: "Soc la Sheila, d'Ey up!: vaig viure 8 anys a Anglaterra i porto a classe les cançons, els contes i les tradicions que hi vaig viure amb els meus fills.",
+        desc: "Soc la Sheila, d'Ey up!: vaig viure 8 anys a Anglaterra i porto a classe les cançons, els contes i les tradicions que hi vam compartir amb els meus fills.",
         h1: 'Hola! Soc la Sheila',
-        lead: "Faig classes d'anglès a Sant Pere de Vilamajor perquè els infants el visquin i en gaudeixin.",
+        lead: "Faig classes d'anglès a Sant Pere de Vilamajor perquè infants i joves el visquin i en gaudeixin.",
         body: [
           "Durant **8 anys** vaig viure a Anglaterra, i allà van néixer els meus fills. Hi vaig aprendre l'anglès del dia a dia: el del pati de l'escola, el de les botigues i el de les cançons de bressol.",
           "M'apassiona la llengua, soc creativa i sempre he estat envoltada de jocs i infants. M'encanta veure com evolucionen, des del primer \"Hello!\" fins que s'atreveixen a parlar.",
@@ -289,7 +294,7 @@ export const T = {
         steps: [
           { h: 'Escríbenos', p: 'Por WhatsApp o correo, con la edad de tu hijo o hija.' },
           { h: 'Buscamos el grupo', p: 'Vemos qué grupo encaja por edad, nivel y disponibilidad.' },
-          { h: 'Primera clase', p: 'Cada semana, el mismo día y a la misma hora, de septiembre a junio.' },
+          { h: 'Primera clase', p: 'Empezáis en cuanto haya plaza y, a partir de ahí, cada semana el mismo día y a la misma hora, de septiembre a junio.' },
         ],
         gangTitle: 'Conoce a la pandilla',
         gangText: 'Spud, Eggy, Minty y Berry nos acompañan en clase. Cada uno tiene su manera de ser, como nuestros alumnos.',
@@ -325,7 +330,7 @@ export const T = {
         desc: 'Clases de inglés para niños desde 3 años en Sant Pere de Vilamajor: manualidades, juegos, canciones y lectura en grupos de 3 a 6 alumnos. Escríbenos.',
         h1: 'Clases de inglés para niños: manualidades, juegos y canciones',
         lead: 'A partir de Infantil I3 (3 años), para que se enamoren del inglés desde bien pequeños.',
-        cta: 'Buscamos grupo para tu hijo', char: 'eggy',
+        cta: 'Buscamos su grupo', char: 'eggy',
         cards: [
           { img: 'crown', h: 'Manualidades y juegos', p: 'Usar el vocabulario mientras recortamos, pegamos y jugamos.' },
           { img: 'kidsSing', h: 'Canciones y lectura', p: 'Escuchar, cantar y descubrir historias juntos.' },
@@ -342,7 +347,7 @@ export const T = {
         cards: [
           { img: 'talk', h: 'Conversación', p: 'Hablar en inglés con naturalidad para ganar soltura y confianza.' },
           { img: 'board', h: 'Juegos de mesa', p: 'Dinámicas en grupo para pensar y comunicarse jugando.' },
-          { img: 'listen', h: 'Gramática, listening y writing', p: 'Consolidamos la estructura del idioma, con lectura y homework según la edad.' },
+          { img: 'listen', h: 'Gramática, listening y writing', p: 'Consolidamos la estructura del idioma, con lectura y homework según el nivel.' },
         ],
         facts: ['Generalmente 1 hora y media semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Horario fijo de septiembre a junio'],
       },
@@ -350,11 +355,11 @@ export const T = {
         title: 'Casales y talleres de inglés en Sant Pere de Vilamajor | Ey up!',
         desc: 'Casales y talleres de inglés en Sant Pere de Vilamajor: Navidad, Easter, summer camp y Halloween, con juegos, canciones y manualidades. Pregunta fechas.',
         h1: 'Casales y talleres de inglés durante todo el año',
-        lead: 'Una forma distinta de disfrutar del inglés en vacaciones, tanto si ya venís a clase como si todavía no. Publicamos las fechas cuando se concretan.',
+        lead: 'Una forma distinta de disfrutar del inglés en vacaciones, tanto si ya venís a clase como si todavía no.',
         cta: 'Pregunta fechas y plazas', char: 'berry',
         items: [
           { id: 'navidad', img: 'xmas', h: 'Casal de Navidad', p: 'Canciones, juegos y manualidades navideñas en inglés durante las fiestas, como hacer y escribir postales de Navidad.' },
-          { id: 'easter', img: 'easter', h: 'Taller de Easter (Semana Santa)', p: 'Celebramos la Easter a la inglesa, con juegos, manualidades y, por supuesto, su Easter egg hunt.' },
+          { id: 'easter', img: 'easter', h: 'Taller de Easter (Semana Santa)', p: 'Celebramos la Easter a la inglesa, con juegos, manualidades y, por supuesto, la tradicional Easter egg hunt.' },
           { id: 'verano', img: 'summer', h: 'Summer camp (casal de verano)', p: 'Para jugar, crear y hablar inglés cuando termina el curso, con juegos de agua para refrescarnos.' },
           { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curso celebramos Halloween con un taller lleno de actividades y vocabulario terrorífico.' },
         ],
@@ -362,9 +367,9 @@ export const T = {
       },
       about: {
         title: 'Quién soy: Sheila, profesora de inglés en Vilamajor | Ey up!',
-        desc: 'Soy Sheila, de Ey up!: viví 8 años en Inglaterra y llevo a clase las canciones, los cuentos y las tradiciones que viví allí con mis hijos.',
+        desc: 'Soy Sheila, de Ey up!: viví 8 años en Inglaterra y llevo a clase las canciones, los cuentos y las tradiciones que compartí allí con mis hijos.',
         h1: '¡Hola! Soy Sheila',
-        lead: 'Doy clases de inglés en Sant Pere de Vilamajor para que los niños lo vivan y lo disfruten.',
+        lead: 'Doy clases de inglés en Sant Pere de Vilamajor para que niños y jóvenes lo vivan y lo disfruten.',
         body: [
           'Durante **8 años** viví en Inglaterra, y allí nacieron mis hijos. Allí aprendí el inglés del día a día: el del patio del colegio, el de las tiendas y el de las nanas.',
           'Me apasiona la lengua, soy creativa y siempre he estado rodeada de juegos y niños. Me encanta ver cómo evolucionan, desde el primer "Hello!" hasta que se atreven a hablar.',
@@ -440,7 +445,7 @@ export const T = {
         steps: [
           { h: 'Message us', p: "On WhatsApp or by email, with your child's age." },
           { h: 'We find the group', p: 'We look at which group fits by age, level and availability.' },
-          { h: 'First class', p: 'Every week, same day and time, from September to June.' },
+          { h: 'First class', p: 'Start as soon as there’s a place, then every week on the same day and time, from September to June.' },
         ],
         gangTitle: 'Meet the gang',
         gangText: 'Spud, Eggy, Minty and Berry join us in class. Each of them has their own personality, just like our students.',
@@ -493,7 +498,7 @@ export const T = {
         cards: [
           { img: 'talk', h: 'Conversation', p: 'Speaking English naturally to gain fluency and confidence.' },
           { img: 'board', h: 'Board games', p: 'Group activities to think and communicate through play.' },
-          { img: 'listen', h: 'Grammar, listening and writing', p: 'We build a solid structure, with reading and age-appropriate homework.' },
+          { img: 'listen', h: 'Grammar, listening and writing', p: 'We build a solid structure, with reading and homework matched to their level.' },
         ],
         facts: ['Usually 1 hour and a half a week', '3 to 6 students of the same age and similar level', 'Fixed weekly time, September to June'],
       },
@@ -501,7 +506,7 @@ export const T = {
         title: 'English camps and workshops in Sant Pere de Vilamajor | Ey up!',
         desc: 'English camps and workshops in Sant Pere de Vilamajor: Christmas, Easter, summer camp and Halloween, with games, songs and crafts. Ask about dates.',
         h1: 'English camps and workshops all year round',
-        lead: 'A different way to enjoy English in the holidays, whether you already come to class or not. We post the dates as soon as they are set.',
+        lead: 'A different way to enjoy English in the holidays, whether you already come to class or not.',
         cta: 'Ask about dates and places', char: 'berry',
         items: [
           { id: 'christmas', img: 'xmas', h: 'Christmas camp', p: 'Christmas songs, games and crafts in English over the festive break, like making and writing Christmas cards.' },
@@ -513,9 +518,9 @@ export const T = {
       },
       about: {
         title: 'About me: Sheila, English teacher in Vilamajor | Ey up!',
-        desc: "I'm Sheila from Ey up!: I lived in England for 8 years and I bring the songs, stories and traditions I lived there with my children into class.",
+        desc: "I'm Sheila from Ey up!: I lived in England for 8 years and I bring the songs, stories and traditions I shared there with my children into class.",
         h1: "Hi! I'm Sheila",
-        lead: 'I teach English in Sant Pere de Vilamajor so children can live it and enjoy it.',
+        lead: 'I teach English in Sant Pere de Vilamajor so children and teenagers can live it and enjoy it.',
         body: [
           "I spent **8 years** living in England, where my children were born. That's where I learnt everyday English: the language of the school gate, the shops and the nursery rhymes.",
           "I love languages, I'm creative and I've always been surrounded by games and children. I love watching them grow, from their first \"Hello!\" until they dare to speak.",
