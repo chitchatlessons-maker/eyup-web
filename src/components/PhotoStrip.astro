@@ -1,8 +1,8 @@
 ---
-import { PHOTOS, PHOTO_TITLE } from '../data/site.js';
+import { PHOTOS, PHOTO_TITLE, PHOTO_TITLE_CAMPS } from '../data/site.js';
 const { lang, page } = Astro.props;
 const list = PHOTOS[page] || [];
-const tt = PHOTO_TITLE[lang];
+const tt = (page === 'camps' ? PHOTO_TITLE_CAMPS : PHOTO_TITLE)[lang];
 ---
 {list.length > 0 && (
   <section class="c photos">

@@ -104,10 +104,11 @@ const ill = (k) => IMG[k].src;
     <section class="collage c tear">
       <div class="wrap">
         <h2>{p.stepsTitle}</h2>
+        <p class="intro">{p.stepsText}</p>
         <ol class="steps">
           {p.steps.map((s) => <li><h3>{s.h}</h3><p>{s.p}</p></li>)}
         </ol>
-        <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.waBtn}</a>
+        <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.stepsBtn}</a>
       </div>
     </section>
 
@@ -150,6 +151,7 @@ const ill = (k) => IMG[k].src;
 
     <section>
       <div class="wrap">
+        <img class="faq-gang" src="/img/colla-preguntes.webp" alt="" width="720" height="237" loading="lazy">
         <h2 class="c">{p.faqTitle}</h2>
         <div class="faq">
           {p.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
@@ -174,6 +176,8 @@ const ill = (k) => IMG[k].src;
     <section>
       <div class="wrap c">
         <ul class="facts">{p.facts.map((f) => <li>{f}</li>)}</ul>
+        {p.note && (p.noteImg ? <div class="note-row"><img src={p.noteImg.src} alt={p.noteImg.alt} width="640" height="480" loading="lazy"><p class="stage-note">{p.note}</p></div> : <p class="stage-note">{p.note}</p>)}
+        {p.cardsIntro && <p class="quote cards-intro">{p.cardsIntro}</p>}
         <div class="grid3">
           {p.cards.map((h, i) => (
             <div class={`card ${['r', 'b', 't'][i]}`}>
@@ -234,6 +238,7 @@ const ill = (k) => IMG[k].src;
           </article>
         ))}
       </div>
+      <p class="c note">{p.info}</p>
       <p class="c note">{p.datesNote}</p>
     </section>
     <PhotoStrip lang={lang} page="camps" />
@@ -248,12 +253,12 @@ const ill = (k) => IMG[k].src;
         <h1>{p.h1}</h1>
         <p class="lead">{p.lead}</p>
         {/* Il·lustració provisional: canviar per una foto de la Sheila quan n'hi hagi una */}
-        <img class="about-img" src="/img/sheila-classe.webp" alt={({"ca": "Il·lustració de la Sheila fent una classe d'anglès a nadons", "es": "Ilustración de Sheila dando una clase de inglés a bebés", "en": "Illustration of Sheila teaching an English class to babies"})[lang]} width="367" height="524" fetchpriority="high">
+        <img class="about-img" src="/img/sheila-classe.webp" alt={({"ca": "Il·lustració de la Sheila cantant i llegint un conte amb dos infants", "es": "Ilustración de Sheila cantando y leyendo un cuento con dos niños", "en": "Illustration of Sheila singing and reading a story with two children"})[lang]} width="640" height="480" fetchpriority="high">
       </div>
     </section>
     <section>
       <div class="wrap prose">
-        {p.body.map((x) => <p set:html={md(x)} />)}
+        {p.body.map((x) => x.startsWith('## ') ? <h2>{x.slice(3)}</h2> : <p set:html={md(x)} />)}
       </div>
     </section>
     <section class="alt tear">
@@ -289,11 +294,9 @@ const ill = (k) => IMG[k].src;
   <section class="contact c">
     <div class="wrap">
       <img class="illo" src={ill('postbox')} alt="" width="520" height="390" loading="lazy">
-      <h2>{t.contactTitle}</h2>
-      <p class="intro">{t.contactText}</p>
-      <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.waShort}</a>
-      <p class="where">{t.where}</p>
-      <p><a href={`tel:${PHONE}`} data-track="tel">{PHONE_TXT}</a> · <a href={`mailto:${EMAIL}`} data-track="email">{EMAIL}</a></p>
+      <h2>{p?.contactTitle ?? t.contactTitle}</h2>
+      <p class="intro">{p?.contactText ?? t.contactText}</p>
+      <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{p?.contactBtn ?? t.waShort}</a>
     </div>
   </section>
 )}
