@@ -108,7 +108,7 @@ const ill = (k) => IMG[k].src;
         <ol class="steps">
           {p.steps.map((s) => <li><h3>{s.h}</h3><p>{s.p}</p></li>)}
         </ol>
-        <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.waBtn}</a>
+        <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.stepsBtn}</a>
       </div>
     </section>
 
@@ -295,7 +295,7 @@ const ill = (k) => IMG[k].src;
       <img class="illo" src={ill('postbox')} alt="" width="520" height="390" loading="lazy">
       <h2>{p?.contactTitle ?? t.contactTitle}</h2>
       <p class="intro">{p?.contactText ?? t.contactText}</p>
-      <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.waShort}</a>
+      <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{p?.contactBtn ?? t.waShort}</a>
     </div>
   </section>
 )}

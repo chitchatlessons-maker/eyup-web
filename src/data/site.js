@@ -111,7 +111,7 @@ export const T = {
   ca: {
     langName: 'Català', skip: 'Salta al contingut', menu: 'Principal', langNav: 'Idioma',
     nav: { home: 'Inici', babies: 'Babies & toddlers', kids: 'Infants', teens: 'Adolescents', camps: 'Casals i tallers', about: 'Qui soc' },
-    waBtn: 'Escriviu-nos', waShort: 'Escriviu-nos', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
+    waBtn: 'Parlem', waShort: 'Envieu-nos un missatge', stepsBtn: 'Fem el primer pas', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
     footerLegal: 'Avís legal', footerPrivacy: 'Privacitat',
     otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes.',
     contactTitle: 'Parlem?', contactText: "Cada infant és diferent. Expliqueu-me com és el vostre i buscarem junts on encaixa millor.",
@@ -165,6 +165,7 @@ export const T = {
         ],
       },
       babies: {
+        contactBtn: 'Reserveu la vostra plaça',
         title: "Anglès per a nadons d'1 a 2 anys a Vilamajor | Ey up!",
         desc: "Anglès per a nadons d'1 a 2 anys a Sant Pere de Vilamajor: cançons amb gestos, contes i activitats tàctils. 45 minuts amb el seu adult, grups de 3 a 4.",
         h1: "Anglès per a nadons d'1 a 2 anys, amb cançons i contes",
@@ -180,6 +181,7 @@ export const T = {
         note: 'L’adult no només acompanya: participa amb el petit, i la seva implicació és el que més el motiva. A cada sessió hi ha cançons, contes i jocs manipulatius.',
       },
       kids: {
+        contactBtn: 'Pregunteu per les places',
         title: "Classes d'anglès per a nens a Vilamajor (des de 3 anys) | Ey up!",
         desc: "Classes d'anglès per a infants des de 3 anys a Sant Pere de Vilamajor: manualitats, jocs, cançons i lectura en grups de 3 a 6 alumnes. Escriviu-nos.",
         h1: "Classes d'anglès per a infants: manualitats, jocs i cançons",
@@ -194,6 +196,7 @@ export const T = {
         note: 'Cada classe combina cançons, jocs i manualitats, segons el dia. Parlem en anglès i animo els alumnes a fer-lo servir a les activitats i per parlar amb mi. Quan no entenen alguna cosa, tradueixo la paraula clau perquè entenguin i assimilin el vocabulari nou.',
       },
       teens: {
+        contactBtn: 'Consulteu els grups',
         contactTitle: 'Parlem-ne!', contactText: "El vostre fill o filla vol llançar-se a parlar anglès o guanyar confiança?",
         title: 'Anglès per a adolescents a Sant Pere de Vilamajor | Ey up!',
         desc: 'Anglès per a adolescents a Sant Pere de Vilamajor: conversa, jocs de taula, gramàtica, listening i writing en grups de 3 a 6. Parlem de grups i horaris.',
@@ -209,6 +212,7 @@ export const T = {
         note: 'Si hi ha prou demanda, també fem grups específics de preparació d’exàmens oficials.',
       },
       camps: {
+        contactBtn: 'Apunteu-vos al proper casal',
         title: "Casals i tallers d'anglès a Sant Pere de Vilamajor | Ey up!",
         desc: "Casals i tallers d'anglès a Sant Pere de Vilamajor: Nadal, Easter, summer camp i Halloween, amb jocs, cançons i manualitats. Consulteu dates i places.",
         h1: "Casals i tallers d'anglès durant tot l'any",
@@ -224,6 +228,7 @@ export const T = {
         info: 'Fem grups per edats en diferents dates, segons la demanda, normalment en format intensiu de matí. No cal saber anglès. Quan us inscriviu us avisem de tot el que cal portar: esmorzar, banyador per als water games, etc.',
       },
       about: {
+        contactBtn: 'Coneguem-nos',
         title: "Qui soc: Sheila, professora d'anglès a Vilamajor | Ey up!",
         desc: "Soc la Sheila, d'Ey up!: vaig viure 8 anys a Anglaterra i porto a classe les cançons, els contes i les tradicions que hi vam compartir amb els meus fills.",
         h1: 'Hola! Soc la Sheila',
@@ -281,7 +286,7 @@ export const T = {
   es: {
     langName: 'Castellano', skip: 'Saltar al contenido', menu: 'Principal', langNav: 'Idioma',
     nav: { home: 'Inicio', babies: 'Bebés', kids: 'Niños', teens: 'Adolescentes', camps: 'Casales y talleres', about: 'Quién soy' },
-    waBtn: 'Escríbenos', waShort: 'Escríbenos', waAria: 'Escríbenos por WhatsApp', callAria: 'Llama al',
+    waBtn: 'Hablemos', waShort: 'Envíanos un mensaje', stepsBtn: 'Demos el primer paso', waAria: 'Escríbenos por WhatsApp', callAria: 'Llama al',
     footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad',
     otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos.',
     contactTitle: '¿Hablamos?', contactText: 'Cada niño es diferente. Cuéntame cómo es el tuyo y buscaremos juntos dónde encaja mejor.',
@@ -335,6 +340,7 @@ export const T = {
         ],
       },
       babies: {
+        contactBtn: 'Reserva tu plaza',
         title: 'Inglés para bebés de 1 a 2 años en Vilamajor | Ey up!',
         desc: 'Inglés para bebés de 1 a 2 años en Sant Pere de Vilamajor: canciones con gestos, cuentos y actividades táctiles. 45 minutos con su adulto, grupos de 3 a 4.',
         h1: 'Inglés para bebés de 1 a 2 años, con canciones y cuentos',
@@ -350,6 +356,7 @@ export const T = {
         note: 'El adulto no solo acompaña: participa con el pequeño, y su implicación es lo que más le motiva. En cada sesión hay canciones, cuentos y juegos manipulativos.',
       },
       kids: {
+        contactBtn: 'Pregunta por las plazas',
         title: 'Clases de inglés para niños en Vilamajor (desde 3 años) | Ey up!',
         desc: 'Clases de inglés para niños desde 3 años en Sant Pere de Vilamajor: manualidades, juegos, canciones y lectura en grupos de 3 a 6 alumnos. Escríbenos.',
         h1: 'Clases de inglés para niños: manualidades, juegos y canciones',
@@ -364,6 +371,7 @@ export const T = {
         note: 'Cada clase combina canciones, juegos y manualidades, según el día. Hablamos en inglés y animo a los alumnos a usarlo en las actividades y para hablar conmigo. Cuando no entienden algo, traduzco la palabra clave para que entiendan y asimilen el vocabulario nuevo.',
       },
       teens: {
+        contactBtn: 'Consulta los grupos',
         contactTitle: '¡Hablemos!', contactText: '¿Tu hijo o hija quiere lanzarse a hablar inglés o ganar confianza?',
         title: 'Inglés para adolescentes en Sant Pere de Vilamajor | Ey up!',
         desc: 'Inglés para adolescentes en Sant Pere de Vilamajor: conversación, juegos de mesa, gramática, listening y writing en grupos de 3 a 6. Hablemos de horarios.',
@@ -379,6 +387,7 @@ export const T = {
         note: 'Si hay suficiente demanda, también hacemos grupos específicos de preparación de exámenes oficiales.',
       },
       camps: {
+        contactBtn: 'Apúntate al próximo casal',
         title: 'Casales y talleres de inglés en Sant Pere de Vilamajor | Ey up!',
         desc: 'Casales y talleres de inglés en Sant Pere de Vilamajor: Navidad, Easter, summer camp y Halloween, con juegos, canciones y manualidades. Pregunta fechas.',
         h1: 'Casales y talleres de inglés durante todo el año',
@@ -394,6 +403,7 @@ export const T = {
         info: 'Hacemos grupos por edades en diferentes fechas, según la demanda, normalmente en formato intensivo de mañana. No hace falta saber inglés. Cuando os inscribís os avisamos de todo lo que hay que traer: almuerzo, bañador para los water games, etc.',
       },
       about: {
+        contactBtn: 'Conozcámonos',
         title: 'Quién soy: Sheila, profesora de inglés en Vilamajor | Ey up!',
         desc: 'Soy Sheila, de Ey up!: viví 8 años en Inglaterra y llevo a clase las canciones, los cuentos y las tradiciones que compartí allí con mis hijos.',
         h1: '¡Hola! Soy Sheila',
@@ -451,7 +461,7 @@ export const T = {
   en: {
     langName: 'English', skip: 'Skip to content', menu: 'Main', langNav: 'Language',
     nav: { home: 'Home', babies: 'Babies & toddlers', kids: 'Kids', teens: 'Teens', camps: 'Camps & workshops', about: 'About me' },
-    waBtn: 'Message us', waShort: 'Message us', waAria: 'Message us on WhatsApp', callAria: 'Call',
+    waBtn: "Let's talk", waShort: 'Send us a message', stepsBtn: 'Take the first step', waAria: 'Message us on WhatsApp', callAria: 'Call',
     footerLegal: 'Legal notice', footerPrivacy: 'Privacy',
     otherStages: 'Other ages', reviewsTitle: 'What families say', reviewsNote: 'Real reviews from our students’ families (originals in Catalan and Spanish).',
     contactTitle: 'Shall we talk?', contactText: "Every child is different. Tell me about yours and together we'll find where they fit best.",
@@ -505,6 +515,7 @@ export const T = {
         ],
       },
       babies: {
+        contactBtn: 'Book your place',
         title: 'English for babies aged 1-2 in Vilamajor | Ey up!',
         desc: 'English for babies aged 1 to 2 in Sant Pere de Vilamajor: songs with actions, stories and sensory play. 45 minutes with their adult, groups of 3 to 4.',
         h1: 'English for babies aged 1 to 2, with songs and stories',
@@ -520,6 +531,7 @@ export const T = {
         note: 'The adult doesn’t just come along: they join in with their little one, and that involvement is what motivates the child most. Each session has songs, stories and hands-on games.',
       },
       kids: {
+        contactBtn: 'Ask about places',
         title: 'English classes for kids in Vilamajor (age 3+) | Ey up!',
         desc: 'English classes for kids from age 3 in Sant Pere de Vilamajor: crafts, games, songs and reading in groups of 3 to 6. Message us on WhatsApp.',
         h1: 'English classes for kids: crafts, games and songs',
@@ -534,6 +546,7 @@ export const T = {
         note: 'Each lesson mixes songs, games and crafts, depending on the day. We speak English in class and I encourage students to use it in the activities and to talk to me. When they don’t understand something, I translate the key word so they can take in the new vocabulary.',
       },
       teens: {
+        contactBtn: 'Check the groups',
         contactTitle: "Let's talk!", contactText: "Does your teenager want to start speaking English or gain confidence?",
         title: 'English for teenagers in Sant Pere de Vilamajor | Ey up!',
         desc: 'English for teens in Sant Pere de Vilamajor: conversation, board games, grammar, listening and writing in groups of 3 to 6. Ask about groups and times.',
@@ -549,6 +562,7 @@ export const T = {
         note: 'If there is enough demand, we also run specific groups to prepare for official exams.',
       },
       camps: {
+        contactBtn: 'Sign up for the next camp',
         title: 'English camps and workshops in Sant Pere de Vilamajor | Ey up!',
         desc: 'English camps and workshops in Sant Pere de Vilamajor: Christmas, Easter, summer camp and Halloween, with games, songs and crafts. Ask about dates.',
         h1: 'English camps and workshops all year round',
@@ -564,6 +578,7 @@ export const T = {
         info: 'We run groups by age on different dates, depending on demand, usually as intensive morning sessions. No English needed. When you sign up we tell you everything to bring: a snack, swimsuit for the water games, and so on.',
       },
       about: {
+        contactBtn: "Let's meet",
         title: 'About me: Sheila, English teacher in Vilamajor | Ey up!',
         desc: "I'm Sheila from Ey up!: I lived in England for 8 years and I bring the songs, stories and traditions I shared there with my children into class.",
         h1: "Hi! I'm Sheila",
