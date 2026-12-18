@@ -152,7 +152,7 @@ export const T = {
         campsLink: 'Veure casals i tallers',
         faqTitle: 'Preguntes freqüents',
         faq: [
-          ['Des de quina edat?', "Des d'1 any fins a l'adolescència. Els grups són de la mateixa edat i d'un nivell similar."],
+          ['Des de quina edat?', "Des d'1 any fins a l'adolescència. Els grups són d'edats i nivells similars."],
           ['Quants alumnes hi ha per grup?', "De 3 a 6 alumnes a partir de 3 anys. A Babies & toddlers, de 3 a 4 peques, cadascun acompanyat del seu adult."],
           ['Quant duren les sessions?', "Babies & toddlers: 45 minuts setmanals. Infants (des d'I3): 1 hora setmanal. Adolescents: generalment 1 hora i mitja."],
           ['Quan és el curs i com es paga?', 'De setembre a juny, segons el calendari escolar, amb horari fix setmanal. El pagament és mensual o trimestral per avançat.'],
@@ -175,7 +175,7 @@ export const T = {
           { img: 'babySing', h: 'Cançons amb gestos', p: 'Ritmes i tornades senzilles per escoltar i moure’s junts.' },
           { img: 'flap', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
         ],
-        facts: ['45 minuts setmanals', 'De 3 a 4 peques de la mateixa edat', 'L’adult hi participa', 'Horari fix de setembre a juny'],
+        facts: ['45 minuts setmanals', 'De 3 a 4 peques d’edats similars', 'L’adult hi participa', 'Horari fix de setembre a juny'],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Il·lustració d’una sessió amb nadons: la mestra mostra un conte i els adults participen amb els petits' },
         note: 'L’adult no només acompanya: participa amb el petit, i la seva implicació és el que més el motiva. A cada sessió hi ha cançons, contes i jocs manipulatius.',
       },
@@ -190,7 +190,7 @@ export const T = {
           { img: 'kidsSing', h: 'Cançons i lectura', p: 'Escoltar, cantar i descobrir històries junts.' },
           { img: 'notebook', h: 'Homework segons edat', p: "Cada setmana, un parell de fitxes senzilles (mots encreuats, sopes de lletres, relacionar vocabulari…) i un llibre fàcil, segons l'edat i el nivell." },
         ],
-        facts: ['1 hora setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Des d’Infantil I3 (3 anys)', 'Horari fix de setembre a juny'],
+        facts: ['1 hora setmanal', 'De 3 a 6 alumnes d’edats i nivells similars', 'Des d’Infantil I3 (3 anys)', 'Horari fix de setembre a juny'],
         note: 'Cada classe combina cançons, jocs i manualitats, segons el dia. Parlem en anglès i animo els alumnes a fer-lo servir a les activitats i per parlar amb mi. Quan no entenen alguna cosa, tradueixo la paraula clau perquè entenguin i assimilin el vocabulari nou.',
       },
       teens: {
@@ -205,7 +205,7 @@ export const T = {
           { img: 'board', h: 'Jocs de taula', p: 'Dinàmiques en grup per pensar i comunicar-se jugant.' },
           { img: 'listen', h: 'Gramàtica, listening i writing', p: "Consolidem l'estructura de l'idioma, amb lectura i homework segons el nivell." },
         ],
-        facts: ['Des de 1r d’ESO', 'Generalment 1 hora i mitja setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Horari fix de setembre a juny'],
+        facts: ['Des de 1r d’ESO', 'Generalment 1 hora i mitja setmanal', 'De 3 a 6 alumnes d’edats i nivells similars', 'Horari fix de setembre a juny'],
         note: 'Si hi ha prou demanda, també fem grups específics de preparació d’exàmens oficials.',
       },
       camps: {
@@ -322,7 +322,7 @@ export const T = {
         campsLink: 'Ver casales y talleres',
         faqTitle: 'Preguntas frecuentes',
         faq: [
-          ['¿Desde qué edad?', 'Desde 1 año hasta la adolescencia. Los grupos son de la misma edad y de un nivel similar.'],
+          ['¿Desde qué edad?', 'Desde 1 año hasta la adolescencia. Los grupos son de edades y niveles similares.'],
           ['¿Cuántos alumnos hay por grupo?', 'De 3 a 6 alumnos a partir de 3 años. En Bebés, de 3 a 4, cada uno acompañado de su adulto.'],
           ['¿Cuánto duran las sesiones?', 'Bebés: 45 minutos semanales. Niños (desde I3): 1 hora semanal. Adolescentes: generalmente 1 hora y media.'],
           ['¿Cuándo es el curso y cómo se paga?', 'De septiembre a junio, según el calendario escolar, con horario fijo semanal. El pago es mensual o trimestral por adelantado.'],
@@ -345,7 +345,7 @@ export const T = {
           { img: 'babySing', h: 'Canciones con gestos', p: 'Ritmos y estribillos sencillos para escuchar y moverse juntos.' },
           { img: 'flap', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
         ],
-        facts: ['45 minutos semanales', 'De 3 a 4 peques de la misma edad', 'El adulto participa', 'Horario fijo de septiembre a junio'],
+        facts: ['45 minutos semanales', 'De 3 a 4 peques de edades similares', 'El adulto participa', 'Horario fijo de septiembre a junio'],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Ilustración de una sesión con bebés: la maestra enseña un cuento y los adultos participan con los pequeños' },
         note: 'El adulto no solo acompaña: participa con el pequeño, y su implicación es lo que más le motiva. En cada sesión hay canciones, cuentos y juegos manipulativos.',
       },
@@ -360,7 +360,7 @@ export const T = {
           { img: 'kidsSing', h: 'Canciones y lectura', p: 'Escuchar, cantar y descubrir historias juntos.' },
           { img: 'notebook', h: 'Homework según la edad', p: 'Cada semana, un par de fichas sencillas (crucigramas, sopas de letras, relacionar vocabulario…) y un libro fácil, según la edad y el nivel.' },
         ],
-        facts: ['1 hora semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Desde Infantil I3 (3 años)', 'Horario fijo de septiembre a junio'],
+        facts: ['1 hora semanal', 'De 3 a 6 alumnos de edades y niveles similares', 'Desde Infantil I3 (3 años)', 'Horario fijo de septiembre a junio'],
         note: 'Cada clase combina canciones, juegos y manualidades, según el día. Hablamos en inglés y animo a los alumnos a usarlo en las actividades y para hablar conmigo. Cuando no entienden algo, traduzco la palabra clave para que entiendan y asimilen el vocabulario nuevo.',
       },
       teens: {
@@ -375,7 +375,7 @@ export const T = {
           { img: 'board', h: 'Juegos de mesa', p: 'Dinámicas en grupo para pensar y comunicarse jugando.' },
           { img: 'listen', h: 'Gramática, listening y writing', p: 'Consolidamos la estructura del idioma, con lectura y homework según el nivel.' },
         ],
-        facts: ['Desde 1º de ESO', 'Generalmente 1 hora y media semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Horario fijo de septiembre a junio'],
+        facts: ['Desde 1º de ESO', 'Generalmente 1 hora y media semanal', 'De 3 a 6 alumnos de edades y niveles similares', 'Horario fijo de septiembre a junio'],
         note: 'Si hay suficiente demanda, también hacemos grupos específicos de preparación de exámenes oficiales.',
       },
       camps: {
@@ -492,7 +492,7 @@ export const T = {
         campsLink: 'See camps and workshops',
         faqTitle: 'Frequently asked questions',
         faq: [
-          ['From what age?', 'From age 1 up to the teenage years. Groups are the same age and a similar level.'],
+          ['From what age?', 'From age 1 up to the teenage years. Groups are of similar ages and levels.'],
           ['How many students per group?', 'From 3 to 6 students from age 3. In Babies & toddlers, 3 to 4, each with their adult.'],
           ['How long are the sessions?', 'Babies & toddlers: 45 minutes a week. Kids (from age 3): 1 hour a week. Teens: usually 1 hour and a half.'],
           ['When is the course and how do I pay?', 'From September to June, following the school calendar, with a fixed weekly time. Payment is monthly or quarterly in advance.'],
@@ -515,7 +515,7 @@ export const T = {
           { img: 'babySing', h: 'Songs with actions', p: 'Simple rhythms and choruses to listen and move together.' },
           { img: 'flap', h: 'Short stories', p: 'Short stories with big, interactive pictures, like lift-the-flap books.' },
         ],
-        facts: ['45 minutes a week', '3 to 4 little ones of the same age', 'Their adult joins in', 'Fixed weekly time, September to June'],
+        facts: ['45 minutes a week', '3 to 4 little ones of similar ages', 'Their adult joins in', 'Fixed weekly time, September to June'],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Illustration of a baby session: the teacher shows a story book and the adults join in with their little ones' },
         note: 'The adult doesn’t just come along: they join in with their little one, and that involvement is what motivates the child most. Each session has songs, stories and hands-on games.',
       },
@@ -530,7 +530,7 @@ export const T = {
           { img: 'kidsSing', h: 'Songs and reading', p: 'Listening, singing and discovering stories together.' },
           { img: 'notebook', h: 'Age-appropriate homework', p: 'Each week, a couple of simple worksheets (crosswords, wordsearches, vocabulary matching…) and an easy reader, matched to age and level.' },
         ],
-        facts: ['1 hour a week', '3 to 6 students of the same age and similar level', 'From age 3 (I3)', 'Fixed weekly time, September to June'],
+        facts: ['1 hour a week', '3 to 6 students of similar ages and levels', 'From age 3 (I3)', 'Fixed weekly time, September to June'],
         note: 'Each lesson mixes songs, games and crafts, depending on the day. We speak English in class and I encourage students to use it in the activities and to talk to me. When they don’t understand something, I translate the key word so they can take in the new vocabulary.',
       },
       teens: {
@@ -545,7 +545,7 @@ export const T = {
           { img: 'board', h: 'Board games', p: 'Group activities to think and communicate through play.' },
           { img: 'listen', h: 'Grammar, listening and writing', p: 'We build a solid structure, with reading and homework matched to their level.' },
         ],
-        facts: ['From Year 1 of ESO (age 12)', 'Usually 1 hour and a half a week', '3 to 6 students of the same age and similar level', 'Fixed weekly time, September to June'],
+        facts: ['From Year 1 of ESO (age 12)', 'Usually 1 hour and a half a week', '3 to 6 students of similar ages and levels', 'Fixed weekly time, September to June'],
         note: 'If there is enough demand, we also run specific groups to prepare for official exams.',
       },
       camps: {
