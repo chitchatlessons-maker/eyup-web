@@ -81,7 +81,7 @@ export const PHOTOS = {
     ph('casal-plantilla-tortuga', 'Dibuix d\'una tortuga amb plantilla en un taller de manualitats', 'Dibujo de una tortuga con plantilla en un taller de manualidades', 'Drawing a turtle with a stencil at a craft workshop'),
     ph('casal-herbes-motlles', 'Mans posant romaní i flors en motlles de silicona', 'Manos poniendo romero y flores en moldes de silicona', 'Hands placing rosemary and flowers into silicone moulds'),
     ph('casal-gel-flors', 'Glaçons gegants amb flors i herbes que han fet els infants', 'Cubitos gigantes con flores y hierbas hechos por los niños', 'Giant ice blocks with flowers and herbs made by the children'),
-    ph('casal-bales', 'Bales de vidre de colors escampades per la gespa', 'Canicas de colores esparcidas por el césped', 'Colourful marbles scattered on the grass'),
+    ph('casal-ovella-feltre', 'Mans d\'un infant i de la mestra decorant una ovella de feltre cosida', 'Manos de un niño y de la maestra decorando una oveja de fieltro cosida', 'A child\'s and the teacher\'s hands decorating a stitched felt sheep'),
   ],
 };
 
