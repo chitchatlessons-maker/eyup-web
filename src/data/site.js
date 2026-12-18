@@ -115,7 +115,7 @@ export const T = {
     footerLegal: 'Avís legal', footerPrivacy: 'Privacitat',
     otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes.',
     contactTitle: 'Parlem?', contactText: "Expliqueu-me l'edat i el nivell del vostre fill o filla i us dic quin grup hi pot encaixar. Els horaris i les quotes els parlem en privat.",
-    where: 'Sant Pere de Vilamajor',
+    where: 'Sant Pere de Vilamajor i rodalies',
     charAlt: (n) => `${n}, personatge d'Ey up!`,
     pages: {
       home: {
@@ -273,7 +273,7 @@ export const T = {
     footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad',
     otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos.',
     contactTitle: '¿Hablamos?', contactText: 'Cuéntame la edad y el nivel de tu hijo o hija y te digo qué grupo puede encajar. Los horarios y las cuotas los hablamos en privado.',
-    where: 'Sant Pere de Vilamajor',
+    where: 'Sant Pere de Vilamajor y alrededores',
     charAlt: (n) => `${n}, personaje de Ey up!`,
     pages: {
       home: {
@@ -431,7 +431,7 @@ export const T = {
     footerLegal: 'Legal notice', footerPrivacy: 'Privacy',
     otherStages: 'Other ages', reviewsTitle: 'What families say', reviewsNote: 'Real reviews from our students’ families (originals in Catalan and Spanish).',
     contactTitle: 'Shall we talk?', contactText: "Tell me your child's age and level and I'll tell you which group could fit. We'll talk about times and fees privately.",
-    where: 'Sant Pere de Vilamajor',
+    where: 'Sant Pere de Vilamajor and nearby towns',
     charAlt: (n) => `${n}, an Ey up! character`,
     pages: {
       home: {
