@@ -579,3 +579,4 @@ a.more{font-weight:700}
 .photo-grid li:nth-child(3) img{transform:rotate(1.5deg)}
 @media (max-width:560px){.photo-grid{grid-template-columns:1fr 1fr}.photo-grid li:first-child:nth-last-child(3){grid-column:1/-1}.photo-grid li:first-child:nth-last-child(3) img{aspect-ratio:4/3}}
 @media (prefers-reduced-motion:reduce){.photo-grid img{transform:none!important}}
+.stage-note{max-width:680px;margin:0 auto 2rem;font-size:1.05rem;line-height:1.7}

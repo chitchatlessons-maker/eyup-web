@@ -158,6 +158,9 @@ export const T = {
           ['Quan és el curs i com es paga?', 'De setembre a juny, segons el calendari escolar, amb horari fix setmanal. El pagament és mensual o trimestral per avançat.'],
           ['Com puc saber horaris, places i quotes?', `Escriviu-nos per WhatsApp al 611 002 210 o a ${'contact.eyup@gmail.com'}. Busquem junts l'horari que us va bé i us expliquem les quotes.`],
           ['I si algun dia no pot venir?', "Les sessions a les quals l'alumne no pugui assistir no són recuperables ni reemborsables."],
+          ['Hi ha classe de prova?', 'De tant en tant fem sessions de prova. Escriviu-nos i us direm quan és la propera.'],
+          ['Es pot començar a mig curs?', 'Sí. La matrícula és oberta tot l’any, així que podeu començar quan hi hagi plaça.'],
+          ['On es fan les classes?', 'En una aula de Sant Pere de Vilamajor. L’adreça exacta us la donem quan contacteu.'],
           ['Per a qui no és Ey up!?', "Si busqueu un aprenentatge centrat a memoritzar regles i omplir fitxes, només aprovar exàmens o classes soltes sense continuïtat, probablement no som el que busqueu."],
         ],
       },
@@ -172,7 +175,8 @@ export const T = {
           { img: 'babySing', h: 'Cançons amb gestos', p: 'Ritmes i tornades senzilles per escoltar i moure’s junts.' },
           { img: 'flap', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
         ],
-        facts: ['45 minuts setmanals', 'De 3 a 4 nadons de la mateixa edat', 'Cada nadó amb el seu adult', 'Horari fix de setembre a juny'],
+        facts: ['45 minuts setmanals', 'De 3 a 4 nadons de la mateixa edat', 'L’adult hi participa', 'Horari fix de setembre a juny'],
+        note: 'L’adult no només acompanya: participa amb el petit, i la seva implicació és el que més el motiva. A cada sessió hi ha cançons, contes i jocs manipulatius.',
       },
       kids: {
         title: "Classes d'anglès per a nens a Vilamajor (des de 3 anys) | Ey up!",
@@ -183,9 +187,10 @@ export const T = {
         cards: [
           { img: 'crown', h: 'Manualitats i jocs', p: 'Fer servir el vocabulari mentre retallem, enganxem i juguem.' },
           { img: 'kidsSing', h: 'Cançons i lectura', p: 'Escoltar, cantar i descobrir històries junts.' },
-          { img: 'notebook', h: 'Homework segons edat', p: "Un parell de fitxes i un llibre senzill cada setmana, segons l'edat i el nivell." },
+          { img: 'notebook', h: 'Homework segons edat', p: "Cada setmana, un parell de fitxes senzilles (mots encreuats, sopes de lletres, relacionar vocabulari…) i un llibre fàcil, segons l'edat i el nivell." },
         ],
         facts: ['1 hora setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Des d’Infantil I3 (3 anys)', 'Horari fix de setembre a juny'],
+        note: 'Cada classe combina cançons, jocs i manualitats, segons el dia. Parlem en anglès i animo els alumnes a fer-lo servir a les activitats i per parlar amb mi. Quan no entenen alguna cosa, tradueixo la paraula clau perquè entenguin i assimilin el vocabulari nou.',
       },
       teens: {
         title: 'Anglès per a adolescents a Sant Pere de Vilamajor | Ey up!',
@@ -198,7 +203,8 @@ export const T = {
           { img: 'board', h: 'Jocs de taula', p: 'Dinàmiques en grup per pensar i comunicar-se jugant.' },
           { img: 'listen', h: 'Gramàtica, listening i writing', p: "Consolidem l'estructura de l'idioma, amb lectura i homework segons el nivell." },
         ],
-        facts: ['Generalment 1 hora i mitja setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Horari fix de setembre a juny'],
+        facts: ['Des de 1r d’ESO', 'Generalment 1 hora i mitja setmanal', 'De 3 a 6 alumnes de la mateixa edat i nivell similar', 'Horari fix de setembre a juny'],
+        note: 'Si hi ha prou demanda, també fem grups específics de preparació d’exàmens oficials.',
       },
       camps: {
         title: "Casals i tallers d'anglès a Sant Pere de Vilamajor | Ey up!",
@@ -213,6 +219,7 @@ export const T = {
           { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curs celebrem Halloween amb un taller ple d’activitats i vocabulari terrorífic.' },
         ],
         datesNote: 'Anirem anunciant les dates de cada casal a mesura que s\'acostin. Escriviu-nos i us avisarem quan s\'obrin les places.',
+        info: 'Fem grups per edats en diferents dates, segons la demanda, normalment en format intensiu de matí. No cal saber anglès. Quan us inscriviu us avisem de tot el que cal portar: esmorzar, banyador per als water games, etc.',
       },
       about: {
         title: "Qui soc: Sheila, professora d'anglès a Vilamajor | Ey up!",
@@ -309,6 +316,9 @@ export const T = {
           ['¿Cuándo es el curso y cómo se paga?', 'De septiembre a junio, según el calendario escolar, con horario fijo semanal. El pago es mensual o trimestral por adelantado.'],
           ['¿Cómo sé horarios, plazas y cuotas?', 'Escríbenos por WhatsApp al 611 002 210 o a contact.eyup@gmail.com. Buscamos juntos el horario que os va bien y os explicamos las cuotas.'],
           ['¿Y si algún día no puede venir?', 'Las sesiones a las que el alumno no pueda asistir no son recuperables ni reembolsables.'],
+          ['¿Hay clase de prueba?', 'De vez en cuando hacemos sesiones de prueba. Escríbenos y te diremos cuándo es la próxima.'],
+          ['¿Se puede empezar a mitad de curso?', 'Sí. La matrícula está abierta todo el año, así que podéis empezar en cuanto haya plaza.'],
+          ['¿Dónde son las clases?', 'En un aula de Sant Pere de Vilamajor. La dirección exacta os la damos cuando contactáis.'],
           ['¿Para quién no es Ey up!?', 'Si buscáis un aprendizaje centrado en memorizar reglas y rellenar fichas, solo aprobar exámenes o clases sueltas sin continuidad, probablemente no somos lo que buscáis.'],
         ],
       },
@@ -323,7 +333,8 @@ export const T = {
           { img: 'babySing', h: 'Canciones con gestos', p: 'Ritmos y estribillos sencillos para escuchar y moverse juntos.' },
           { img: 'flap', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
         ],
-        facts: ['45 minutos semanales', 'De 3 a 4 bebés de la misma edad', 'Cada bebé con su adulto', 'Horario fijo de septiembre a junio'],
+        facts: ['45 minutos semanales', 'De 3 a 4 bebés de la misma edad', 'El adulto participa', 'Horario fijo de septiembre a junio'],
+        note: 'El adulto no solo acompaña: participa con el pequeño, y su implicación es lo que más le motiva. En cada sesión hay canciones, cuentos y juegos manipulativos.',
       },
       kids: {
         title: 'Clases de inglés para niños en Vilamajor (desde 3 años) | Ey up!',
@@ -334,9 +345,10 @@ export const T = {
         cards: [
           { img: 'crown', h: 'Manualidades y juegos', p: 'Usar el vocabulario mientras recortamos, pegamos y jugamos.' },
           { img: 'kidsSing', h: 'Canciones y lectura', p: 'Escuchar, cantar y descubrir historias juntos.' },
-          { img: 'notebook', h: 'Homework según la edad', p: 'Un par de fichas y un libro sencillo cada semana, según la edad y el nivel.' },
+          { img: 'notebook', h: 'Homework según la edad', p: 'Cada semana, un par de fichas sencillas (crucigramas, sopas de letras, relacionar vocabulario…) y un libro fácil, según la edad y el nivel.' },
         ],
         facts: ['1 hora semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Desde Infantil I3 (3 años)', 'Horario fijo de septiembre a junio'],
+        note: 'Cada clase combina canciones, juegos y manualidades, según el día. Hablamos en inglés y animo a los alumnos a usarlo en las actividades y para hablar conmigo. Cuando no entienden algo, traduzco la palabra clave para que entiendan y asimilen el vocabulario nuevo.',
       },
       teens: {
         title: 'Inglés para adolescentes en Sant Pere de Vilamajor | Ey up!',
@@ -349,7 +361,8 @@ export const T = {
           { img: 'board', h: 'Juegos de mesa', p: 'Dinámicas en grupo para pensar y comunicarse jugando.' },
           { img: 'listen', h: 'Gramática, listening y writing', p: 'Consolidamos la estructura del idioma, con lectura y homework según el nivel.' },
         ],
-        facts: ['Generalmente 1 hora y media semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Horario fijo de septiembre a junio'],
+        facts: ['Desde 1º de ESO', 'Generalmente 1 hora y media semanal', 'De 3 a 6 alumnos de la misma edad y nivel similar', 'Horario fijo de septiembre a junio'],
+        note: 'Si hay suficiente demanda, también hacemos grupos específicos de preparación de exámenes oficiales.',
       },
       camps: {
         title: 'Casales y talleres de inglés en Sant Pere de Vilamajor | Ey up!',
@@ -364,6 +377,7 @@ export const T = {
           { id: 'halloween', img: 'halloween', h: 'Taller de Halloween', p: 'Cada curso celebramos Halloween con un taller lleno de actividades y vocabulario terrorífico.' },
         ],
         datesNote: 'Iremos anunciando las fechas de cada casal a medida que se acerquen. Escríbenos y te avisaremos cuando se abran las plazas.',
+        info: 'Hacemos grupos por edades en diferentes fechas, según la demanda, normalmente en formato intensivo de mañana. No hace falta saber inglés. Cuando os inscribís os avisamos de todo lo que hay que traer: almuerzo, bañador para los water games, etc.',
       },
       about: {
         title: 'Quién soy: Sheila, profesora de inglés en Vilamajor | Ey up!',
@@ -460,6 +474,9 @@ export const T = {
           ['When is the course and how do I pay?', 'From September to June, following the school calendar, with a fixed weekly time. Payment is monthly or quarterly in advance.'],
           ['How can I find out times, places and fees?', 'Message us on WhatsApp on +34 611 002 210 or email contact.eyup@gmail.com. We find a time that suits you together and explain the fees.'],
           ['What if my child misses a class?', 'Missed sessions cannot be made up or refunded.'],
+          ['Is there a trial lesson?', 'We run trial sessions from time to time. Message us and we’ll tell you when the next one is.'],
+          ['Can we join mid-year?', 'Yes. Enrolment is open all year, so you can start whenever there’s a place.'],
+          ['Where are the lessons?', 'In a classroom in Sant Pere de Vilamajor. We share the exact address when you get in touch.'],
           ['Who is Ey up! not for?', "If you're looking for learning based on memorising rules and filling in worksheets, just passing exams, or one-off classes with no continuity, we're probably not what you're looking for."],
         ],
       },
@@ -474,7 +491,8 @@ export const T = {
           { img: 'babySing', h: 'Songs with actions', p: 'Simple rhythms and choruses to listen and move together.' },
           { img: 'flap', h: 'Short stories', p: 'Short stories with big, interactive pictures, like lift-the-flap books.' },
         ],
-        facts: ['45 minutes a week', '3 to 4 babies of the same age', 'Each baby with their adult', 'Fixed weekly time, September to June'],
+        facts: ['45 minutes a week', '3 to 4 babies of the same age', 'Their adult joins in', 'Fixed weekly time, September to June'],
+        note: 'The adult doesn’t just come along: they join in with their little one, and that involvement is what motivates the child most. Each session has songs, stories and hands-on games.',
       },
       kids: {
         title: 'English classes for kids in Vilamajor (age 3+) | Ey up!',
@@ -485,9 +503,10 @@ export const T = {
         cards: [
           { img: 'crown', h: 'Crafts and games', p: 'Using new words in fun, familiar situations.' },
           { img: 'kidsSing', h: 'Songs and reading', p: 'Listening, singing and discovering stories together.' },
-          { img: 'notebook', h: 'Age-appropriate homework', p: 'A couple of worksheets and an easy reader each week, matched to age and level.' },
+          { img: 'notebook', h: 'Age-appropriate homework', p: 'Each week, a couple of simple worksheets (crosswords, wordsearches, vocabulary matching…) and an easy reader, matched to age and level.' },
         ],
         facts: ['1 hour a week', '3 to 6 students of the same age and similar level', 'From age 3 (I3)', 'Fixed weekly time, September to June'],
+        note: 'Each lesson mixes songs, games and crafts, depending on the day. We speak English in class and I encourage students to use it in the activities and to talk to me. When they don’t understand something, I translate the key word so they can take in the new vocabulary.',
       },
       teens: {
         title: 'English for teenagers in Sant Pere de Vilamajor | Ey up!',
@@ -500,7 +519,8 @@ export const T = {
           { img: 'board', h: 'Board games', p: 'Group activities to think and communicate through play.' },
           { img: 'listen', h: 'Grammar, listening and writing', p: 'We build a solid structure, with reading and homework matched to their level.' },
         ],
-        facts: ['Usually 1 hour and a half a week', '3 to 6 students of the same age and similar level', 'Fixed weekly time, September to June'],
+        facts: ['From Year 1 of ESO (age 12)', 'Usually 1 hour and a half a week', '3 to 6 students of the same age and similar level', 'Fixed weekly time, September to June'],
+        note: 'If there is enough demand, we also run specific groups to prepare for official exams.',
       },
       camps: {
         title: 'English camps and workshops in Sant Pere de Vilamajor | Ey up!',
@@ -515,6 +535,7 @@ export const T = {
           { id: 'halloween', img: 'halloween', h: 'Halloween workshop', p: 'Every year we celebrate Halloween with a workshop full of activities and spooky vocabulary.' },
         ],
         datesNote: "We'll announce the dates of each camp as they get closer. Message us and we'll let you know when places open.",
+        info: 'We run groups by age on different dates, depending on demand, usually as intensive morning sessions. No English needed. When you sign up we tell you everything to bring: a snack, swimsuit for the water games, and so on.',
       },
       about: {
         title: 'About me: Sheila, English teacher in Vilamajor | Ey up!',
