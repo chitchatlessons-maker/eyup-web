@@ -128,7 +128,7 @@ export const T = {
         towns: 'Venen famílies de Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera i Cànoves i Samalús.',
         whyTitle: 'Per què Ey up!',
         why: [
-          "Vaig viure **8 anys a Anglaterra**, on van néixer els meus fills. L'anglès no el conec només dels llibres: l'he viscut a casa, a l'escola i al carrer.",
+          "Vaig viure **8 anys a Anglaterra**, on van néixer els meus fills. L'anglès no el conec només dels llibres: l'he viscut a casa, a la feina i al carrer.",
           "Porto a classe **les cançons, els contes i les tradicions** que vaig conèixer allà. Com a mare, sé com n'és d'important que un infant se senti a gust abans de llançar-se a parlar.",
           "Amb **grups petits** conec cada alumne: sé què li agrada i què li costa, i preparo activitats pensades per a la seva edat.",
         ],
@@ -298,7 +298,7 @@ export const T = {
         towns: 'Vienen familias de Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera y Cànoves i Samalús.',
         whyTitle: '¿Por qué Ey up!?',
         why: [
-          'Viví **8 años en Inglaterra**, donde nacieron mis hijos. El inglés no lo conozco solo de los libros: lo he vivido en casa, en el colegio y en la calle.',
+          'Viví **8 años en Inglaterra**, donde nacieron mis hijos. El inglés no lo conozco solo de los libros: lo he vivido en casa, en el trabajo y en la calle.',
           'Llevo a clase **las canciones, los cuentos y las tradiciones** que conocí allí. Como madre, sé lo importante que es que un niño se sienta a gusto antes de lanzarse a hablar.',
           'Con **grupos pequeños** conozco a cada alumno: sé qué le gusta y qué le cuesta, y preparo actividades pensadas para su edad.',
         ],
@@ -468,7 +468,7 @@ export const T = {
         towns: 'Families come from Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera and Cànoves i Samalús.',
         whyTitle: 'Why Ey up!?',
         why: [
-          "I lived in **England for 8 years**, where my children were born. I don't just know English from books: I've lived it at home, at school and out and about.",
+          "I lived in **England for 8 years**, where my children were born. I don't just know English from books: I've lived it at home, at work and out and about.",
           'I bring **the songs, stories and traditions** I discovered there into class. As a mum, I know how important it is for a child to feel at ease before they dare to speak.',
           'In **small groups** I get to know every student: what they enjoy and what they find hard, and I plan activities for their age.',
         ],
