@@ -174,7 +174,7 @@ const ill = (k) => IMG[k].src;
     <section>
       <div class="wrap c">
         <ul class="facts">{p.facts.map((f) => <li>{f}</li>)}</ul>
-        {p.note && <p class="stage-note">{p.note}</p>}
+        {p.note && (p.noteImg ? <div class="note-row"><img src={p.noteImg.src} alt={p.noteImg.alt} width="640" height="480" loading="lazy"><p class="stage-note">{p.note}</p></div> : <p class="stage-note">{p.note}</p>)}
         <div class="grid3">
           {p.cards.map((h, i) => (
             <div class={`card ${['r', 'b', 't'][i]}`}>

@@ -176,6 +176,7 @@ export const T = {
           { img: 'flap', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
         ],
         facts: ['45 minuts setmanals', 'De 3 a 4 nadons de la mateixa edat', 'L’adult hi participa', 'Horari fix de setembre a juny'],
+        noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Il·lustració d’una sessió amb nadons: la mestra mostra un conte i els adults participen amb els petits' },
         note: 'L’adult no només acompanya: participa amb el petit, i la seva implicació és el que més el motiva. A cada sessió hi ha cançons, contes i jocs manipulatius.',
       },
       kids: {
@@ -344,6 +345,7 @@ export const T = {
           { img: 'flap', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
         ],
         facts: ['45 minutos semanales', 'De 3 a 4 bebés de la misma edad', 'El adulto participa', 'Horario fijo de septiembre a junio'],
+        noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Ilustración de una sesión con bebés: la maestra enseña un cuento y los adultos participan con los pequeños' },
         note: 'El adulto no solo acompaña: participa con el pequeño, y su implicación es lo que más le motiva. En cada sesión hay canciones, cuentos y juegos manipulativos.',
       },
       kids: {
@@ -512,6 +514,7 @@ export const T = {
           { img: 'flap', h: 'Short stories', p: 'Short stories with big, interactive pictures, like lift-the-flap books.' },
         ],
         facts: ['45 minutes a week', '3 to 4 babies of the same age', 'Their adult joins in', 'Fixed weekly time, September to June'],
+        noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Illustration of a baby session: the teacher shows a story book and the adults join in with their little ones' },
         note: 'The adult doesn’t just come along: they join in with their little one, and that involvement is what motivates the child most. Each session has songs, stories and hands-on games.',
       },
       kids: {
