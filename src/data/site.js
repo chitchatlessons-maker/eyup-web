@@ -308,7 +308,7 @@ export const T = {
           { img: 'songs', h: 'Canciones y lectura', p: 'La música y las historias ayudan a escuchar, recordar y expresarse con naturalidad.' },
           { img: 'notebook', h: 'Homework según la edad', p: 'Propuestas y lectura en casa adaptadas a cada etapa para mantener el contacto con el idioma entre clase y clase.' },
         ],
-        stepsTitle: 'Cómo empezar', stepsText: '¿Os apetece probarlo? Escribidme y os explico cómo funcionan los grupos.',
+        stepsTitle: 'Cómo empezar', stepsText: '¿Te apetece probarlo? Escríbeme y te explico cómo funcionan los grupos.',
         steps: [
           { h: 'Escríbenos', p: 'Por WhatsApp o correo, con la edad de tu hijo o hija.' },
           { h: 'Buscamos el grupo', p: 'Vemos qué grupo encaja por edad, nivel y disponibilidad.' },
