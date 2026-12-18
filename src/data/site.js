@@ -114,7 +114,7 @@ export const T = {
     waBtn: 'Escriviu-nos per WhatsApp', waShort: 'Escriviu-nos', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
     footerLegal: 'Avís legal', footerPrivacy: 'Privacitat',
     otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes.',
-    contactTitle: 'Parlem?', contactText: "Expliqueu-me l'edat i el nivell del vostre fill o filla i us dic quin grup hi pot encaixar. Els horaris i les quotes els parlem en privat.",
+    contactTitle: 'Parlem?', contactText: "Expliqueu-me l'edat i el nivell del vostre fill o filla i us dic quin grup hi pot encaixar.",
     where: 'Sant Pere de Vilamajor i rodalies',
     charAlt: (n) => `${n}, personatge d'Ey up!`,
     pages: {
@@ -283,7 +283,7 @@ export const T = {
     waBtn: 'Escríbenos por WhatsApp', waShort: 'Escríbenos', waAria: 'Escríbenos por WhatsApp', callAria: 'Llama al',
     footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad',
     otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos.',
-    contactTitle: '¿Hablamos?', contactText: 'Cuéntame la edad y el nivel de tu hijo o hija y te digo qué grupo puede encajar. Los horarios y las cuotas los hablamos en privado.',
+    contactTitle: '¿Hablamos?', contactText: 'Cuéntame la edad y el nivel de tu hijo o hija y te digo qué grupo puede encajar.',
     where: 'Sant Pere de Vilamajor y alrededores',
     charAlt: (n) => `${n}, personaje de Ey up!`,
     pages: {
@@ -452,7 +452,7 @@ export const T = {
     waBtn: 'Message us on WhatsApp', waShort: 'Message us', waAria: 'Message us on WhatsApp', callAria: 'Call',
     footerLegal: 'Legal notice', footerPrivacy: 'Privacy',
     otherStages: 'Other ages', reviewsTitle: 'What families say', reviewsNote: 'Real reviews from our students’ families (originals in Catalan and Spanish).',
-    contactTitle: 'Shall we talk?', contactText: "Tell me your child's age and level and I'll tell you which group could fit. We'll talk about times and fees privately.",
+    contactTitle: 'Shall we talk?', contactText: "Tell me your child's age and level and I'll tell you which group could fit.",
     where: 'Sant Pere de Vilamajor and nearby towns',
     charAlt: (n) => `${n}, an Ey up! character`,
     pages: {
