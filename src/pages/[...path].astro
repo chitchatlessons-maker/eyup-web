@@ -255,7 +255,7 @@ const ill = (k) => IMG[k].src;
     </section>
     <section>
       <div class="wrap prose">
-        {p.body.map((x) => <p set:html={md(x)} />)}
+        {p.body.map((x) => x.startsWith('## ') ? <h2>{x.slice(3)}</h2> : <p set:html={md(x)} />)}
       </div>
     </section>
     <section class="alt tear">
