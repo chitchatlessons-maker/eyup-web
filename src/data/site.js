@@ -229,7 +229,7 @@ export const T = {
         lead: "Faig classes d'anglès a Sant Pere de Vilamajor i rodalies perquè infants i joves el visquin i en gaudeixin.",
         body: [
           "## Com va començar tot",
-          "Sempre m'ha apassionat l'anglès, però després de molts anys d'estudiar-lo a l'escola i a acadèmies no aconseguia parlar-lo amb fluïdesa. Als 13 anys vaig fer el meu primer viatge a Londres i em vaig enamorar de tot: els autobusos, el Big Ben, les bústies vermelles, el metro, cada racó… i la llengua. Durant aquell primer viatge vaig saber que algun dia hi tornaria per viure-hi.",
+          "Sempre m'ha apassionat l'anglès, però després de molts anys d'estudiar-lo a l'escola i a acadèmies no aconseguia parlar-lo amb fluïdesa. Als 13 anys vaig fer el meu primer viatge a Londres i em vaig enamorar de tot: els autobusos, el Big Ben, les bústies vermelles, el metro, cada racó… i sobretot de la llengua. Durant aquell primer viatge vaig saber que algun dia hi tornaria per viure-hi.",
           "## 8 anys al Regne Unit",
           "I hi vaig tornar. Primer vam viure a Devon i després a Staffordshire, on van néixer els meus fills. Vam recórrer el país de punta a punta, des de Land's End, el punt més al sud d'Anglaterra, fins a John o' Groats, a l'extrem nord d'Escòcia. Allà vaig aprendre l'anglès de veritat: el del pati de l'escola, el de les botigues i el de les cançons de bressol.",
           "## Per què vaig crear Ey up!",
@@ -398,7 +398,7 @@ export const T = {
         lead: 'Doy clases de inglés en Sant Pere de Vilamajor y alrededores para que niños y jóvenes lo vivan y lo disfruten.',
         body: [
           "## Cómo empezó todo",
-          "Siempre me ha apasionado el inglés, pero después de muchos años estudiándolo en el colegio y en academias no conseguía hablarlo con fluidez. A los 13 años hice mi primer viaje a Londres y me enamoré de todo: los autobuses, el Big Ben, los buzones rojos, el metro, cada rincón… y la lengua. Durante aquel primer viaje supe que algún día volvería para vivir allí.",
+          "Siempre me ha apasionado el inglés, pero después de muchos años estudiándolo en el colegio y en academias no conseguía hablarlo con fluidez. A los 13 años hice mi primer viaje a Londres y me enamoré de todo: los autobuses, el Big Ben, los buzones rojos, el metro, cada rincón… y sobre todo de la lengua. Durante aquel primer viaje supe que algún día volvería para vivir allí.",
           "## 8 años en el Reino Unido",
           "Y volví. Primero vivimos en Devon y después en Staffordshire, donde nacieron mis hijos. Recorrimos el país de punta a punta, desde Land's End, el punto más al sur de Inglaterra, hasta John o' Groats, en el extremo norte de Escocia. Allí aprendí el inglés de verdad: el del patio del colegio, el de las tiendas y el de las nanas.",
           "## Por qué creé Ey up!",
@@ -567,7 +567,7 @@ export const T = {
         lead: 'I teach English in Sant Pere de Vilamajor and nearby towns so children and teenagers can live it and enjoy it.',
         body: [
           "## How it all began",
-          "I've always loved English, but after many years of studying it at school and in language academies I still couldn't speak it fluently. At 13 I went on my first trip to London and fell in love with everything: the buses, Big Ben, the red postboxes, the Underground, every corner… and the language. On that first trip I knew that one day I'd go back to live there.",
+          "I've always loved English, but after many years of studying it at school and in language academies I still couldn't speak it fluently. At 13 I went on my first trip to London and fell in love with everything: the buses, Big Ben, the red postboxes, the Underground, every corner… and above all the language. On that first trip I knew that one day I'd go back to live there.",
           "## 8 years in the UK",
           "And I did. First we lived in Devon and then in Staffordshire, where my children were born. We travelled the country from end to end, from Land's End, the southernmost point of England, to John o' Groats at the far north of Scotland. That's where I learnt real English: the language of the school gate, the shops and the nursery rhymes.",
           "## Why I started Ey up!",
