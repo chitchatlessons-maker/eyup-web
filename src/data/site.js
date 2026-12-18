@@ -76,9 +76,12 @@ export const PHOTOS = {
     ph('aula-joc-estrategia', 'Joc d\'estratègia de taula a punt per jugar en anglès', 'Juego de estrategia de mesa listo para jugar en inglés', 'A strategy board game set up to play in English'),
   ],
   camps: [
-    ph('aula-memory', 'Joc de memòria amb cartes sobre la taula', 'Juego de memoria con cartas sobre la mesa', 'Memory game cards laid out on the table'),
-    ph('aula-preposicions', 'Targetes de preposicions en anglès', 'Tarjetas de preposiciones en inglés', 'English prepositions flashcards'),
-    ph('aula-parts-cos', 'Joc de memòria de les parts del cos', 'Juego de memoria de las partes del cuerpo', 'Body parts memory game'),
+    ph('casal-cartes-cos', 'Joc de cartes de les parts del cos sobre la gespa', 'Juego de cartas de las partes del cuerpo sobre el césped', 'Body parts card game on the grass'),
+    ph('casal-piscina-peixos', 'Mans buscant peixos i gemmes de colors dins d\'una piscina petita', 'Manos buscando peces y gemas de colores en una piscina pequeña', 'Hands fishing for toy fish and coloured gems in a paddling pool'),
+    ph('casal-plantilla-tortuga', 'Dibuix d\'una tortuga amb plantilla en un taller de manualitats', 'Dibujo de una tortuga con plantilla en un taller de manualidades', 'Drawing a turtle with a stencil at a craft workshop'),
+    ph('casal-herbes-motlles', 'Mans posant romaní i flors en motlles de silicona', 'Manos poniendo romero y flores en moldes de silicona', 'Hands placing rosemary and flowers into silicone moulds'),
+    ph('casal-gel-flors', 'Glaçons gegants amb flors i herbes que han fet els infants', 'Cubitos gigantes con flores y hierbas hechos por los niños', 'Giant ice blocks with flowers and herbs made by the children'),
+    ph('casal-bales', 'Bales de vidre de colors escampades per la gespa', 'Canicas de colores esparcidas por el césped', 'Colourful marbles scattered on the grass'),
   ],
 };
 
