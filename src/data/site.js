@@ -194,6 +194,7 @@ export const T = {
         note: 'Cada classe combina cançons, jocs i manualitats, segons el dia. Parlem en anglès i animo els alumnes a fer-lo servir a les activitats i per parlar amb mi. Quan no entenen alguna cosa, tradueixo la paraula clau perquè entenguin i assimilin el vocabulari nou.',
       },
       teens: {
+        contactText: 'Cada jove és diferent. Expliqueu-me com és el vostre fill o filla i buscarem junts on encaixa millor.',
         title: 'Anglès per a adolescents a Sant Pere de Vilamajor | Ey up!',
         desc: 'Anglès per a adolescents a Sant Pere de Vilamajor: conversa, jocs de taula, gramàtica, listening i writing en grups de 3 a 6. Parlem de grups i horaris.',
         h1: 'Anglès per a adolescents: conversa, jocs de taula i gramàtica',
@@ -363,6 +364,7 @@ export const T = {
         note: 'Cada clase combina canciones, juegos y manualidades, según el día. Hablamos en inglés y animo a los alumnos a usarlo en las actividades y para hablar conmigo. Cuando no entienden algo, traduzco la palabra clave para que entiendan y asimilen el vocabulario nuevo.',
       },
       teens: {
+        contactText: 'Cada joven es diferente. Cuéntame cómo es tu hijo o hija y buscaremos juntos dónde encaja mejor.',
         title: 'Inglés para adolescentes en Sant Pere de Vilamajor | Ey up!',
         desc: 'Inglés para adolescentes en Sant Pere de Vilamajor: conversación, juegos de mesa, gramática, listening y writing en grupos de 3 a 6. Hablemos de horarios.',
         h1: 'Inglés para adolescentes: conversación, juegos de mesa y gramática',
@@ -532,6 +534,7 @@ export const T = {
         note: 'Each lesson mixes songs, games and crafts, depending on the day. We speak English in class and I encourage students to use it in the activities and to talk to me. When they don’t understand something, I translate the key word so they can take in the new vocabulary.',
       },
       teens: {
+        contactText: "Every teenager is different. Tell me about yours and together we'll find where they fit best.",
         title: 'English for teenagers in Sant Pere de Vilamajor | Ey up!',
         desc: 'English for teens in Sant Pere de Vilamajor: conversation, board games, grammar, listening and writing in groups of 3 to 6. Ask about groups and times.',
         h1: 'English for teens: conversation, board games and grammar',

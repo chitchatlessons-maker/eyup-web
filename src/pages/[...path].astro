@@ -294,7 +294,7 @@ const ill = (k) => IMG[k].src;
     <div class="wrap">
       <img class="illo" src={ill('postbox')} alt="" width="520" height="390" loading="lazy">
       <h2>{t.contactTitle}</h2>
-      <p class="intro">{t.contactText}</p>
+      <p class="intro">{p?.contactText ?? t.contactText}</p>
       <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{t.waShort}</a>
       <p class="where">{t.where}</p>
       <p><a href={`tel:${PHONE}`} data-track="tel">{PHONE_TXT}</a> · <a href={`mailto:${EMAIL}`} data-track="email">{EMAIL}</a></p>
