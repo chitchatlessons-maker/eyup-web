@@ -73,9 +73,9 @@
   --taronja: #FFD691;
   --logo: #ffbd59;
   --verd: #C5E6A8;
-  --fosc: #2E3158;
+  --fosc: #32355E;
   --accent: #B8332A;
-  --blanc: #fff;
+  --blanc: #F9F8F4;
 }
 
 * {
@@ -158,7 +158,7 @@ section {
   right: 0;
   bottom: -1px;
   height: 16px;
-  background: var(--next, #fff);
+  background: var(--next, var(--blanc));
   clip-path: polygon(0 60%, 6% 30%, 13% 70%, 21% 35%, 30% 75%, 38% 40%, 47% 70%, 55% 30%, 64% 65%, 72% 35%, 81% 75%, 89% 40%, 96% 65%, 100% 35%, 100% 100%, 0 100%);
 }
 
@@ -241,7 +241,7 @@ header a[aria-current="page"] {
 .hero {
   background: var(--blau);
   padding-top: 1.8rem;
-  --next: #fff;
+  --next: var(--blanc);
 }
 
 .sub {
@@ -295,7 +295,7 @@ header a[aria-current="page"] {
   display: block;
   margin: 0 auto 0.9rem;
   border-radius: 14px;
-  background: #fff;
+  background: var(--blanc);
   padding: 0.35rem;
 }
 
@@ -360,12 +360,12 @@ a.card {
 
 .alt {
   background: var(--blau);
-  --next: #fff;
+  --next: var(--blanc);
 }
 
 .collage {
   background: var(--verd);
-  --next: #fff;
+  --next: var(--blanc);
 }
 
 .strip {
@@ -381,7 +381,7 @@ a.card {
   height: auto;
   display: block;
   border-radius: 16px;
-  background: #fff;
+  background: var(--blanc);
   padding: 0.35rem;
   border: 2px solid rgba(46, 49, 88, 0.12);
 }
@@ -542,7 +542,7 @@ ul.mini{padding-left:1.1rem;margin-top:.6rem;font-size:.95rem;clear:both}
 .why p{margin-bottom:.9rem}
 a.more{font-weight:700}
 .reviews{list-style:none;padding:0;display:grid;gap:1.2rem;text-align:left}
-.reviews li{background:var(--blanc);border-radius:22px 22px 22px 6px;padding:1.3rem 1.4rem;border:2px solid rgba(46,49,88,.12)}
+.reviews li{background:var(--blanc);border-radius:22px 22px 22px 6px;padding:1.3rem 1.4rem;border:2px solid rgba(50,53,94,.12)}
 .reviews blockquote p{font-style:normal}
 .reviews .who{font-weight:700;margin-top:.6rem}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1.4rem}
@@ -552,7 +552,7 @@ a.more{font-weight:700}
 .steps li::before{content:counter(s);position:absolute;top:.9rem;left:50%;transform:translateX(-50%);width:2.1rem;height:2.1rem;border-radius:50%;background:var(--fosc);color:var(--blanc);display:flex;align-items:center;justify-content:center;font-weight:700}
 .steps h3{font-size:1.4rem}
 .gang{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
-.gang li{border-radius:26px;padding:1.4rem;border:2px solid rgba(46,49,88,.12)}
+.gang li{border-radius:26px;padding:1.4rem;border:2px solid rgba(50,53,94,.12)}
 .gang img{width:auto;height:130px;max-width:100%;display:block;margin:0 auto .8rem;object-fit:contain}
 .gang h3{font-size:1.6rem}
 .camp-char{width:110px;height:auto;display:block;margin:0 auto .5rem}
@@ -566,15 +566,15 @@ a.more{font-weight:700}
 .prose h2{margin-top:2rem;font-size:1.6rem}
 .prose p{margin-bottom:1rem}
 .draft{background:var(--taronja);padding:.8rem 1rem;border-radius:12px;font-weight:600}
-.photo-slot{border:3px dashed rgba(46,49,88,.4);border-radius:24px;max-width:320px;aspect-ratio:4/5;margin:1.5rem auto 0;display:flex;align-items:center;justify-content:center;padding:1rem}
+.photo-slot{border:3px dashed rgba(50,53,94,.4);border-radius:24px;max-width:320px;aspect-ratio:4/5;margin:1.5rem auto 0;display:flex;align-items:center;justify-content:center;padding:1rem}
 .contact p{margin-top:.8rem}
 .contact .where{margin-top:1.4rem}
 .card .card-illo{max-width:100%;width:100%;aspect-ratio:4/3;object-fit:cover;padding:0}
-.about-img{width:min(440px,92%);height:auto;display:block;margin:1.5rem auto 0;border-radius:24px;background:#fff}
+.about-img{width:min(440px,92%);height:auto;display:block;margin:1.5rem auto 0;border-radius:24px;background:var(--blanc)}
 
 /* Finestra a l'aula: fotos reals */
 .photo-grid{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.5rem,2vw,1rem)}
-.photo-grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:var(--radius,18px);border:4px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.photo-grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:var(--radius,18px);border:4px solid var(--blanc);box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .photo-grid li:nth-child(1) img{transform:rotate(-1.5deg)}
 .photo-grid li:nth-child(3) img{transform:rotate(1.5deg)}
 @media (max-width:560px){.photo-grid{grid-template-columns:1fr 1fr}.photo-grid li:first-child:nth-last-child(3){grid-column:1/-1}.photo-grid li:first-child:nth-last-child(3) img{aspect-ratio:4/3}}

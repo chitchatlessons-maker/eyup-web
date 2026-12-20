@@ -20,10 +20,10 @@ export const TOWNS = ['Sant Pere de Vilamajor', 'Sant Antoni de Vilamajor', 'Car
 
 // Personatges: Spud nadons, Eggy infants, Minty adolescents, Berry casals; un per etapa, amb el color de la seva targeta.
 export const CHARS = {
-  spud: { img: '/img/spud.webp', w: 480, h: 357, color: 't', tag: 'Spud is big-hearted, a little clumsy and always ready for a laugh.' },
-  eggy: { img: '/img/eggy.webp', w: 383, h: 480, color: 'r', tag: 'Eggy is tall, curious and always the first to put a hand up.' },
-  minty: { img: '/img/minty.webp', w: 411, h: 480, color: 'v', tag: 'Minty is calm and cool, and always has a song ready.' },
-  berry: { img: '/img/berry.webp', w: 480, h: 459, color: 'b', tag: 'Berry is small and quick, and never says no to a game.' },
+  spud: { img: '/img/spud.webp', w: 480, h: 396, color: 't', tag: 'Spud is big-hearted and always ready to help… even when things go a little bit wrong.' },
+  eggy: { img: '/img/eggy.webp', w: 386, h: 480, color: 'r', tag: 'Eggy is tall and curious and always the first to put a hand up, but secretly worries about getting it wrong.' },
+  minty: { img: '/img/minty.webp', w: 356, h: 480, color: 'v', tag: 'Minty is calm and cool, always has a song ready… and is usually a little bit late.' },
+  berry: { img: '/img/berry.webp', w: 480, h: 421, color: 'b', tag: 'Berry is small and super quick, never says no to a game… and really, really hates losing.' },
 };
 
 export const IMG = {
