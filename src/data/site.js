@@ -190,7 +190,7 @@ export const T = {
         cards: [
           { img: 'kidsSing', h: 'De 3 a 5 anys', list: ['Cançons amb moviment i personatges de feltre', 'Contes amb solapes per aixecar i textures per tocar', 'Jocs de vocabulari i expressions', 'Manualitats mentre parlen en anglès'] },
           { img: 'cards', h: 'De 1r a 6è de primària', list: ['Jocs per fer servir vocabulari, gramàtica i expressions en context', 'Conversa sobre el que els agrada', "Cançons que escolten, canten, ballen, tradueixen i escriuen, segons l'edat", "Lectura d'històries a classe", 'Manualitats'] },
-          { img: 'notebook', h: 'Homework cada setmana', list: ['De 3 a 5 anys: un conte per compartir en família i una fitxa per pintar el vocabulari', 'De 1r a 6è: un conte o llibre i una petita activitat'] },
+          { img: 'notebook', h: 'Homework cada setmana', list: ['De 3 a 5 anys: un conte per compartir en família i una fitxa per pintar el vocabulari', 'De 1r a 6è: un conte o llibre i una petita activitat, com crosswords o wordsearches'] },
         ],
         facts: ['1 hora setmanal', 'De 3 a 6 alumnes d’edats i nivells similars', 'De 3 anys a 6è de primària', 'Horari fix de setembre a juny'],
         note: 'Treballem en grups petits i en un ambient proper, amb un tastet del Regne Unit a cada classe. Tothom té espai per parlar, provar i tornar-ho a provar. Volem que perdin la vergonya, que entenguin cada cop més i que tinguin ganes de parlar.',
@@ -365,7 +365,7 @@ export const T = {
         cards: [
           { img: 'kidsSing', h: 'De 3 a 5 años', list: ['Canciones con movimiento y personajes de fieltro', 'Cuentos con solapas para levantar y texturas para tocar', 'Juegos de vocabulario y expresiones', 'Manualidades mientras hablan en inglés'] },
           { img: 'cards', h: 'De 1º a 6º de primaria', list: ['Juegos para usar vocabulario, gramática y expresiones en contexto', 'Conversación sobre lo que les gusta', 'Canciones que escuchan, cantan, bailan, traducen y escriben, según la edad', 'Lectura de historias en clase', 'Manualidades'] },
-          { img: 'notebook', h: 'Homework cada semana', list: ['De 3 a 5 años: un cuento para compartir en familia y una ficha para colorear el vocabulario', 'De 1º a 6º: un cuento o un libro y una pequeña actividad'] },
+          { img: 'notebook', h: 'Homework cada semana', list: ['De 3 a 5 años: un cuento para compartir en familia y una ficha para colorear el vocabulario', 'De 1º a 6º: un cuento o un libro y una pequeña actividad, como crosswords o wordsearches'] },
         ],
         facts: ['1 hora semanal', 'De 3 a 6 alumnos de edades y niveles similares', 'De 3 años a 6º de primaria', 'Horario fijo de septiembre a junio'],
         note: 'Trabajamos en grupos pequeños y en un ambiente cercano, con un pedacito del Reino Unido en cada clase. Todos tienen espacio para hablar, probar y volver a intentarlo. Queremos que pierdan la vergüenza, que entiendan cada vez más y que tengan ganas de hablar.',
@@ -540,7 +540,7 @@ export const T = {
         cards: [
           { img: 'kidsSing', h: 'Ages 3 to 5', list: ['Action songs and felt characters', 'Lift-the-flap and touch-and-feel stories', 'Games with words and everyday phrases', 'Crafts while we chat in English'] },
           { img: 'cards', h: 'Ages 6 to 12', list: ['Games to use vocabulary, grammar and phrases in context', 'Chatting about the things they love', 'Songs they listen to, sing, dance to, translate and write, depending on their age', 'Reading stories together in class', 'Crafts'] },
-          { img: 'notebook', h: 'Homework every week', list: ['Ages 3 to 5: a story to share at home and a vocabulary colouring sheet', 'Ages 6 to 12: a story or book and a short activity'] },
+          { img: 'notebook', h: 'Homework every week', list: ['Ages 3 to 5: a story to share at home and a vocabulary colouring sheet', 'Ages 6 to 12: a story or book and a short activity, such as a crossword or wordsearch'] },
         ],
         facts: ['1 hour a week', '3 to 6 students of similar ages and levels', 'Ages 3 to 12', 'Fixed weekly time, September to June'],
         note: 'We work in small groups with a warm, friendly atmosphere and a little taste of the UK in every lesson. Everyone gets the space to speak, have a go and try again. We want them to lose their shyness, understand more and more, and be keen to speak.',
