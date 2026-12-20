@@ -504,7 +504,7 @@ export const T = {
         faq: [
           ['From what age?', 'From age 1 up to the teenage years. Groups are of similar ages and levels.'],
           ['How many students per group?', 'From 3 to 6 students from age 3. In Babies & toddlers, 3 to 4, each with their adult.'],
-          ['How long are the sessions?', 'Babies & toddlers: 45 minutes a week. Kids (age 3 to Year 6 of primary): 1 hour a week. Teens (from Year 1 of ESO): 1 hour and a half a week.'],
+          ['How long are the sessions?', 'Babies & toddlers: 45 minutes a week. Kids (ages 3 to 12): 1 hour a week. Teens (from Year 1 of ESO): 1 hour and a half a week.'],
           ['When is the course and how do I pay?', 'From September to June, following the school calendar, with a fixed weekly time. Payment is monthly or quarterly in advance.'],
           ['How can I find out times, places and fees?', 'Message us on WhatsApp on +34 611 002 210 or email contact.eyup@gmail.com. We find a time that suits you together and explain the fees.'],
           ['What if my child misses a class?', 'Missed sessions cannot be made up or refunded.'],
@@ -533,16 +533,16 @@ export const T = {
       kids: {
         contactBtn: 'Ask about places',
         title: 'English classes for kids in Vilamajor (age 3+) | Ey up!',
-        desc: 'English classes in Sant Pere de Vilamajor for kids from age 3 to Year 6 of primary: games, songs, stories and crafts in groups of 3 to 6, one hour a week.',
-        h1: 'English classes for kids, from age 3 to Year 6 of primary',
+        desc: 'English classes in Sant Pere de Vilamajor for kids aged 3 to 12: games, songs, stories and crafts in small groups of 3 to 6 students, one hour a week.',
+        h1: 'English classes for kids aged 3 to 12',
         lead: 'Let English be a game before it becomes a school subject.',
         cta: 'Find a group for your child', char: 'eggy',
         cards: [
           { img: 'kidsSing', h: 'Ages 3 to 5', list: ['Action songs and felt characters', 'Lift-the-flap and touch-and-feel stories', 'Games with words and everyday phrases', 'Crafts while we chat in English'] },
-          { img: 'cards', h: 'Years 1 to 6 of primary', list: ['Games to use vocabulary, grammar and phrases in context', 'Chatting about the things they love', 'Songs they listen to, sing, dance to, translate and write, depending on their age', 'Reading stories together in class', 'Crafts'] },
-          { img: 'notebook', h: 'Homework every week', list: ['Ages 3 to 5: a story to share at home and a vocabulary colouring sheet', 'Years 1 to 6: a story or book and a short activity'] },
+          { img: 'cards', h: 'Ages 6 to 12', list: ['Games to use vocabulary, grammar and phrases in context', 'Chatting about the things they love', 'Songs they listen to, sing, dance to, translate and write, depending on their age', 'Reading stories together in class', 'Crafts'] },
+          { img: 'notebook', h: 'Homework every week', list: ['Ages 3 to 5: a story to share at home and a vocabulary colouring sheet', 'Ages 6 to 12: a story or book and a short activity'] },
         ],
-        facts: ['1 hour a week', '3 to 6 students of similar ages and levels', 'From age 3 to Year 6 of primary', 'Fixed weekly time, September to June'],
+        facts: ['1 hour a week', '3 to 6 students of similar ages and levels', 'Ages 3 to 12', 'Fixed weekly time, September to June'],
         note: 'We work in small groups with a warm, friendly atmosphere and a little taste of the UK in every lesson. Everyone gets the space to speak, have a go and try again. We want them to lose their shyness, understand more and more, and be keen to speak.',
       },
       teens: {
