@@ -285,7 +285,7 @@ export const T = {
 
   es: {
     langName: 'Castellano', skip: 'Saltar al contenido', menu: 'Principal', langNav: 'Idioma',
-    nav: { home: 'Inicio', babies: 'Bebés', kids: 'Niños', teens: 'Adolescentes', camps: 'Casales y talleres', about: 'Quién soy' },
+    nav: { home: 'Inicio', babies: 'Babies & toddlers', kids: 'Kids', teens: 'Adolescentes', camps: 'Casales y talleres', about: 'Quién soy' },
     waBtn: 'Hablemos', waShort: 'Enviadnos un mensaje', stepsBtn: 'Demos el primer paso', waAria: 'Escribidnos por WhatsApp', callAria: 'Llamad al',
     footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad',
     otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos.',
@@ -328,8 +328,8 @@ export const T = {
         faqTitle: 'Preguntas frecuentes',
         faq: [
           ['¿Desde qué edad?', 'Desde 1 año hasta la adolescencia. Los grupos son de edades y niveles similares.'],
-          ['¿Cuántos alumnos hay por grupo?', 'De 3 a 6 alumnos a partir de 3 años. En Bebés, de 3 a 4, cada uno acompañado de su adulto.'],
-          ['¿Cuánto duran las sesiones?', 'Bebés: 45 minutos semanales. Niños (de 3 años a 6º de primaria): 1 hora semanal. Adolescentes (desde 1º de ESO): 1 hora y media semanal.'],
+          ['¿Cuántos alumnos hay por grupo?', 'De 3 a 6 alumnos a partir de 3 años. En Babies & toddlers, de 3 a 4, cada uno acompañado de su adulto.'],
+          ['¿Cuánto duran las sesiones?', 'Babies & toddlers: 45 minutos semanales. Kids (de 3 años a 6º de primaria): 1 hora semanal. Adolescentes (desde 1º de ESO): 1 hora y media semanal.'],
           ['¿Cuándo es el curso y cómo se paga?', 'De septiembre a junio, según el calendario escolar, con horario fijo semanal. El pago es mensual o trimestral por adelantado.'],
           ['¿Cómo sé horarios, plazas y cuotas?', 'Escribidnos por WhatsApp al 611 002 210 o a contact.eyup@gmail.com. Buscamos juntos el horario que os va bien y os explicamos las cuotas.'],
           ['¿Y si algún día no puede venir?', 'Las sesiones a las que el alumno no pueda asistir no son recuperables ni reembolsables.'],
