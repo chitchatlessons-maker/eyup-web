@@ -110,7 +110,7 @@ export const wa = (lang) => `https://wa.me/34611002210?text=${encodeURIComponent
 export const T = {
   ca: {
     langName: 'Català', skip: 'Salta al contingut', menu: 'Principal', langNav: 'Idioma',
-    nav: { home: 'Inici', babies: 'Babies & toddlers', kids: 'Infants', teens: 'Adolescents', camps: 'Casals i tallers', about: 'Qui soc' },
+    nav: { home: 'Inici', babies: 'Babies & toddlers', kids: 'Kids', teens: 'Adolescents', camps: 'Casals i tallers', about: 'Qui soc' },
     waBtn: 'Parlem', waShort: 'Envieu-nos un missatge', stepsBtn: 'Fem el primer pas', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
     footerLegal: 'Avís legal', footerPrivacy: 'Privacitat',
     otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes.',
@@ -154,7 +154,7 @@ export const T = {
         faq: [
           ['Des de quina edat?', "Des d'1 any fins a l'adolescència. Els grups són d'edats i nivells similars."],
           ['Quants alumnes hi ha per grup?', "De 3 a 6 alumnes a partir de 3 anys. A Babies & toddlers, de 3 a 4 peques, cadascun acompanyat del seu adult."],
-          ['Quant duren les sessions?', "Babies & toddlers: 45 minuts setmanals. Infants (de 3 anys a 6è de primària): 1 hora setmanal. Adolescents (des de 1r d'ESO): 1 hora i mitja setmanal."],
+          ['Quant duren les sessions?', "Babies & toddlers: 45 minuts setmanals. Kids (de 3 anys a 6è de primària): 1 hora setmanal. Adolescents (des de 1r d'ESO): 1 hora i mitja setmanal."],
           ['Quan és el curs i com es paga?', 'De setembre a juny, segons el calendari escolar, amb horari fix setmanal. El pagament és mensual o trimestral per avançat.'],
           ['Com puc saber horaris, places i quotes?', `Escriviu-nos per WhatsApp al 611 002 210 o a ${'contact.eyup@gmail.com'}. Busquem junts l'horari que us va bé i us expliquem les quotes.`],
           ['I si algun dia no pot venir?', "Les sessions a les quals l'alumne no pugui assistir no són recuperables ni reemborsables."],
