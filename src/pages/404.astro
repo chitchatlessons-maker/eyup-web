@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { ROUTES, CHARS } from '../data/site.js';
+import { ROUTES } from '../data/site.js';
 ---
 <!DOCTYPE html>
 <html lang="ca">
@@ -15,7 +15,7 @@ import { ROUTES, CHARS } from '../data/site.js';
   <main id="main">
     <section class="hero c">
       <div class="wrap">
-        <img class="hero-char" src={CHARS.spud.img} alt="" width={CHARS.spud.w} height={CHARS.spud.h}>
+        <img class="hero-char" src="/img/spud-pensant.webp" alt="" width="324" height="360">
         <h1>Oops! Aquesta pàgina no existeix</h1>
         <p class="lead" lang="es">¡Ups! Esta página no existe · <span lang="en">Oops! This page doesn't exist</span></p>
         <p><a class="btn" href={ROUTES.ca.home}>Inici</a> <a class="btn" href={ROUTES.es.home} lang="es">Inicio</a> <a class="btn" href={ROUTES.en.home} lang="en">Home</a></p>

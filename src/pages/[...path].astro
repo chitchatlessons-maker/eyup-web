@@ -142,7 +142,7 @@ const ill = (k) => IMG[k].src;
 
     <section class="collage c">
       <div class="wrap">
-        <img class="camp-char" src={CHARS.berry.img} alt="" width={CHARS.berry.w} height={CHARS.berry.h} loading="lazy">
+        <img class="camp-char" src="/img/berry-saltant.webp" alt="" width="480" height="376" loading="lazy">
         <h2>{p.campsTitle}</h2>
         <p class="intro">{p.campsText}</p>
         <a class="btn alt-btn" href={R.camps}>{p.campsLink}</a>
@@ -151,7 +151,7 @@ const ill = (k) => IMG[k].src;
 
     <section>
       <div class="wrap">
-        <img class="faq-gang" src="/img/colla-preguntes.webp" alt="" width="720" height="237" loading="lazy">
+        <img class="faq-gang" src="/img/colla-preguntes.webp" alt="" width="921" height="300" loading="lazy">
         <h2 class="c">{p.faqTitle}</h2>
         <div class="faq">
           {p.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
@@ -182,7 +182,9 @@ const ill = (k) => IMG[k].src;
           {p.cards.map((h, i) => (
             <div class={`card ${['r', 'b', 't'][i]}`}>
               <img class="card-illo" src={ill(h.img)} alt="" width="520" height="390" loading="lazy">
-              <h2 class="h3">{h.h}</h2><p>{h.p}</p>
+              <h2 class="h3">{h.h}</h2>
+              {h.p && <p>{h.p}</p>}
+              {h.list && <ul class="mini">{h.list.map((x) => <li>{x}</li>)}</ul>}
             </div>
           ))}
         </div>
