@@ -1,0 +1,8 @@
+---
+// 5 estrelles de Google sobre cada ressenya (totes són de 5 estrelles).
+const { label } = Astro.props;
+const star = 'M12 2.6l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z';
+---
+<p class="stars" role="img" aria-label={label}>
+  {[0, 1, 2, 3, 4].map(() => <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d={star} /></svg>)}
+</p>
