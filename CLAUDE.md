@@ -60,6 +60,7 @@ Criteris de treball nostres (no són de la Sheila, però s'apliquen):
 - Colors de les caixes: rosa `#FFB5B5`, blau `#D7DAFF`, taronja `#FFD691`, verd `#C5E6A8`.
 - Fons blanc pur (`#FFFFFF`), no blanc trencat: la bústia i altres imatges es fusionen amb el fons amb `mix-blend-mode: multiply`, i amb un altre blanc surt un rectangle.
 - Cada imatge substituïda porta un nom de fitxer nou (p. ex. `-v2`, `-blau`), per la memòria cau.
+- No esborris el fitxer antic en substituir una imatge: deixa'l publicat fins a la publicació següent, perquè les pàgines en memòria cau encara hi apunten.
 - Si un fitxer surt en més d'una pàgina, fes-ne una còpia amb nom nou abans de canviar-lo.
 - Mira el resultat ampliat abans de publicar.
 - A la web s'optimitzen a WebP 520×390 sense tocar-ne els colors.
