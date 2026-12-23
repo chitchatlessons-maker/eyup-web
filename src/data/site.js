@@ -32,6 +32,7 @@ export const IMG = {
   talk: { src: '/img/dues-persones-conversant.webp' },
   listen: { src: '/img/escolta-audio.webp' },
   cards: { src: '/img/jocs-cartes.webp' },
+  kidsGames: { src: '/img/infants-jocs-taula.webp' },
   reading: { src: '/img/lectura-bus.webp' },
   notebook: { src: '/img/llibreta-homework.webp' },
   board: { src: '/img/un-joc-taula.webp' },
@@ -189,7 +190,7 @@ export const T = {
         cta: 'Busquem el seu grup', char: 'eggy',
         cards: [
           { img: 'kidsSing', h: 'De 3 a 5 anys', list: ['Cançons amb moviment i personatges de feltre', 'Contes amb solapes per aixecar i textures per tocar', 'Jocs de vocabulari i expressions', 'Manualitats mentre parlen en anglès'] },
-          { img: 'cards', h: 'De 1r a 6è de primària', list: ['Jocs per fer servir vocabulari, gramàtica i expressions en context', 'Conversa sobre el que els agrada', "Cançons que escolten, canten, ballen, tradueixen i escriuen, segons l'edat", "Lectura d'històries a classe", 'Manualitats'] },
+          { img: 'kidsGames', h: 'De 1r a 6è de primària', list: ['Jocs per fer servir vocabulari, gramàtica i expressions en context', 'Conversa sobre el que els agrada', "Cançons que escolten, canten, ballen, tradueixen i escriuen, segons l'edat", "Lectura d'històries a classe", 'Manualitats'] },
           { img: 'notebook', h: 'Homework cada setmana', list: ['De 3 a 5 anys: un conte per compartir en família i una fitxa per pintar el vocabulari', 'De 1r a 6è: un conte o llibre i una petita activitat, com crosswords o wordsearches'] },
         ],
         facts: ['1 hora setmanal', 'De 3 a 6 alumnes d’edats i nivells similars', 'De 3 anys a 6è de primària', 'Horari fix de setembre a juny'],
@@ -364,7 +365,7 @@ export const T = {
         cta: 'Busquemos su grupo', char: 'eggy',
         cards: [
           { img: 'kidsSing', h: 'De 3 a 5 años', list: ['Canciones con movimiento y personajes de fieltro', 'Cuentos con solapas para levantar y texturas para tocar', 'Juegos de vocabulario y expresiones', 'Manualidades mientras hablan en inglés'] },
-          { img: 'cards', h: 'De 1º a 6º de primaria', list: ['Juegos para usar vocabulario, gramática y expresiones en contexto', 'Conversación sobre lo que les gusta', 'Canciones que escuchan, cantan, bailan, traducen y escriben, según la edad', 'Lectura de historias en clase', 'Manualidades'] },
+          { img: 'kidsGames', h: 'De 1º a 6º de primaria', list: ['Juegos para usar vocabulario, gramática y expresiones en contexto', 'Conversación sobre lo que les gusta', 'Canciones que escuchan, cantan, bailan, traducen y escriben, según la edad', 'Lectura de historias en clase', 'Manualidades'] },
           { img: 'notebook', h: 'Homework cada semana', list: ['De 3 a 5 años: un cuento para compartir en familia y una ficha para colorear el vocabulario', 'De 1º a 6º: un cuento o un libro y una pequeña actividad, como crosswords o wordsearches'] },
         ],
         facts: ['1 hora semanal', 'De 3 a 6 alumnos de edades y niveles similares', 'De 3 años a 6º de primaria', 'Horario fijo de septiembre a junio'],
@@ -539,7 +540,7 @@ export const T = {
         cta: 'Find a group for your child', char: 'eggy',
         cards: [
           { img: 'kidsSing', h: 'Ages 3 to 5', list: ['Action songs and felt characters', 'Lift-the-flap and touch-and-feel stories', 'Games with words and everyday phrases', 'Crafts while we chat in English'] },
-          { img: 'cards', h: 'Ages 6 to 12', list: ['Games to use vocabulary, grammar and phrases in context', 'Chatting about the things they love', 'Songs they listen to, sing, dance to, translate and write, depending on their age', 'Reading stories together in class', 'Crafts'] },
+          { img: 'kidsGames', h: 'Ages 6 to 12', list: ['Games to use vocabulary, grammar and phrases in context', 'Chatting about the things they love', 'Songs they listen to, sing, dance to, translate and write, depending on their age', 'Reading stories together in class', 'Crafts'] },
           { img: 'notebook', h: 'Homework every week', list: ['Ages 3 to 5: a story to share at home and a vocabulary colouring sheet', 'Ages 6 to 12: a story or book and a short activity, such as a crossword or wordsearch'] },
         ],
         facts: ['1 hour a week', '3 to 6 students of similar ages and levels', 'Ages 3 to 12', 'Fixed weekly time, September to June'],
