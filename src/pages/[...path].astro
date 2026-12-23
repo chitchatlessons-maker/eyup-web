@@ -27,8 +27,8 @@ const md = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.
 const stageKeys = ['babies', 'kids', 'teens'];
 const isStage = stageKeys.includes(key);
 const charName = (c) => c[0].toUpperCase() + c.slice(1);
-// Il·lustració amb la taca del color de la seva targeta (r, b, t, v)
-const ill = (k, c) => c ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src;
+// Només a Teens: il·lustració amb la taca del color de la seva targeta (r, b, t)
+const ill = (k, c) => c && key === 'teens' ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src;
 ---
 <Base lang={lang} key={key}>
 
@@ -237,7 +237,7 @@ const ill = (k, c) => c ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src
       <div class="wrap grid2 camps">
         {p.items.map((it, i) => (
           <article class={`card ${['r', 'b', 'v', 't'][i]}`} id={it.id}>
-            <img class="card-illo" src={ill(it.img, ['r', 'b', 'v', 't'][i])} alt="" width="520" height="390" loading="lazy">
+            <img class="card-illo" src={ill(it.img)} alt="" width="520" height="390" loading="lazy">
             <h2 class="h3">{it.h}</h2><p>{it.p}</p>
           </article>
         ))}
