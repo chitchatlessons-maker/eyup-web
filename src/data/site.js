@@ -30,7 +30,7 @@ export const IMG = {
   postbox: { src: '/img/bustia-contacte.webp' },
   music: { src: '/img/cancons-i-musica.webp' },
   talk: { src: '/img/dues-persones-conversant.webp' },
-  listen: { src: '/img/escolta-audio.webp' },
+  listen: { src: '/img/escolta-audio-v2.webp' },
   cards: { src: '/img/jocs-cartes.webp' },
   kidsGames: { src: '/img/infants-jocs-taula.webp' },
   kidsHomework: { src: '/img/infants-homework.webp' },
@@ -47,7 +47,7 @@ export const IMG = {
   summer: { src: '/img/summer-camp-globus-aigua.webp' },
   tactile: { src: '/img/nadons-activitats-tactils.webp' },
   xmas: { src: '/img/nadal-postals.webp' },
-  songs: { src: '/img/cancons-mans-amunt.webp' },
+  songs: { src: '/img/cancons-mans-amunt-blau.webp' },
   flap: { src: '/img/nadons-conte-solapa.webp' },
 };
 

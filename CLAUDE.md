@@ -64,7 +64,7 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 - **Idiomes**: català (`/`), castellà (`/es/`) i anglès (`/en/`), amb hreflang recíproc. 25 pàgines.
 - **Pàgines**: inici, Babies & toddlers, Infants, Adolescents, Casals i tallers, Qui soc, avís legal, privacitat (noindex) i 404.
 - **On són els textos**: `src/data/site.js` (tots els textos i dades dels tres idiomes, personatges a `CHARS`). Plantilla: `src/pages/[...path].astro`. Estils i variables de color: `src/styles/global.css`. Capçalera i metadades: `src/layouts/Base.astro`.
-- **Imatges**: `public/img/` (WebP). Personatges amb fons transparent: `spud.webp`, `minty.webp`, `eggy.webp`, `berry.webp`, `berry-saltant.webp`, `spud-pensant.webp`, `colla-preguntes.webp`. Fotos d'aula a `public/img/fotos/`.
+- **Imatges**: `public/img/` (WebP). Quan se substitueix una imatge, el fitxer nou ha de portar un nom nou (p. ex. `-v2`) per evitar la memòria cau. Personatges amb fons transparent: `spud.webp`, `minty.webp`, `eggy.webp`, `berry.webp`, `berry-saltant.webp`, `spud-pensant.webp`, `colla-preguntes.webp`. Fotos d'aula a `public/img/fotos/`.
 - **Publicació**: GitHub Pages a **www.eyup.es**. Cada fusió a `main` publica sola (`.github/workflows/deploy.yml`, uns 30 s). GitHub i el navegador guarden les imatges fins a 10 minuts: per veure canvis, Ctrl/Cmd+Shift+R o pestanya privada.
 - **Contacte**: WhatsApp i telèfon 611 002 210, sempre visibles al mòbil. No hi ha formulari.
 - **SEO local**: JSON-LD `EducationalOrganization` amb població i zona de servei (sense adreça pública). Ressenyes sense dades estructurades.
