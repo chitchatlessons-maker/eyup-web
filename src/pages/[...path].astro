@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PhotoStrip from '../components/PhotoStrip.astro';
 import WaIcon from '../components/WaIcon.astro';
+import Stars from '../components/Stars.astro';
 import { ROUTES, T, CHARS, IMG, REVIEWS, PHONE, PHONE_TXT, EMAIL, wa } from '../data/site.js';
 
 export function getStaticPaths() {
@@ -80,7 +81,7 @@ const ill = (k, c) => c ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src
         </div>
         <ul class="reviews" aria-label={t.reviewsTitle}>
           {REVIEWS.slice(0, 2).map((r) => (
-            <li><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
+            <li><Stars label={t.starsLabel} /><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
           ))}
         </ul>
       </div>
@@ -134,7 +135,7 @@ const ill = (k, c) => c ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src
         <h2>{t.reviewsTitle}</h2>
         <ul class="reviews grid2">
           {REVIEWS.slice(2).map((r) => (
-            <li><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
+            <li><Stars label={t.starsLabel} /><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
           ))}
         </ul>
         <p class="small">{t.reviewsNote}</p>
@@ -197,7 +198,7 @@ const ill = (k, c) => c ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src
         <h2>{t.reviewsTitle}</h2>
         <ul class="reviews grid2">
           {(key === 'teens' ? [REVIEWS[1], REVIEWS[3]] : [REVIEWS[0], REVIEWS[2]]).map((r) => (
-            <li><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
+            <li><Stars label={t.starsLabel} /><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
           ))}
         </ul>
       </div>
@@ -275,7 +276,7 @@ const ill = (k, c) => c ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src
         <h2>{t.reviewsTitle}</h2>
         <ul class="reviews grid2">
           {REVIEWS.map((r) => (
-            <li><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
+            <li><Stars label={t.starsLabel} /><blockquote lang={r.lang}><p>«{r.text}»</p></blockquote><p class="who">— {r.name}</p></li>
           ))}
         </ul>
       </div>
