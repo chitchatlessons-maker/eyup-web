@@ -26,7 +26,8 @@ const md = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.
 const stageKeys = ['babies', 'kids', 'teens'];
 const isStage = stageKeys.includes(key);
 const charName = (c) => c[0].toUpperCase() + c.slice(1);
-const ill = (k) => IMG[k].src;
+// Il·lustració amb la taca del color de la seva targeta (r, b, t, v)
+const ill = (k, c) => c ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src;
 ---
 <Base lang={lang} key={key}>
 
@@ -91,7 +92,7 @@ const ill = (k) => IMG[k].src;
         <div class="grid3">
           {p.how.map((h, i) => (
             <div class={`card ${['r', 'b', 't'][i]}`}>
-              <img class="card-illo" src={ill(h.img)} alt="" width="520" height="390" loading="lazy">
+              <img class="card-illo" src={ill(h.img, ['r', 'b', 't'][i])} alt="" width="520" height="390" loading="lazy">
               <h3>{h.h}</h3><p>{h.p}</p>
             </div>
           ))}
@@ -181,7 +182,7 @@ const ill = (k) => IMG[k].src;
         <div class="grid3">
           {p.cards.map((h, i) => (
             <div class={`card ${['r', 'b', 't'][i]}`}>
-              <img class="card-illo" src={ill(h.img)} alt="" width="520" height="390" loading="lazy">
+              <img class="card-illo" src={ill(h.img, ['r', 'b', 't'][i])} alt="" width="520" height="390" loading="lazy">
               <h2 class="h3">{h.h}</h2>
               {h.p && <p>{h.p}</p>}
               {h.list && <ul class="mini">{h.list.map((x) => <li>{x}</li>)}</ul>}
@@ -235,7 +236,7 @@ const ill = (k) => IMG[k].src;
       <div class="wrap grid2 camps">
         {p.items.map((it, i) => (
           <article class={`card ${['r', 'b', 'v', 't'][i]}`} id={it.id}>
-            <img class="card-illo" src={ill(it.img)} alt="" width="520" height="390" loading="lazy">
+            <img class="card-illo" src={ill(it.img, ['r', 'b', 'v', 't'][i])} alt="" width="520" height="390" loading="lazy">
             <h2 class="h3">{it.h}</h2><p>{it.p}</p>
           </article>
         ))}
