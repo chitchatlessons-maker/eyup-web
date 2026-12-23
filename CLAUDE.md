@@ -27,14 +27,14 @@ Prioritats si hi ha conflicte: 1) veracitat i utilitat, 2) conversió, 3) SEO, 4
 
 ## Marca Ey up!
 
-Referència completa: **«Manual de marca Ey up!»** i **«Bíblia de personatges Ey up! · v1»**, a la carpeta de Google Drive **Ey up! Marca** (subcarpetes `Logo` i `Personatges/Spud|Minty|Eggy|Berry`, amb 8 postures per personatge). Si alguna cosa trenca la coherència de marca, avisa.
+Referència completa: **«Manual de marca Ey up!»** i **«Bíblia de personatges Ey up! · v1»**, a la carpeta de Google Drive **Ey up! Marca** (subcarpetes `Logo` i `Personatges/Spud|Minty|Eggy|Berry`, amb 8 postures per personatge). A la web, Eggy es diu **Wobbly** i Minty es diu **Drizzle** (les carpetes del Drive poden conservar els noms antics). Si alguna cosa trenca la coherència de marca, avisa.
 
 | Element | Valor |
 |---|---|
-| Rosa | `#FFB5B5` (Eggy) |
+| Rosa | `#FFB5B5` (Wobbly) |
 | Blau | `#D7DAFF` (Berry) |
 | Taronja | `#FFD691` (Spud, botons) |
-| Verd | `#C5E6A8` (Minty) |
+| Verd | `#C5E6A8` (Drizzle) |
 | Blau marí | `#32355E` (text, contorns) |
 | Blanc trencat | `#F9F8F4` (fons) |
 | Taronja del logo | `#FEBD5F` (només el logo) |
@@ -43,7 +43,7 @@ Referència completa: **«Manual de marca Ey up!»** i **«Bíblia de personatge
 
 - **Logo**: la bombolla «Ey up!» a tot arreu, sense modificar, mínim 120 px. Sense personatges a sobre.
 - **Web**: fons blanc trencat, seccions alternades amb els pastels, text blau marí, botons taronja `#FFD691` amb text blau marí. Colors plans, sense degradats. Mai text blanc sobre pastel.
-- **Personatges** (Spud, Minty, Eggy, Berry): formes simples i arrodonides, contorn blau marí gruixut, color pla amb textura de paper subtil, sense ombres. Prompt: afegeix sempre «flat colour fill, minimal watercolour texture, thick dark navy outlines, simple rounded shapes, off-white background, no text, no spark lines», segueix la secció 7 del manual (frase de forma + final obligatori) i adjunta la imatge de referència.
+- **Personatges** (Spud, Drizzle, Wobbly, Berry): formes simples i arrodonides, contorn blau marí gruixut, color pla amb textura de paper subtil, sense ombres. Prompt: afegeix sempre «flat colour fill, minimal watercolour texture, thick dark navy outlines, simple rounded shapes, off-white background, no text, no spark lines», segueix la secció 7 del manual (frase de forma + final obligatori) i adjunta la imatge de referència.
 - **Il·lustracions de les caixes** (Inici, Babies, Infants, Teens, Casals): esbós de llapis i tinta, amb una taca d'aquarel·la. Vegeu «Regles de les il·lustracions» més avall.
 
 ### Regles de les il·lustracions
@@ -60,6 +60,7 @@ Criteris de treball nostres (no són de la Sheila, però s'apliquen):
 - Colors de les caixes: rosa `#FFB5B5`, blau `#D7DAFF`, taronja `#FFD691`, verd `#C5E6A8`.
 - Fons blanc pur (`#FFFFFF`), no blanc trencat: la bústia i altres imatges es fusionen amb el fons amb `mix-blend-mode: multiply`, i amb un altre blanc surt un rectangle.
 - Cada imatge substituïda porta un nom de fitxer nou (p. ex. `-v2`, `-blau`), per la memòria cau.
+- No esborris el fitxer antic en substituir una imatge: deixa'l publicat fins a la publicació següent, perquè les pàgines en memòria cau encara hi apunten.
 - Si un fitxer surt en més d'una pàgina, fes-ne una còpia amb nom nou abans de canviar-lo.
 - Mira el resultat ampliat abans de publicar.
 - A la web s'optimitzen a WebP 520×390 sense tocar-ne els colors.
@@ -75,8 +76,8 @@ Use the attached image only as a style reference for the line work and the water
 | Nom | Color | Silueta | A la web | Descripció (anglès, de la Bíblia) |
 |---|---|---|---|---|
 | Spud | taronja | patata ampla, 3 pigues | Babies & toddlers | Spud is big-hearted and always ready to help… even when things go a little bit wrong. |
-| Eggy | rosa | ou alt | Infants | Eggy is tall and curious and always the first to put a hand up, but secretly worries about getting it wrong. |
-| Minty | verd | gota alta | Adolescents | Minty is calm and cool, always has a song ready… and is usually a little bit late. |
+| Wobbly | rosa | ou alt | Infants | Wobbly is tall and curious and always the first to put a hand up, but secretly worries about getting it wrong. |
+| Drizzle | verd | gota alta | Adolescents | Drizzle is calm and cool, always has a song ready… and is usually a little bit late. |
 | Berry | blau | rodona irregular, la més petita | Casals i tallers | Berry is small and super quick, never says no to a game… and really, really hates losing. |
 
 Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, sense nas, celles ni accessoris.
@@ -96,7 +97,7 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 ## Pendents
 
 1. **Botons**: ara són vermells (`--accent: #B8332A`). El manual els vol taronja `#FFD691` amb text blau marí. Proposat i encara sense confirmar.
-2. **Gènere dels personatges**: provisional a la Bíblia (Spud i Minty nois, Eggy i Berry noies). Cal confirmar-ho abans de fer-hi referència.
+2. **Gènere dels personatges**: provisional a la Bíblia (Spud i Drizzle nois, Wobbly i Berry noies). Cal confirmar-ho abans de fer-hi referència.
 3. **Avís legal i privacitat**: falten nom, NIF i domicili del titular, i la revisió d'un gestor.
 4. **Casals**: dates, edats i places del proper casal.
 5. **Fotos**: foto de la Sheila i fotos de classe amb permís de les famílies.
