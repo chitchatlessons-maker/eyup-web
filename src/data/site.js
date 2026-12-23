@@ -41,7 +41,7 @@ export const IMG = {
   easter: { src: '/img/easter-cistella-ous.webp' },
   origami: { src: '/img/manualitats-origami.webp' },
   crown: { src: '/img/manualitats-corona.webp' },
-  kidsSing: { src: '/img/infants-cancons-lectura.webp' },
+  kidsSing: { src: '/img/infants-cancons-lectura-r.webp' },
   babyBook: { src: '/img/nadons-llibre.webp' },
   babySing: { src: '/img/nadons-cancons-gestos.webp' },
   summer: { src: '/img/summer-camp-globus-aigua.webp' },
