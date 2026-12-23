@@ -18,12 +18,12 @@ export const NOINDEX = ['legal', 'privacy'];
 
 export const TOWNS = ['Sant Pere de Vilamajor', 'Sant Antoni de Vilamajor', 'Cardedeu', 'Llinars del Vallès', 'Santa Maria de Palautordera', 'Sant Esteve de Palautordera', 'Cànoves i Samalús'];
 
-// Personatges: Spud nadons, Eggy infants, Minty adolescents, Berry casals; un per etapa, amb el color de la seva targeta.
+// Personatges: Spud nadons, Wobbly infants, Drizzle adolescents, Berry casals; un per etapa, amb el color de la seva targeta.
 export const CHARS = {
   spud: { img: '/img/spud.webp', w: 480, h: 396, color: 't', tag: 'Spud is big-hearted and always ready to help… even when things go a little bit wrong.' },
-  eggy: { img: '/img/eggy.webp', w: 386, h: 480, color: 'r', tag: 'Eggy is tall and curious and always the first to put a hand up, but secretly worries about getting it wrong.' },
-  minty: { img: '/img/minty.webp', w: 356, h: 480, color: 'v', tag: 'Minty is calm and cool, always has a song ready… and is usually a little bit late.' },
-  berry: { img: '/img/berry.webp', w: 480, h: 421, color: 'b', tag: 'Berry is small and super quick, never says no to a game… and really, really hates losing.' },
+  wobbly: { img: '/img/wobbly.webp', w: 386, h: 480, color: 'r', tag: 'Wobbly is tall and curious and always the first to put a hand up, but secretly worries about getting it wrong.' },
+  drizzle: { img: '/img/drizzle.webp', w: 356, h: 480, color: 'v', tag: 'Drizzle is calm and cool, always has a song ready… and is usually a little bit late.' },
+  berry: { img: '/img/berry.webp', w: 480, h: 421, color: 'b', tag: 'Berry is small, quick and cheeky, never says no to a game… and will try any trick to win!' },
 };
 
 export const IMG = {
@@ -148,7 +148,7 @@ export const T = {
           { h: 'Primera classe', p: 'Us donem la benvinguda al grup!' },
         ],
         gangTitle: 'Coneix la colla',
-        gangText: "L'Spud, l'Eggy, la Minty i la Berry ens acompanyen a classe. Cadascun té la seva manera de ser, com els nostres alumnes.",
+        gangText: "L'Spud, la Wobbly, el Drizzle i la Berry ens acompanyen a classe. Cadascun té la seva manera de ser, com els nostres alumnes.",
         campsTitle: 'Casals i tallers',
         campsText: "Nadal, Easter, summer camp i Halloween: durant l'any també compartim estones d'anglès, jocs i creativitat.",
         campsLink: 'Veure casals i tallers',
@@ -188,7 +188,7 @@ export const T = {
         desc: "Classes d'anglès per a infants de 3 anys a 6è de primària a Sant Pere de Vilamajor: jocs, cançons, contes i manualitats en grups de 3 a 6, 1 h setmanal.",
         h1: "Classes d'anglès per a infants, de 3 anys a 6è de primària",
         lead: "Que l'anglès sigui un joc abans que una assignatura.",
-        cta: 'Busquem el seu grup', char: 'eggy',
+        cta: 'Busquem el seu grup', char: 'wobbly',
         cards: [
           { img: 'kidsSing', h: 'De 3 a 5 anys', list: ['Cançons amb moviment i personatges de feltre', 'Contes amb solapes per aixecar i textures per tocar', 'Jocs de vocabulari i expressions', 'Manualitats mentre parlen en anglès'] },
           { img: 'kidsGames', h: 'De 1r a 6è de primària', list: ['Jocs per fer servir vocabulari, gramàtica i expressions en context', 'Conversa sobre el que els agrada', "Cançons que escolten, canten, ballen, tradueixen i escriuen, segons l'edat", "Lectura d'històries a classe", 'Manualitats'] },
@@ -204,7 +204,7 @@ export const T = {
         desc: "Anglès per a adolescents des de 1r d'ESO a Sant Pere de Vilamajor: conversa, jocs de taula, cançons i listening en grups de 3 a 6, 1 hora i mitja setmanal.",
         h1: 'Anglès per a adolescents: conversa, jocs de taula i cançons',
         lead: "Que l'anglès deixi de ser una assignatura i passi a ser una llengua que volen fer servir.",
-        cta: 'Parlem de grups i horaris', char: 'minty',
+        cta: 'Parlem de grups i horaris', char: 'drizzle',
         cards: [
           { img: 'board', h: 'Conversa i jocs de taula', p: 'Parlem de temes que els interessen i juguem a jocs de taula on negocien, discuteixen i riuen en anglès.' },
           { img: 'listen', h: 'Cançons i listening', p: 'Cançons que escolten i tradueixen, i listening amb àudios i preguntes.' },
@@ -247,7 +247,7 @@ export const T = {
           "«Ey up, duck!» és una salutació càlida i informal, molt típica de Staffordshire, on vivíem. Vol dir alguna cosa com «Hola!», «Què tal?» o «Com va?». I «duck» no té res a veure amb l'ànec: és una paraula afectuosa, com «carinyo» o «maco» (en anglès, «mate», «love» o «dear»). És la salutació de la nostra ciutat anglesa, i per això dona nom a les classes.",
           "## A classe",
           "Els grups són reduïts, i això ens dona l'oportunitat de conèixer-nos molt bé: jo a ells i ells a mi. Els alumnes també es coneixen entre ells, es tenen confiança i es respecten. Per això la vergonya normalment es queda fora de l'aula. M'encanta veure com passen del primer «Hello!» a llançar-se a parlar.",
-          "Cada vegada elaboro més materials jo mateixa. L'Spud, l'Eggy, la Minty i la Berry van néixer així: necessitava imatges per explicar cada verb irregular als meus alumnes adolescents. A poc a poc s'estan fent un lloc en jocs i activitats de totes les edats.",
+          "Cada vegada elaboro més materials jo mateixa. L'Spud, la Wobbly, el Drizzle i la Berry van néixer així: necessitava imatges per explicar cada verb irregular als meus alumnes adolescents. A poc a poc s'estan fent un lloc en jocs i activitats de totes les edats.",
           "## Amb les famílies",
           "Parlem sovint, i veieu en el dia a dia el que anem treballant. Si no coincidim gaire, us faig un petit informe o ens reunim sempre que ho necessiteu.",
         ],
@@ -265,7 +265,7 @@ export const T = {
           ['Titular del web', `Nom: Sheila Soria Caudet. NIF: 47818351V. Domicili: Carrer Catalunya 12, 08458 Sant Pere de Vilamajor (Barcelona). Correu: contact.eyup@gmail.com. Telèfon: 611 002 210.`],
           ['Activitat', "Classes d'anglès per a infants i joves a Sant Pere de Vilamajor i rodalies."],
           ['Condicions d’ús', 'Aquest web és informatiu. Qui el visita es compromet a fer-ne un ús correcte i d’acord amb la llei.'],
-          ['Propietat intel·lectual', "Els textos, les il·lustracions, els personatges (Eggy, Minty, Spud i Berry) i el logotip són d'Ey up! From Hello to Fluent. No se'n permet la reproducció sense autorització."],
+          ['Propietat intel·lectual', "Els textos, les il·lustracions, els personatges (Wobbly, Drizzle, Spud i Berry) i el logotip són d'Ey up! From Hello to Fluent. No se'n permet la reproducció sense autorització."],
           ['Enllaços externs', 'Els botons de WhatsApp porten a un servei extern (WhatsApp), amb les seves pròpies condicions.'],
           ['Legislació', 'Aquest avís es regeix per la legislació espanyola (Llei 34/2002, LSSI).'],
         ],
@@ -323,7 +323,7 @@ export const T = {
           { h: 'Primera clase', p: '¡Os damos la bienvenida al grupo!' },
         ],
         gangTitle: 'Conoced a la pandilla',
-        gangText: 'Spud, Eggy, Minty y Berry nos acompañan en clase. Cada uno tiene su manera de ser, como nuestros alumnos.',
+        gangText: 'Spud, Wobbly, Drizzle y Berry nos acompañan en clase. Cada uno tiene su manera de ser, como nuestros alumnos.',
         campsTitle: 'Casales y talleres',
         campsText: 'Navidad, Easter, summer camp y Halloween: durante el año también compartimos ratos de inglés, juegos y creatividad.',
         campsLink: 'Ver casales y talleres',
@@ -363,7 +363,7 @@ export const T = {
         desc: 'Clases de inglés para niños de 3 años a 6º de primaria en Sant Pere de Vilamajor: juegos, canciones, cuentos y manualidades en grupos de 3 a 6, 1 h semanal.',
         h1: 'Clases de inglés para niños, de 3 años a 6º de primaria',
         lead: 'Que el inglés sea un juego antes que una asignatura.',
-        cta: 'Busquemos su grupo', char: 'eggy',
+        cta: 'Busquemos su grupo', char: 'wobbly',
         cards: [
           { img: 'kidsSing', h: 'De 3 a 5 años', list: ['Canciones con movimiento y personajes de fieltro', 'Cuentos con solapas para levantar y texturas para tocar', 'Juegos de vocabulario y expresiones', 'Manualidades mientras hablan en inglés'] },
           { img: 'kidsGames', h: 'De 1º a 6º de primaria', list: ['Juegos para usar vocabulario, gramática y expresiones en contexto', 'Conversación sobre lo que les gusta', 'Canciones que escuchan, cantan, bailan, traducen y escriben, según la edad', 'Lectura de historias en clase', 'Manualidades'] },
@@ -379,7 +379,7 @@ export const T = {
         desc: 'Inglés para adolescentes desde 1º de ESO en Sant Pere de Vilamajor: conversación, juegos de mesa, canciones y listening en grupos de 3 a 6, 1 h 30 semanal.',
         h1: 'Inglés para adolescentes: conversación, juegos de mesa y canciones',
         lead: 'Que el inglés deje de ser una asignatura y pase a ser una lengua que quieran usar.',
-        cta: 'Hablemos de grupos y horarios', char: 'minty',
+        cta: 'Hablemos de grupos y horarios', char: 'drizzle',
         cards: [
           { img: 'board', h: 'Conversación y juegos de mesa', p: 'Hablamos de temas que les interesan y jugamos a juegos de mesa en los que negocian, discuten y se ríen en inglés.' },
           { img: 'listen', h: 'Canciones y listening', p: 'Canciones que escuchan y traducen, y listening con audios y preguntas.' },
@@ -422,7 +422,7 @@ export const T = {
           "«Ey up, duck!» es un saludo cálido e informal, muy típico de Staffordshire, donde vivíamos. Significa algo así como «¡Hola!», «¿Qué tal?» o «¿Cómo va?». Y «duck» no tiene nada que ver con el pato: es una palabra cariñosa, como «cariño» o «guapo» (en inglés, «mate», «love» o «dear»). Es el saludo de nuestra ciudad inglesa, y por eso da nombre a las clases.",
           "## En clase",
           "Los grupos son reducidos, y eso nos da la oportunidad de conocernos muy bien: yo a ellos y ellos a mí. Los alumnos también se conocen entre ellos, se tienen confianza y se respetan. Por eso la vergüenza normalmente se queda fuera del aula. Me encanta ver cómo pasan del primer «Hello!» a lanzarse a hablar.",
-          "Cada vez elaboro más materiales yo misma. Spud, Eggy, Minty y Berry nacieron así: necesitaba imágenes para explicar cada verbo irregular a mis alumnos adolescentes. Poco a poco se están haciendo un hueco en juegos y actividades de todas las edades.",
+          "Cada vez elaboro más materiales yo misma. Spud, Wobbly, Drizzle y Berry nacieron así: necesitaba imágenes para explicar cada verbo irregular a mis alumnos adolescentes. Poco a poco se están haciendo un hueco en juegos y actividades de todas las edades.",
           "## Con las familias",
           "Hablamos a menudo, y veis en el día a día lo que vamos trabajando. Si no coincidimos mucho, os hago un pequeño informe o nos reunimos siempre que lo necesitéis.",
         ],
@@ -440,7 +440,7 @@ export const T = {
           ['Titular de la web', 'Nombre: Sheila Soria Caudet. NIF: 47818351V. Domicilio: Carrer Catalunya 12, 08458 Sant Pere de Vilamajor (Barcelona). Correo: contact.eyup@gmail.com. Teléfono: 611 002 210.'],
           ['Actividad', 'Clases de inglés para niños y jóvenes en Sant Pere de Vilamajor y alrededores.'],
           ['Condiciones de uso', 'Esta web es informativa. Quien la visita se compromete a hacer un uso correcto y conforme a la ley.'],
-          ['Propiedad intelectual', 'Los textos, las ilustraciones, los personajes (Eggy, Minty, Spud y Berry) y el logotipo son de Ey up! From Hello to Fluent. No se permite su reproducción sin autorización.'],
+          ['Propiedad intelectual', 'Los textos, las ilustraciones, los personajes (Wobbly, Drizzle, Spud y Berry) y el logotipo son de Ey up! From Hello to Fluent. No se permite su reproducción sin autorización.'],
           ['Enlaces externos', 'Los botones de WhatsApp llevan a un servicio externo (WhatsApp), con sus propias condiciones.'],
           ['Legislación', 'Este aviso se rige por la legislación española (Ley 34/2002, LSSI).'],
         ],
@@ -498,7 +498,7 @@ export const T = {
           { h: 'First class', p: 'Welcome to the group!' },
         ],
         gangTitle: 'Meet the gang',
-        gangText: 'Spud, Eggy, Minty and Berry join us in class. Each of them has their own personality, just like our students.',
+        gangText: 'Spud, Wobbly, Drizzle and Berry join us in class. Each of them has their own personality, just like our students.',
         campsTitle: 'Camps and workshops',
         campsText: 'Christmas, Easter, summer camp and Halloween: throughout the year we also share English, games and creativity.',
         campsLink: 'See camps and workshops',
@@ -538,7 +538,7 @@ export const T = {
         desc: 'English classes in Sant Pere de Vilamajor for kids aged 3 to 12: games, songs, stories and crafts in small groups of 3 to 6 students, one hour a week.',
         h1: 'English classes for kids aged 3 to 12',
         lead: 'Let English be a game before it becomes a school subject.',
-        cta: 'Find a group for your child', char: 'eggy',
+        cta: 'Find a group for your child', char: 'wobbly',
         cards: [
           { img: 'kidsSing', h: 'Ages 3 to 5', list: ['Action songs and felt characters', 'Lift-the-flap and touch-and-feel stories', 'Games with words and everyday phrases', 'Crafts while we chat in English'] },
           { img: 'kidsGames', h: 'Ages 6 to 12', list: ['Games to use vocabulary, grammar and phrases in context', 'Chatting about the things they love', 'Songs they listen to, sing, dance to, translate and write, depending on their age', 'Reading stories together in class', 'Crafts'] },
@@ -554,7 +554,7 @@ export const T = {
         desc: 'English for teens from Year 1 of ESO in Sant Pere de Vilamajor: conversation, board games, songs and listening in groups of 3 to 6, 90 minutes a week.',
         h1: 'English for teens: conversation, board games and songs',
         lead: 'Helping English stop being a school subject and become a language they want to use.',
-        cta: 'Ask about groups and times', char: 'minty',
+        cta: 'Ask about groups and times', char: 'drizzle',
         cards: [
           { img: 'board', h: 'Conversation and board games', p: 'We talk about topics they care about and play board games where they negotiate, argue and laugh in English.' },
           { img: 'listen', h: 'Songs and listening', p: 'Songs they listen to and translate, plus listening practice with audio and questions.' },
@@ -597,7 +597,7 @@ export const T = {
           "“Ey up, duck!” is a warm, informal greeting, very typical of Staffordshire, where we lived. It means something like “Hello!”, “Alright?” or “How's it going?”. And “duck” has nothing to do with the bird: it's a term of affection, closer to “love”, “mate” or “dear”. It's the greeting of our English home town, so it gave its name to the classes.",
           "## In class",
           "Groups are small, so we really get to know each other: I learn all about them and they learn about me. The students also bond, trust and respect one another. That's why shyness usually stays outside the classroom. I love watching them go from their first “Hello!” to really speaking.",
-          "More and more, I make my own materials. Spud, Eggy, Minty and Berry were born that way: I needed pictures to explain each irregular verb to my teenage students. Little by little they're finding their way into games and activities for all ages.",
+          "More and more, I make my own materials. Spud, Wobbly, Drizzle and Berry were born that way: I needed pictures to explain each irregular verb to my teenage students. Little by little they're finding their way into games and activities for all ages.",
           "## With families",
           "We talk often, and you can see day to day what we're working on. If we don't see each other much, I write a short report or we meet whenever you need.",
         ],
@@ -615,7 +615,7 @@ export const T = {
           ['Website owner', 'Name: Sheila Soria Caudet. Tax ID (NIF): 47818351V. Address: Carrer Catalunya 12, 08458 Sant Pere de Vilamajor (Barcelona), Spain. Email: contact.eyup@gmail.com. Phone: +34 611 002 210.'],
           ['Activity', 'English classes for children and teenagers in Sant Pere de Vilamajor and nearby towns.'],
           ['Terms of use', 'This website is for information. Visitors agree to use it properly and lawfully.'],
-          ['Intellectual property', 'The texts, illustrations, characters (Eggy, Minty, Spud and Berry) and logo belong to Ey up! From Hello to Fluent. They may not be reproduced without permission.'],
+          ['Intellectual property', 'The texts, illustrations, characters (Wobbly, Drizzle, Spud and Berry) and logo belong to Ey up! From Hello to Fluent. They may not be reproduced without permission.'],
           ['External links', 'The WhatsApp buttons lead to an external service (WhatsApp), with its own terms.'],
           ['Applicable law', 'This notice is governed by Spanish law (Law 34/2002, LSSI).'],
         ],

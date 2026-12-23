@@ -27,7 +27,7 @@ Prioritats si hi ha conflicte: 1) veracitat i utilitat, 2) conversió, 3) SEO, 4
 
 ## Marca Ey up!
 
-Referència completa: **«Manual de marca Ey up!»** i **«Bíblia de personatges Ey up! · v1»**, a la carpeta de Google Drive **Ey up! Marca** (subcarpetes `Logo` i `Personatges/Spud|Minty|Eggy|Berry`, amb 8 postures per personatge). A la web, Eggy es diu **Wobbly** i Minty es diu **Drizzle** (les carpetes del Drive poden conservar els noms antics). Si alguna cosa trenca la coherència de marca, avisa.
+Referència completa: **«Manual de marca Ey up!»** i **«Bíblia de personatges Ey up! · v1»**, a la carpeta de Google Drive **Ey up! Marca** (subcarpetes `Logo` i `Personatges/Spud|Drizzle|Wobbly|Berry`, amb 8 postures per personatge). Si alguna cosa trenca la coherència de marca, avisa.
 
 | Element | Valor |
 |---|---|
@@ -78,7 +78,9 @@ Use the attached image only as a style reference for the line work and the water
 | Spud | taronja | patata ampla, 3 pigues | Babies & toddlers | Spud is big-hearted and always ready to help… even when things go a little bit wrong. |
 | Wobbly | rosa | ou alt | Infants | Wobbly is tall and curious and always the first to put a hand up, but secretly worries about getting it wrong. |
 | Drizzle | verd | gota alta | Adolescents | Drizzle is calm and cool, always has a song ready… and is usually a little bit late. |
-| Berry | blau | rodona irregular, la més petita | Casals i tallers | Berry is small and super quick, never says no to a game… and really, really hates losing. |
+| Berry | blau | rodona irregular, la més petita | Casals i tallers | Berry is small, quick and cheeky, never says no to a game… and will try any trick to win! |
+
+Gènere (definitiu a la Bíblia): Spud i Drizzle, nois; Wobbly i Berry, noies. Noms antics, que ja no es fan servir: Eggy (ara Wobbly) i Minty (ara Drizzle), descartats per risc de marca registrada.
 
 Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, sense nas, celles ni accessoris.
 
@@ -88,7 +90,7 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 - **Idiomes**: català (`/`), castellà (`/es/`) i anglès (`/en/`), amb hreflang recíproc. 25 pàgines.
 - **Pàgines**: inici, Babies & toddlers, Infants, Adolescents, Casals i tallers, Qui soc, avís legal, privacitat (noindex) i 404.
 - **On són els textos**: `src/data/site.js` (tots els textos i dades dels tres idiomes, personatges a `CHARS`). Plantilla: `src/pages/[...path].astro`. Estils i variables de color: `src/styles/global.css`. Capçalera i metadades: `src/layouts/Base.astro`.
-- **Imatges**: `public/img/` (WebP). Cada imatge substituïda porta un nom nou (vegeu «Regles de les il·lustracions»). Personatges amb fons transparent: `spud.webp`, `minty.webp`, `eggy.webp`, `berry.webp`, `berry-saltant.webp`, `spud-pensant.webp`, `colla-preguntes.webp`. Fotos d'aula a `public/img/fotos/`.
+- **Imatges**: `public/img/` (WebP). Cada imatge substituïda porta un nom nou (vegeu «Regles de les il·lustracions»). Personatges amb fons transparent: `spud.webp`, `drizzle.webp`, `wobbly.webp`, `berry.webp`, `berry-saltant.webp`, `spud-pensant.webp`, `colla-preguntes.webp`. Fotos d'aula a `public/img/fotos/`.
 - **Publicació**: GitHub Pages a **www.eyup.es**. Cada fusió a `main` publica sola (`.github/workflows/deploy.yml`, uns 30 s). GitHub i el navegador guarden les imatges fins a 10 minuts: per veure canvis, Ctrl/Cmd+Shift+R o pestanya privada.
 - **Contacte**: WhatsApp i telèfon 611 002 210, sempre visibles al mòbil. No hi ha formulari.
 - **SEO local**: JSON-LD `EducationalOrganization` amb població i zona de servei (sense adreça pública). Ressenyes sense dades estructurades.
@@ -97,7 +99,7 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 ## Pendents
 
 1. **Botons**: ara són vermells (`--accent: #B8332A`). El manual els vol taronja `#FFD691` amb text blau marí. Proposat i encara sense confirmar.
-2. **Gènere dels personatges**: provisional a la Bíblia (Spud i Drizzle nois, Wobbly i Berry noies). Cal confirmar-ho abans de fer-hi referència.
+2. **Noms dels personatges**: abans de la primera impressió gran, un agent de la propietat industrial n'ha de validar els quatre noms.
 3. **Avís legal i privacitat**: falten nom, NIF i domicili del titular, i la revisió d'un gestor.
 4. **Casals**: dates, edats i places del proper casal.
 5. **Fotos**: foto de la Sheila i fotos de classe amb permís de les famílies.
