@@ -47,7 +47,7 @@ export const IMG = {
   summer: { src: '/img/summer-camp-globus-aigua.webp' },
   tactile: { src: '/img/nadons-activitats-tactils.webp' },
   xmas: { src: '/img/nadal-postals.webp' },
-  songs: { src: '/img/cancons-mans-amunt-blau.webp' },
+  songs: { src: '/img/cancons-mans-amunt-blau-v2.webp' },
   flap: { src: '/img/nadons-conte-solapa.webp' },
 };
 
