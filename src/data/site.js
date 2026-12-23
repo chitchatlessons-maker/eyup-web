@@ -139,7 +139,7 @@ export const T = {
         how: [
           { img: 'origami', alt: '', h: 'Jocs i manualitats', p: "Aprenem jugant, creant i experimentant per entendre l'anglès en situacions reals i properes." },
           { img: 'songs', alt: '', h: 'Cançons i lectura', p: 'La música i les històries ajuden a escoltar, recordar i expressar-se amb naturalitat.' },
-          { img: 'notebook', alt: '', h: 'Homework segons edat', p: "Propostes i lectura a casa adaptades a cada etapa per mantenir el contacte amb l'idioma entre classe i classe." },
+          { img: 'kidsHomework', alt: '', h: 'Homework segons edat', p: "Propostes i lectura a casa adaptades a cada etapa per mantenir el contacte amb l'idioma entre classe i classe." },
         ],
         stepsTitle: 'Com començar', stepsText: 'Us ve de gust provar-ho? Escriviu-me i us explico com funcionen els grups.',
         steps: [
@@ -314,7 +314,7 @@ export const T = {
         how: [
           { img: 'origami', h: 'Juegos y manualidades', p: 'Aprendemos jugando, creando y experimentando para entender el inglés en situaciones reales y cercanas.' },
           { img: 'songs', h: 'Canciones y lectura', p: 'La música y las historias ayudan a escuchar, recordar y expresarse con naturalidad.' },
-          { img: 'notebook', h: 'Homework según la edad', p: 'Propuestas y lectura en casa adaptadas a cada etapa para mantener el contacto con el idioma entre clase y clase.' },
+          { img: 'kidsHomework', h: 'Homework según la edad', p: 'Propuestas y lectura en casa adaptadas a cada etapa para mantener el contacto con el idioma entre clase y clase.' },
         ],
         stepsTitle: 'Cómo empezar', stepsText: '¿Os apetece probarlo? Escribidme y os explico cómo funcionan los grupos.',
         steps: [
@@ -489,7 +489,7 @@ export const T = {
         how: [
           { img: 'origami', h: 'Games and crafts', p: 'We learn by playing, making and trying things out, using English in real, familiar situations.' },
           { img: 'songs', h: 'Songs and reading', p: 'Music and stories help children listen, remember and express themselves naturally.' },
-          { img: 'notebook', h: 'Age-appropriate homework', p: 'Activities and reading at home, suited to each stage, to keep in touch with English between lessons.' },
+          { img: 'kidsHomework', h: 'Age-appropriate homework', p: 'Activities and reading at home, suited to each stage, to keep in touch with English between lessons.' },
         ],
         stepsTitle: 'How to start', stepsText: "Fancy giving it a try? Drop me a message and I'll explain how the groups work.",
         steps: [
