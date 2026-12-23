@@ -43,9 +43,32 @@ Referència completa: **«Manual de marca Ey up!»** i **«Bíblia de personatge
 
 - **Logo**: la bombolla «Ey up!» a tot arreu, sense modificar, mínim 120 px. Sense personatges a sobre.
 - **Web**: fons blanc trencat, seccions alternades amb els pastels, text blau marí, botons taronja `#FFD691` amb text blau marí. Colors plans, sense degradats. Mai text blanc sobre pastel.
-- **Il·lustracions**: un sol estil, el dels personatges. Formes simples i arrodonides, contorn blau marí gruixut, color pla amb textura de paper subtil, fons blanc trencat, sense ombres.
-- **Segona línia visual per a adolescents**: a les pàgines d'Adolescents/Teens es fan servir il·lustracions de línia fina amb taques d'aquarel·la dels colors de la paleta, perquè els personatges hi quedarien massa infantils. És intencionat: no les substitueixis pels personatges. Hi aplica la mateixa paleta i el fons blanc trencat.
-- **Prompt d'imatge**: afegeix sempre «flat colour fill, minimal watercolour texture, thick dark navy outlines, simple rounded shapes, off-white background, no text, no spark lines». Per a personatges, segueix la secció 7 del manual (frase de forma + final obligatori) i adjunta la imatge de referència.
+- **Personatges** (Spud, Minty, Eggy, Berry): formes simples i arrodonides, contorn blau marí gruixut, color pla amb textura de paper subtil, sense ombres. Prompt: afegeix sempre «flat colour fill, minimal watercolour texture, thick dark navy outlines, simple rounded shapes, off-white background, no text, no spark lines», segueix la secció 7 del manual (frase de forma + final obligatori) i adjunta la imatge de referència.
+- **Il·lustracions de les caixes** (Inici, Babies, Infants, Teens, Casals): esbós de llapis i tinta, amb una taca d'aquarel·la. Vegeu «Regles de les il·lustracions» més avall.
+
+### Regles de les il·lustracions
+
+Regles de la Sheila:
+- L'aquarel·la de cada il·lustració va en la tonalitat de la seva caixa, una mica més suau, no el color exacte.
+- L'aquarel·la i el traç han de ser iguals a totes les pàgines.
+- Canvia només la pàgina o la imatge que demana; la resta es queda exactament com està.
+- No repeteixis un alumne d'esquenes en més d'una imatge de la mateixa pàgina.
+- Avisa-la quan el canvi ja es vegi a la web (publicat i comprovat a www.eyup.es).
+
+Criteris de treball nostres (no són de la Sheila, però s'apliquen):
+- Estil: esbós de llapis i tinta blau marí `#32355E`, ombrejat suau, objectes en blanc, una sola taca d'aquarel·la translúcida, fons blanc pur, format 4:3, pocs objectes, sense text. Els personatges mantenen el seu estil i el seu prompt propis.
+- Colors de les caixes: rosa `#FFB5B5`, blau `#D7DAFF`, taronja `#FFD691`, verd `#C5E6A8`.
+- Fons blanc pur (`#FFFFFF`), no blanc trencat: la bústia i altres imatges es fusionen amb el fons amb `mix-blend-mode: multiply`, i amb un altre blanc surt un rectangle.
+- Cada imatge substituïda porta un nom de fitxer nou (p. ex. `-v2`, `-blau`), per la memòria cau.
+- Si un fitxer surt en més d'una pàgina, fes-ne una còpia amb nom nou abans de canviar-lo.
+- Mira el resultat ampliat abans de publicar.
+- A la web s'optimitzen a WebP 520×390 sense tocar-ne els colors.
+
+Prompt base (omple els `{…}`; adjunta una il·lustració ja publicada com a referència d'estil):
+
+```
+Use the attached image only as a style reference for the line work and the watercolour; do not copy its objects or its colour. Hand-drawn pencil and ink sketch of {escena i objectes, pocs i grans}, seen from the front at a three-quarter angle and slightly above. Nothing else. Fine dark navy outlines (#32355E), light pencil hatching for the shadows, objects left white and uncoloured. Behind the drawing, one large, loose, soft, translucent watercolour stain in pale {color} ({hex}, soft and diluted but clearly visible), with irregular wet edges, blooms and gentle tonal variation. No other colours. Few objects, large and easy to read at small size. Centred composition with wide empty margins, plain pure white background, landscape 4:3. No text, no letters, no numbers, no logos, no spark lines, no frame.
+```
 
 ### Personatges
 
@@ -64,7 +87,7 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 - **Idiomes**: català (`/`), castellà (`/es/`) i anglès (`/en/`), amb hreflang recíproc. 25 pàgines.
 - **Pàgines**: inici, Babies & toddlers, Infants, Adolescents, Casals i tallers, Qui soc, avís legal, privacitat (noindex) i 404.
 - **On són els textos**: `src/data/site.js` (tots els textos i dades dels tres idiomes, personatges a `CHARS`). Plantilla: `src/pages/[...path].astro`. Estils i variables de color: `src/styles/global.css`. Capçalera i metadades: `src/layouts/Base.astro`.
-- **Imatges**: `public/img/` (WebP). Quan se substitueix una imatge, el fitxer nou ha de portar un nom nou (p. ex. `-v2`) per evitar la memòria cau. Personatges amb fons transparent: `spud.webp`, `minty.webp`, `eggy.webp`, `berry.webp`, `berry-saltant.webp`, `spud-pensant.webp`, `colla-preguntes.webp`. Fotos d'aula a `public/img/fotos/`.
+- **Imatges**: `public/img/` (WebP). Cada imatge substituïda porta un nom nou (vegeu «Regles de les il·lustracions»). Personatges amb fons transparent: `spud.webp`, `minty.webp`, `eggy.webp`, `berry.webp`, `berry-saltant.webp`, `spud-pensant.webp`, `colla-preguntes.webp`. Fotos d'aula a `public/img/fotos/`.
 - **Publicació**: GitHub Pages a **www.eyup.es**. Cada fusió a `main` publica sola (`.github/workflows/deploy.yml`, uns 30 s). GitHub i el navegador guarden les imatges fins a 10 minuts: per veure canvis, Ctrl/Cmd+Shift+R o pestanya privada.
 - **Contacte**: WhatsApp i telèfon 611 002 210, sempre visibles al mòbil. No hi ha formulari.
 - **SEO local**: JSON-LD `EducationalOrganization` amb població i zona de servei (sense adreça pública). Ressenyes sense dades estructurades.
