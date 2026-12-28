@@ -545,6 +545,7 @@ a.more{font-weight:700}
 .reviews blockquote p{font-style:normal}
 .reviews .who{font-weight:700;margin-top:.6rem}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1.4rem}
+.reviews.one{max-width:660px;margin-inline:auto}
 .small{font-size:.9rem;margin-top:1rem}
 .steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin:0 auto 2rem;counter-reset:s;text-align:center}
 .steps li{background:var(--blanc);border-radius:22px;padding:1.4rem;position:relative;counter-increment:s;padding-top:3.4rem}
