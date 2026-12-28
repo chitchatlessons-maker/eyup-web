@@ -103,8 +103,15 @@ export const REVIEWS = [
   { name: 'Mayte', lang: 'ca', text: 'La nostra filla desde que va amb la Sheila, ha tingut una progressio espectacular.' },
   { name: 'Janira', lang: 'ca', text: 'Estem molt contents amb les classes d’anglès! És una gran professional, propera, amable i amb molta paciència amb els nens. Sap motivar-los, fer que gaudeixin aprenent i que agafin confiança amb l’idioma. Les classes són dinàmiques, divertides i adaptades als seus ritmes. Es nota que li agrada la seva feina i que s’implica molt. La recomanem al 100%! 😊' },
 ];
-// Tria ressenyes per nom, en l'ordre en què han de sortir. A les graelles van de dues en dues: aparella textos de llargada semblant.
-export const reviews = (...names) => names.map((n) => REVIEWS.find((r) => r.name === n));
+const pick = (...names) => names.map((n) => REVIEWS.find((r) => r.name === n));
+// Cada ressenya surt en una sola pàgina, i a les d'etapa ha d'encaixar amb l'edat.
+// Babies & toddlers no en té cap fins que n'hi hagi una d'aquesta edat.
+export const REVIEWS_AT = {
+  home: pick('Janira', 'Mayte'),
+  kids: pick('Shiba'),
+  teens: pick('Judith', 'Luisa'),
+  about: pick('Anna'),
+};
 
 const WA_MSG = {
   ca: "Hola Sheila! M'agradaria informació sobre les classes d'Ey up!",
