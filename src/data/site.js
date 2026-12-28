@@ -113,6 +113,12 @@ export const wa = (lang) => `https://wa.me/34611002210?text=${encodeURIComponent
 const PRICE = 45;
 const COURSE = '2026-2027';
 
+// Horari d'atenció (no el de classes). Ha de coincidir amb el del Perfil d'Empresa de Google i amb els textos `hours`.
+export const OFFICE_HOURS = [
+  { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '09:00', closes: '20:00' },
+  { days: ['Friday'], opens: '09:00', closes: '15:30' },
+];
+
 export const T = {
   ca: {
     langName: 'Català', skip: 'Salta al contingut', menu: 'Principal', langNav: 'Idioma',
@@ -122,6 +128,7 @@ export const T = {
     otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes, totes de 5 estrelles a Google.', starsLabel: '5 de 5 estrelles a Google',
     contactTitle: 'Parlem?', contactText: "Cada infant és diferent. Expliqueu-me com és el vostre i buscarem junts on encaixa millor.",
     where: 'Sant Pere de Vilamajor i rodalies',
+    hours: 'Us atenem de dilluns a dijous de 9 a 20 h i divendres de 9 a 15.30 h.',
     charAlt: (n) => `${n}, personatge d'Ey up!`,
     pages: {
       home: {
@@ -300,6 +307,7 @@ export const T = {
     otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos, todas de 5 estrellas en Google.', starsLabel: '5 de 5 estrellas en Google',
     contactTitle: '¿Hablamos?', contactText: 'Cada niño es diferente. Contadme cómo es el vuestro y buscaremos juntos dónde encaja mejor.',
     where: 'Sant Pere de Vilamajor y alrededores',
+    hours: 'Os atendemos de lunes a jueves de 9 a 20 h y viernes de 9 a 15.30 h.',
     charAlt: (n) => `${n}, personaje de Ey up!`,
     pages: {
       home: {
@@ -478,6 +486,7 @@ export const T = {
     otherStages: 'Other ages', reviewsTitle: 'What families say', reviewsNote: 'Real reviews from our students’ families, all 5 stars on Google (originals in Catalan and Spanish).', starsLabel: '5 out of 5 stars on Google',
     contactTitle: 'Shall we talk?', contactText: "Every child is different. Tell me about yours and together we'll find where they fit best.",
     where: 'Sant Pere de Vilamajor and nearby towns',
+    hours: 'Get in touch Monday to Thursday, 9 am to 8 pm, or Friday, 9 am to 3.30 pm.',
     charAlt: (n) => `${n}, an Ey up! character`,
     pages: {
       home: {

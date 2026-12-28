@@ -302,6 +302,7 @@ const ill = (k, c) => c && key === 'teens' ? IMG[k].src.replace('.webp', `-${c}.
       <h2>{p?.contactTitle ?? t.contactTitle}</h2>
       <p class="intro">{p?.contactText ?? t.contactText}</p>
       <a class="btn" href={waUrl} data-track="whatsapp"><WaIcon />{p?.contactBtn ?? t.waShort}</a>
+      <p class="small">{t.hours}</p>
     </div>
   </section>
 )}
