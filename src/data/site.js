@@ -111,6 +111,8 @@ export const wa = (lang) => `https://wa.me/34611002210?text=${encodeURIComponent
 
 // Preu «des de»: la quota més baixa, la de Babies & toddlers. Cal actualitzar-la cada curs, abans de les matrícules.
 const PRICE = 45;
+const ENROL = 25; // matrícula de Babies & toddlers, per curs
+const MATERIAL = 25; // material de Babies & toddlers, per curs
 const COURSE = '2026-2027';
 
 // Horari d'atenció (no el de classes). Ha de coincidir amb el del Perfil d'Empresa de Google i amb els textos `hours`.
@@ -192,7 +194,7 @@ export const T = {
           { img: 'babySing', h: 'Cançons amb gestos', p: 'Ritmes i tornades senzilles per escoltar i moure’s junts.' },
           { img: 'flap', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
         ],
-        facts: ['45 minuts setmanals', 'De 3 a 4 peques d’edats similars', 'L’adult hi participa', 'Horari fix de setembre a juny', `${PRICE} € al mes (curs ${COURSE})`, 'Matrícula i material a part'],
+        facts: ['45 minuts setmanals', 'De 3 a 4 peques d’edats similars', 'L’adult hi participa', 'Horari fix de setembre a juny', `${PRICE} € al mes (curs ${COURSE})`, `+ ${ENROL} € de matrícula i ${MATERIAL} € de material per curs`],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Il·lustració d’una sessió amb nadons: la mestra mostra un conte i els adults participen amb els petits' },
         note: 'L’adult no només acompanya: participa amb el petit, i la seva implicació és el que més el motiva. A cada sessió hi ha cançons, contes i jocs manipulatius.',
       },
@@ -371,7 +373,7 @@ export const T = {
           { img: 'babySing', h: 'Canciones con gestos', p: 'Ritmos y estribillos sencillos para escuchar y moverse juntos.' },
           { img: 'flap', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
         ],
-        facts: ['45 minutos semanales', 'De 3 a 4 peques de edades similares', 'El adulto participa', 'Horario fijo de septiembre a junio', `${PRICE} € al mes (curso ${COURSE})`, 'Matrícula y material aparte'],
+        facts: ['45 minutos semanales', 'De 3 a 4 peques de edades similares', 'El adulto participa', 'Horario fijo de septiembre a junio', `${PRICE} € al mes (curso ${COURSE})`, `+ ${ENROL} € de matrícula y ${MATERIAL} € de material por curso`],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Ilustración de una sesión con bebés: la maestra enseña un cuento y los adultos participan con los pequeños' },
         note: 'El adulto no solo acompaña: participa con el pequeño, y su implicación es lo que más le motiva. En cada sesión hay canciones, cuentos y juegos manipulativos.',
       },
@@ -550,7 +552,7 @@ export const T = {
           { img: 'babySing', h: 'Songs with actions', p: 'Simple rhythms and choruses to listen and move to together.' },
           { img: 'flap', h: 'Short stories', p: 'Little tales with big, interactive pictures, like lift-the-flap books.' },
         ],
-        facts: ['45 minutes a week', '3 to 4 little ones of similar ages', 'Their adult joins in', 'Fixed weekly time, September to June', `€${PRICE} a month (${COURSE} school year)`, 'Enrolment fee and materials not included'],
+        facts: ['45 minutes a week', '3 to 4 little ones of similar ages', 'Their adult joins in', 'Fixed weekly time, September to June', `€${PRICE} a month (${COURSE} school year)`, `+ €${ENROL} enrolment fee and €${MATERIAL} for materials per school year`],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Illustration of a baby session: the teacher shows a story book and the adults join in with their little ones' },
         note: 'The adult doesn’t just come along: they join in with the child, and that involvement is what motivates the child most. Each session has songs, stories and hands-on games.',
       },
