@@ -45,6 +45,7 @@ const jsonld = key === 'home' ? {
   <title>{p.title}</title>
   <meta name="description" content={p.desc}>
   {noindex && <meta name="robots" content="noindex, follow">}
+  {url === SITE + '/' && <meta name="google-site-verification" content="IQo8oIMLDCgkVWT44018vcryIK04T9KMXVnF5EkG0xM">}
   <link rel="canonical" href={url}>
   {!noindex && LANGS.map((l) => <link rel="alternate" hreflang={l} href={SITE + ROUTES[l][key]}>)}
   {!noindex && <link rel="alternate" hreflang="x-default" href={SITE + ROUTES.ca[key]}>}
