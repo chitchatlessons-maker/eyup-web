@@ -131,7 +131,7 @@ export const T = {
         lead: "Un espai on l'anglès forma part del joc des d'1 any fins a l'adolescència, en grups petits i al ritme de cada alumne.",
         quote: 'Creiem que els nens, les nenes i els joves aprenen millor quan estan implicats, curiosos i gaudint del que fan, sense pressió.',
         stagesTitle: 'Qui ve a classe?',
-        priceNote: `Des de ${PRICE} € al mes (Babies & toddlers). Matrícula i material a part.`,
+        priceNote: `Babies & toddlers, des de ${PRICE} €/mes + matrícula i material`,
         towns: 'Venen famílies de Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera i Cànoves i Samalús.',
         whyTitle: 'Per què Ey up!',
         why: [
@@ -308,7 +308,7 @@ export const T = {
         lead: 'Un espacio donde el inglés forma parte del juego desde 1 año hasta la adolescencia, en grupos pequeños y al ritmo de cada alumno.',
         quote: 'Creemos que niños, niñas y jóvenes aprenden mejor cuando se implican, sienten curiosidad y disfrutan de lo que hacen, sin presión.',
         stagesTitle: '¿Quién viene a clase?',
-        priceNote: `Desde ${PRICE} € al mes (Babies & toddlers). Matrícula y material aparte.`,
+        priceNote: `Babies & toddlers, desde ${PRICE} €/mes + matrícula y material`,
         towns: 'Vienen familias de Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera y Cànoves i Samalús.',
         whyTitle: '¿Por qué Ey up!?',
         why: [
@@ -485,7 +485,7 @@ export const T = {
         lead: 'A place where English is part of the fun, from age 1 to the teenage years, in small groups and at each child’s own pace.',
         quote: 'We believe children and teenagers learn best when they’re fully engaged, curious and enjoying what they do, with no pressure.',
         stagesTitle: 'Who comes to class?',
-        priceNote: `From €${PRICE} a month (Babies & toddlers). Enrolment fee and materials not included.`,
+        priceNote: `Babies & toddlers, from €${PRICE}/month + enrolment fee and materials`,
         towns: 'Families come from Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera and Cànoves i Samalús.',
         whyTitle: 'Why Ey up!?',
         why: [
