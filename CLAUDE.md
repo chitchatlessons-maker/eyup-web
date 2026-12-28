@@ -102,7 +102,7 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 
 1. **Botons**: ara són vermells (`--accent: #B8332A`). El manual els vol taronja `#FFD691` amb text blau marí. Proposat i encara sense confirmar.
 2. **Noms dels personatges**: abans de la primera impressió gran, un agent de la propietat industrial n'ha de validar els quatre noms.
-3. **Avís legal i privacitat**: falten nom, NIF i domicili del titular, i la revisió d'un gestor.
+3. **Avís legal i privacitat**: falta la revisió d'un gestor.
 4. **Casals**: dates, edats i places del proper casal.
 5. **Fotos**: foto de la Sheila i fotos de classe amb permís de les famílies.
 6. **Mesura**: els botons de WhatsApp i trucada tenen `data-track`. Falta triar una analítica sense galetes.
