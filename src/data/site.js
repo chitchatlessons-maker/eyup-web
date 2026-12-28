@@ -109,6 +109,10 @@ const WA_MSG = {
 };
 export const wa = (lang) => `https://wa.me/34611002210?text=${encodeURIComponent(WA_MSG[lang])}`;
 
+// Preu «des de»: la quota més baixa, la de Babies & toddlers. Cal actualitzar-la cada curs, abans de les matrícules.
+const PRICE = 45;
+const COURSE = '2026-2027';
+
 export const T = {
   ca: {
     langName: 'Català', skip: 'Salta al contingut', menu: 'Principal', langNav: 'Idioma',
@@ -127,6 +131,8 @@ export const T = {
         lead: "Un espai on l'anglès forma part del joc des d'1 any fins a l'adolescència, en grups petits i al ritme de cada alumne.",
         quote: 'Creiem que els nens, les nenes i els joves aprenen millor quan estan implicats, curiosos i gaudint del que fan, sense pressió.',
         stagesTitle: 'Qui ve a classe?',
+        priceNote: `Babies & toddlers, des de ${PRICE} €/mes + matrícula i material`,
+        timesNote: 'Classes de dilluns a dijous, de 15 a 20 h, en diferents grups',
         towns: 'Venen famílies de Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera i Cànoves i Samalús.',
         whyTitle: 'Per què Ey up!',
         why: [
@@ -158,9 +164,10 @@ export const T = {
           ['Quants alumnes hi ha per grup?', "De 3 a 6 alumnes a partir de 3 anys. A Babies & toddlers, de 3 a 4 peques, cadascun acompanyat del seu adult."],
           ['Quant duren les sessions?', "Babies & toddlers: 45 minuts setmanals. Kids (de 3 anys a 6è de primària): 1 hora setmanal. Teens (des de 1r d'ESO): 1 hora i mitja setmanal."],
           ['Quan és el curs i com es paga?', 'De setembre a juny, segons el calendari escolar, amb horari fix setmanal. El pagament és mensual o trimestral per avançat.'],
-          ['Com puc saber horaris, places i quotes?', `Escriviu-nos per WhatsApp al 611 002 210 o a ${'contact.eyup@gmail.com'}. Busquem junts l'horari que us va bé i us expliquem les quotes.`],
+          ['Quant costen les classes?', `Des de ${PRICE} € al mes, que és la quota de Babies & toddlers (45 minuts setmanals). La matrícula i el material es paguen a part. Kids i Teens tenen una quota diferent: escriviu-nos i us direm la del vostre grup.`],
+          ['Quins horaris hi ha i com sé si queden places?', `Les classes són de dilluns a dijous, de 15 a 20 h, en diferents grups. Escriviu-nos per WhatsApp al 611 002 210 o a ${'contact.eyup@gmail.com'}. Busquem junts l'horari que us va bé.`],
           ['I si algun dia no pot venir?', "Les sessions a les quals l'alumne no pugui assistir no són recuperables ni reemborsables."],
-          ['Hi ha classe de prova?', 'De tant en tant fem sessions de prova. Escriviu-nos i us direm quan és la propera.'],
+          ['Hi ha classe de prova?', 'Sí! Veniu a conèixer-nos un dia, sense cap cost: farem jocs i activitats perquè vegeu com són les classes. Escriviu-nos i quedem.'],
           ['Es pot començar a mig curs?', 'Sí. La matrícula és oberta tot l’any, així que podeu començar quan hi hagi plaça.'],
           ['On es fan les classes?', 'En una aula de Sant Pere de Vilamajor. L’adreça exacta us la donem quan contacteu.'],
           ['Per a qui no és Ey up!?', "Si busqueu un aprenentatge centrat a memoritzar regles i omplir fitxes, només aprovar exàmens o classes soltes sense continuïtat, probablement no som el que busqueu."],
@@ -178,7 +185,7 @@ export const T = {
           { img: 'babySing', h: 'Cançons amb gestos', p: 'Ritmes i tornades senzilles per escoltar i moure’s junts.' },
           { img: 'flap', h: 'Contes curts', p: 'Històries breus amb dibuixos grans i interactius, com els «lift the flap».' },
         ],
-        facts: ['45 minuts setmanals', 'De 3 a 4 peques d’edats similars', 'L’adult hi participa', 'Horari fix de setembre a juny'],
+        facts: ['45 minuts setmanals', 'De 3 a 4 peques d’edats similars', 'L’adult hi participa', 'Horari fix de setembre a juny', `${PRICE} € al mes (curs ${COURSE})`, 'Matrícula i material a part'],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Il·lustració d’una sessió amb nadons: la mestra mostra un conte i els adults participen amb els petits' },
         note: 'L’adult no només acompanya: participa amb el petit, i la seva implicació és el que més el motiva. A cada sessió hi ha cançons, contes i jocs manipulatius.',
       },
@@ -302,6 +309,8 @@ export const T = {
         lead: 'Un espacio donde el inglés forma parte del juego desde 1 año hasta la adolescencia, en grupos pequeños y al ritmo de cada alumno.',
         quote: 'Creemos que niños, niñas y jóvenes aprenden mejor cuando se implican, sienten curiosidad y disfrutan de lo que hacen, sin presión.',
         stagesTitle: '¿Quién viene a clase?',
+        priceNote: `Babies & toddlers, desde ${PRICE} €/mes + matrícula y material`,
+        timesNote: 'Clases de lunes a jueves, de 15 a 20 h, en diferentes grupos',
         towns: 'Vienen familias de Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera y Cànoves i Samalús.',
         whyTitle: '¿Por qué Ey up!?',
         why: [
@@ -333,9 +342,10 @@ export const T = {
           ['¿Cuántos alumnos hay por grupo?', 'De 3 a 6 alumnos a partir de 3 años. En Babies & toddlers, de 3 a 4, cada uno acompañado de su adulto.'],
           ['¿Cuánto duran las sesiones?', 'Babies & toddlers: 45 minutos semanales. Kids (de 3 años a 6º de primaria): 1 hora semanal. Teens (desde 1º de ESO): 1 hora y media semanal.'],
           ['¿Cuándo es el curso y cómo se paga?', 'De septiembre a junio, según el calendario escolar, con horario fijo semanal. El pago es mensual o trimestral por adelantado.'],
-          ['¿Cómo sé horarios, plazas y cuotas?', 'Escribidnos por WhatsApp al 611 002 210 o a contact.eyup@gmail.com. Buscamos juntos el horario que os va bien y os explicamos las cuotas.'],
+          ['¿Cuánto cuestan las clases?', `Desde ${PRICE} € al mes, que es la cuota de Babies & toddlers (45 minutos semanales). La matrícula y el material se pagan aparte. Kids y Teens tienen una cuota diferente: escribidnos y os diremos la de vuestro grupo.`],
+          ['¿Qué horarios hay y cómo sé si quedan plazas?', 'Las clases son de lunes a jueves, de 15 a 20 h, en diferentes grupos. Escribidnos por WhatsApp al 611 002 210 o a contact.eyup@gmail.com. Buscamos juntos el horario que os va bien.'],
           ['¿Y si algún día no puede venir?', 'Las sesiones a las que el alumno no pueda asistir no son recuperables ni reembolsables.'],
-          ['¿Hay clase de prueba?', 'De vez en cuando hacemos sesiones de prueba. Escribidnos y os diremos cuándo es la próxima.'],
+          ['¿Hay clase de prueba?', '¡Sí! Venid un día a conocernos, sin coste: haremos juegos y actividades para que veáis cómo son las clases. Escribidnos y quedamos.'],
           ['¿Se puede empezar a mitad de curso?', 'Sí. La matrícula está abierta todo el año, así que podéis empezar en cuanto haya plaza.'],
           ['¿Dónde son las clases?', 'En un aula de Sant Pere de Vilamajor. La dirección exacta os la damos cuando contactáis.'],
           ['¿Para quién no es Ey up!?', 'Si buscáis memorizar reglas y rellenar fichas, solo aprobar exámenes o clases sueltas sin continuidad, probablemente no somos lo que buscáis.'],
@@ -353,7 +363,7 @@ export const T = {
           { img: 'babySing', h: 'Canciones con gestos', p: 'Ritmos y estribillos sencillos para escuchar y moverse juntos.' },
           { img: 'flap', h: 'Cuentos cortos', p: 'Historias breves con dibujos grandes e interactivos, como los «lift the flap».' },
         ],
-        facts: ['45 minutos semanales', 'De 3 a 4 peques de edades similares', 'El adulto participa', 'Horario fijo de septiembre a junio'],
+        facts: ['45 minutos semanales', 'De 3 a 4 peques de edades similares', 'El adulto participa', 'Horario fijo de septiembre a junio', `${PRICE} € al mes (curso ${COURSE})`, 'Matrícula y material aparte'],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Ilustración de una sesión con bebés: la maestra enseña un cuento y los adultos participan con los pequeños' },
         note: 'El adulto no solo acompaña: participa con el pequeño, y su implicación es lo que más le motiva. En cada sesión hay canciones, cuentos y juegos manipulativos.',
       },
@@ -477,6 +487,8 @@ export const T = {
         lead: 'A place where English is part of the fun, from age 1 to the teenage years, in small groups and at each child’s own pace.',
         quote: 'We believe children and teenagers learn best when they’re fully engaged, curious and enjoying what they do, with no pressure.',
         stagesTitle: 'Who comes to class?',
+        priceNote: `Babies & toddlers, from €${PRICE}/month + enrolment fee and materials`,
+        timesNote: 'Classes Monday to Thursday, 3 pm to 8 pm, in different groups',
         towns: 'Families come from Sant Pere de Vilamajor, Sant Antoni de Vilamajor, Cardedeu, Llinars del Vallès, Santa Maria de Palautordera, Sant Esteve de Palautordera and Cànoves i Samalús.',
         whyTitle: 'Why Ey up!?',
         why: [
@@ -508,9 +520,10 @@ export const T = {
           ['How many students per group?', '3 to 6 students per group from age 3. In Babies & toddlers, 3 to 4, each with their adult.'],
           ['How long are the sessions?', 'Babies & toddlers: 45 minutes a week. Kids (ages 3 to 12): 1 hour a week. Teens (from Year 1 of ESO): 1 hour and a half a week.'],
           ['When is the course and how do I pay?', 'From September to June, following the school calendar, with a fixed weekly time. Payment is monthly or quarterly in advance.'],
-          ['How can I find out times, places and fees?', 'Message us on WhatsApp on +34 611 002 210 or email contact.eyup@gmail.com. Together we’ll find a time that suits you and explain the fees.'],
+          ['How much are the classes?', `From €${PRICE} a month, which is the Babies & toddlers fee (45 minutes a week). The enrolment fee and materials are paid separately. Kids and Teens have a different fee: message us and we’ll tell you the one for your group.`],
+          ['What times are the classes, and how do I know if there are places?', 'Classes run from Monday to Thursday, between 3 pm and 8 pm, in different groups. Message us on WhatsApp on +34 611 002 210 or email contact.eyup@gmail.com. Together we’ll find a time that suits you.'],
           ['What if my child misses a class?', 'Missed sessions cannot be made up or refunded.'],
-          ['Is there a trial lesson?', 'We run trial sessions from time to time. Drop us a line and we’ll tell you when the next one is.'],
+          ['Is there a trial lesson?', 'Yes! Come and meet us one day, free of charge: we’ll do games and activities so you can see what our classes are like. Drop us a line and we’ll find a day.'],
           ['Can we join mid-year?', 'Yes. Enrolment is open all year, so you can start whenever there’s a place.'],
           ['Where are the lessons?', 'In a classroom in Sant Pere de Vilamajor. We share the exact address when you get in touch.'],
           ['Who is Ey up! not for?', "If you're looking for learning based on memorising rules and filling in worksheets, just passing exams, or one-off classes with no continuity, we're probably not the right fit."],
@@ -528,7 +541,7 @@ export const T = {
           { img: 'babySing', h: 'Songs with actions', p: 'Simple rhythms and choruses to listen and move to together.' },
           { img: 'flap', h: 'Short stories', p: 'Little tales with big, interactive pictures, like lift-the-flap books.' },
         ],
-        facts: ['45 minutes a week', '3 to 4 little ones of similar ages', 'Their adult joins in', 'Fixed weekly time, September to June'],
+        facts: ['45 minutes a week', '3 to 4 little ones of similar ages', 'Their adult joins in', 'Fixed weekly time, September to June', `€${PRICE} a month (${COURSE} school year)`, 'Enrolment fee and materials not included'],
         noteImg: { src: '/img/nadons-sessio-familia.webp', alt: 'Illustration of a baby session: the teacher shows a story book and the adults join in with their little ones' },
         note: 'The adult doesn’t just come along: they join in with the child, and that involvement is what motivates the child most. Each session has songs, stories and hands-on games.',
       },
