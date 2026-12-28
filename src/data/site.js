@@ -100,6 +100,8 @@ export const REVIEWS = [
   { name: 'Judith', lang: 'es', text: 'Excelente profesora. Clases amenas y dinámicas. Mi hijo de 13 años va encantado a sus clases, se nota que tiene vocación. Prepara muy bien cada sesión. Totalmente recomendable.' },
   { name: 'Shiba', lang: 'ca', text: "La nostra experiència amb la Sheila és fantàstica: la meva filla hi va molt contenta i està aprenent molt. Penso que posa una quantitat de deures adequada, i el fet de fer-li llegir contes en anglès l'està ajudant molt! Nosaltres la recomanem!" },
   { name: 'Luisa', lang: 'es', text: 'Mi hijo no quería ir a academias, se aburría, se inventaba excusas para no asistir el día que tocaba; en cambio, con Sheila está contento, motivado y hace sus "homeworks" con interés. 100% recomiendo su academia.' },
+  { name: 'Mayte', lang: 'ca', text: 'La nostra filla desde que va amb la Sheila, ha tingut una progressio espectacular.' },
+  { name: 'Janira', lang: 'ca', text: 'Estem molt contents amb les classes d’anglès! És una gran professional, propera, amable i amb molta paciència amb els nens. Sap motivar-los, fer que gaudeixin aprenent i que agafin confiança amb l’idioma. Les classes són dinàmiques, divertides i adaptades als seus ritmes. Es nota que li agrada la seva feina i que s’implica molt. La recomanem al 100%! 😊' },
 ];
 
 const WA_MSG = {
