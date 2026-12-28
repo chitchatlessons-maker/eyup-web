@@ -87,8 +87,8 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 ## Estat de la web
 
 - **Tecnologia**: Astro 5, estàtica. `npm run dev` (local), `npm run build` (genera `dist/`).
-- **Idiomes**: català (`/`), castellà (`/es/`) i anglès (`/en/`), amb hreflang recíproc. 25 pàgines.
-- **Pàgines**: inici, Babies & toddlers, Infants, Adolescents, Casals i tallers, Qui soc, avís legal, privacitat (noindex) i 404.
+- **Idiomes**: català (`/`), castellà (`/es/`) i anglès (`/en/`), amb hreflang recíproc. 28 pàgines.
+- **Pàgines**: inici, Babies & toddlers, Infants, Adolescents, Casals i tallers, Qui soc, avís legal, privacitat (noindex), àudios (noindex) i 404.
 - **On són els textos**: `src/data/site.js` (tots els textos i dades dels tres idiomes, personatges a `CHARS`). Plantilla: `src/pages/[...path].astro`. Estils i variables de color: `src/styles/global.css`. Capçalera i metadades: `src/layouts/Base.astro`.
 - **Imatges**: `public/img/` (WebP). Cada imatge substituïda porta un nom nou (vegeu «Regles de les il·lustracions»). Personatges amb fons transparent: `spud.webp`, `drizzle.webp`, `wobbly.webp`, `berry.webp`, `berry-saltant.webp`, `spud-pensant.webp`, `colla-preguntes.webp`. Fotos d'aula a `public/img/fotos/`.
 - **Publicació**: GitHub Pages a **www.eyup.es**. Cada fusió a `main` publica sola (`.github/workflows/deploy.yml`, uns 30 s). GitHub i el navegador guarden les imatges fins a 10 minuts: per veure canvis, Ctrl/Cmd+Shift+R o pestanya privada.
@@ -97,6 +97,13 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 - **Horaris**: classes, de dilluns a dijous de 15 a 20 h (inici). Atenció, de dilluns a dijous de 9 a 20 h i divendres de 9 a 15.30 h (secció de contacte i `OFFICE_HOURS`); ha de coincidir amb el Perfil d'Empresa de Google.
 - **SEO local**: JSON-LD `EducationalOrganization` amb població i zona de servei (sense adreça pública). Ressenyes sense dades estructurades.
 - **Galetes**: cap, per això no hi ha bàner. Si s'afegeix analítica, ha de ser sense galetes o amb consentiment previ.
+
+### Àudios
+
+- **Pàgina**: `/audio` (`/es/audio` i `/en/audio`), amb la història del mes per escoltar a casa. S'hi arriba amb el codi QR de les fitxes de homework i des del peu de pàgina. És fora de Google, però pública per a qui tingui l'enllaç.
+- **L'adreça `www.eyup.es/audio` no es pot canviar mai**: és la del codi QR imprès. Per això els MP3 van a `public/audios/` i no a `public/audio/`, que hi xocaria.
+- **Història nova**: escolta la gravació sencera (només la veu de la Sheila, cap nom d'alumne), converteix-la amb la comanda de sota, que també n'esborra les metadades (el mòbil hi pot desar la ubicació), i afegeix-la a dalt de tot de `STORIES` (`src/data/site.js`). Cada gravació porta un nom de fitxer nou.
+- `ffmpeg -i gravacio.m4a -map 0:a:0 -map_metadata -1 -ac 1 -af loudnorm=I=-16:TP=-1.5 -ar 44100 -b:a 96k public/audios/2027-01-titol.mp3`
 
 ## Pendents
 

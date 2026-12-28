@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import PhotoStrip from '../components/PhotoStrip.astro';
 import WaIcon from '../components/WaIcon.astro';
 import Stars from '../components/Stars.astro';
-import { ROUTES, T, CHARS, IMG, REVIEWS_AT, PHONE, PHONE_TXT, EMAIL, wa } from '../data/site.js';
+import Story from '../components/Story.astro';
+import { ROUTES, T, CHARS, IMG, REVIEWS_AT, STORIES, PHONE, PHONE_TXT, EMAIL, wa } from '../data/site.js';
 
 export function getStaticPaths() {
   const out = [];
@@ -26,6 +27,8 @@ const waUrl = wa(lang);
 const md = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 const stageKeys = ['babies', 'kids', 'teens'];
 const isStage = stageKeys.includes(key);
+const nowStories = STORIES.filter((x) => x.month === STORIES[0].month);
+const olderStories = STORIES.slice(nowStories.length);
 const charName = (c) => c[0].toUpperCase() + c.slice(1);
 // Només a Teens: il·lustració amb la taca del color de la seva targeta (r, b, t)
 const ill = (k, c) => c && key === 'teens' ? IMG[k].src.replace('.webp', `-${c}.webp`) : IMG[k].src;
@@ -278,6 +281,30 @@ const ill = (k, c) => c && key === 'teens' ? IMG[k].src.replace('.webp', `-${c}.
   </>
 )}
 
+{key === 'audio' && (
+  <>
+    <section class="hero c tear">
+      <div class="wrap">
+        <img class="hero-char small" src="/img/drizzle-llegint.webp" alt={t.charAlt('Drizzle')} width="310" height="480" fetchpriority="high">
+        <h1>{p.h1}</h1>
+        {nowStories.length > 0 && <p class="lead">{p.lead}</p>}
+        {nowStories.length > 0
+          ? nowStories.map((s) => <Story lang={lang} story={s} big />)
+          : <p class="lead">{p.soon}</p>}
+      </div>
+    </section>
+    {olderStories.length > 0 && (
+      <section class="c">
+        <div class="wrap">
+          <h2>{p.olderTitle}</h2>
+          <div class="stories">{olderStories.map((s) => <Story lang={lang} story={s} />)}</div>
+        </div>
+      </section>
+    )}
+    {STORIES.length > 0 && <script is:inline src="/js/audio.js" defer></script>}
+  </>
+)}
+
 {(key === 'legal' || key === 'privacy') && (
   <section>
     <div class="wrap prose">
@@ -288,7 +315,7 @@ const ill = (k, c) => c && key === 'teens' ? IMG[k].src.replace('.webp', `-${c}.
   </section>
 )}
 
-{key !== 'legal' && key !== 'privacy' && (
+{!['legal', 'privacy', 'audio'].includes(key) && (
   <section class="contact c">
     <div class="wrap">
       <img class="illo" src={ill('postbox')} alt="" width="520" height="390" loading="lazy">

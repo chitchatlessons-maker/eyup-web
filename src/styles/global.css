@@ -595,3 +595,19 @@ a.more{font-weight:700}
 /* Estrelles de les ressenyes: taronja del logo amb contorn blau marí */
 .stars{display:flex;gap:.15rem;margin:0 0 .6rem}
 .stars svg{fill:var(--logo);stroke:var(--fosc);stroke-width:1.6;stroke-linejoin:round}
+
+/* Pàgina d'àudios: el personatge és petit perquè el botó es vegi sense baixar */
+.hero-char.small{width:clamp(76px,18vw,130px);margin:0 auto .6rem}
+.story{background:var(--blanc);border:2px solid rgba(50,53,94,.12);border-radius:28px 28px 28px 6px;padding:1.6rem 1.2rem;max-width:520px;margin:0 auto 1.4rem}
+.story-month{font-weight:600}
+.story-month::first-letter{text-transform:uppercase}
+.story .btn{border:0;font-family:inherit;cursor:pointer}
+.story h2,.story h3{margin:.2rem 0 1.1rem}
+.story h3{font-size:1.4rem}
+.story [hidden]{display:none}
+.story.big .btn{width:100%;font-size:1.3rem;min-height:84px}
+.story .btn svg{width:1.5em;height:1.5em}
+.story .i-pause,.story.playing .i-play{display:none}
+.story.playing .i-pause{display:inline}
+.story audio{display:block;width:100%;margin-top:1.1rem}
+.story-error:not(:empty){margin-top:.8rem;font-weight:600}
