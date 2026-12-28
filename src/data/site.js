@@ -9,12 +9,21 @@ export const BRAND = 'Ey up! From Hello to Fluent';
 export const LANGS = ['ca', 'es', 'en'];
 
 export const ROUTES = {
-  ca: { home: '/', babies: '/babies-toddlers.html', kids: '/infants.html', teens: '/adolescents.html', camps: '/casals-i-tallers.html', about: '/qui-soc.html', legal: '/avis-legal.html', privacy: '/privacitat.html' },
-  es: { home: '/es/', babies: '/es/bebes.html', kids: '/es/ninos.html', teens: '/es/adolescentes.html', camps: '/es/casales-y-talleres.html', about: '/es/quien-soy.html', legal: '/es/aviso-legal.html', privacy: '/es/privacidad.html' },
-  en: { home: '/en/', babies: '/en/babies-toddlers.html', kids: '/en/kids.html', teens: '/en/teens.html', camps: '/en/camps-and-workshops.html', about: '/en/about.html', legal: '/en/legal-notice.html', privacy: '/en/privacy.html' },
+  ca: { home: '/', babies: '/babies-toddlers.html', kids: '/infants.html', teens: '/adolescents.html', camps: '/casals-i-tallers.html', about: '/qui-soc.html', legal: '/avis-legal.html', privacy: '/privacitat.html', audio: '/audio.html' },
+  es: { home: '/es/', babies: '/es/bebes.html', kids: '/es/ninos.html', teens: '/es/adolescentes.html', camps: '/es/casales-y-talleres.html', about: '/es/quien-soy.html', legal: '/es/aviso-legal.html', privacy: '/es/privacidad.html', audio: '/es/audio.html' },
+  en: { home: '/en/', babies: '/en/babies-toddlers.html', kids: '/en/kids.html', teens: '/en/teens.html', camps: '/en/camps-and-workshops.html', about: '/en/about.html', legal: '/en/legal-notice.html', privacy: '/en/privacy.html', audio: '/en/audio.html' },
 };
 
-export const NOINDEX = ['legal', 'privacy'];
+// L'adreça /audio és la del codi QR imprès a les fitxes de homework: no s'ha de canviar mai.
+export const NOINDEX = ['legal', 'privacy', 'audio'];
+
+// Històries per escoltar a casa, de la més nova a la més antiga.
+// Les del mes més recent surten en gran; les altres, a «Històries d'altres mesos».
+// Cada història nova va a dalt de tot, amb el fitxer a public/audios/ (com preparar-lo: CLAUDE.md, «Àudios»):
+//   { month: '2027-01', title: 'Títol en anglès', file: '2027-01-titol.mp3' },
+// Si algun mes hi ha més d'una història, s'hi pot afegir per a qui és: level: { ca: '…', es: '…', en: '…' }
+// Sense cap història, la pàgina diu que arribarà aviat.
+export const STORIES = [];
 
 export const TOWNS = ['Sant Pere de Vilamajor', 'Sant Antoni de Vilamajor', 'Cardedeu', 'Llinars del Vallès', 'Santa Maria de Palautordera', 'Sant Esteve de Palautordera', 'Cànoves i Samalús'];
 
@@ -137,7 +146,7 @@ export const T = {
     langName: 'Català', skip: 'Salta al contingut', menu: 'Principal', langNav: 'Idioma',
     nav: { home: 'Inici', babies: 'Babies & toddlers', kids: 'Kids', teens: 'Teens', camps: 'Casals i tallers', about: 'Qui soc' },
     waBtn: 'Parlem', waShort: 'Envieu-nos un missatge', stepsBtn: 'Fem el primer pas', waAria: 'Escriviu-nos per WhatsApp', callAria: 'Truqueu al',
-    footerLegal: 'Avís legal', footerPrivacy: 'Privacitat',
+    footerLegal: 'Avís legal', footerPrivacy: 'Privacitat', footerAudio: "Àudios",
     otherStages: 'Altres etapes', reviewsTitle: 'Què en diuen les famílies', reviewsNote: 'Opinions reals de famílies d\'alumnes, totes de 5 estrelles a Google.', starsLabel: '5 de 5 estrelles a Google',
     contactTitle: 'Parlem?', contactText: "Cada infant és diferent. Expliqueu-me com és el vostre i buscarem junts on encaixa millor.",
     where: 'Sant Pere de Vilamajor i rodalies',
@@ -309,6 +318,12 @@ export const T = {
           ['Galetes', 'Aquest web no fa servir galetes ni eines d’analítica, i les tipografies són al mateix servidor.'],
         ],
       },
+      audio: {
+        title: "La història del mes | Ey up!", desc: "Escolteu a casa la història en anglès del mes, amb la veu de la Sheila. Només cal prémer el botó.", h1: "La història del mes",
+        lead: "Premeu el botó i escolteu-la junts. Una estona cada setmana ja és molt!",
+        play: "Escolta la història", pause: "Pausa", soon: "La primera història arribarà aviat.",
+        olderTitle: "Històries d'altres mesos", error: "No s'ha pogut carregar l'àudio. Comproveu la connexió i torneu-ho a provar.",
+      },
     },
   },
 
@@ -316,7 +331,7 @@ export const T = {
     langName: 'Castellano', skip: 'Saltar al contenido', menu: 'Principal', langNav: 'Idioma',
     nav: { home: 'Inicio', babies: 'Babies & toddlers', kids: 'Kids', teens: 'Teens', camps: 'Casales y talleres', about: 'Quién soy' },
     waBtn: 'Hablemos', waShort: 'Enviadnos un mensaje', stepsBtn: 'Demos el primer paso', waAria: 'Escribidnos por WhatsApp', callAria: 'Llamad al',
-    footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad',
+    footerLegal: 'Aviso legal', footerPrivacy: 'Privacidad', footerAudio: "Audios",
     otherStages: 'Otras etapas', reviewsTitle: 'Qué dicen las familias', reviewsNote: 'Opiniones reales de familias de alumnos, todas de 5 estrellas en Google.', starsLabel: '5 de 5 estrellas en Google',
     contactTitle: '¿Hablamos?', contactText: 'Cada niño es diferente. Contadme cómo es el vuestro y buscaremos juntos dónde encaja mejor.',
     where: 'Sant Pere de Vilamajor y alrededores',
@@ -488,6 +503,12 @@ export const T = {
           ['Cookies', 'Esta web no usa cookies ni herramientas de analítica, y las tipografías están en el mismo servidor.'],
         ],
       },
+      audio: {
+        title: "La historia del mes | Ey up!", desc: "Escuchad en casa la historia en inglés del mes, con la voz de Sheila. Solo hay que pulsar el botón.", h1: "La historia del mes",
+        lead: "Pulsad el botón y escuchadla juntos. ¡Un ratito cada semana ya es mucho!",
+        play: "Escucha la historia", pause: "Pausa", soon: "La primera historia llegará pronto.",
+        olderTitle: "Historias de otros meses", error: "No se ha podido cargar el audio. Comprobad la conexión y volved a intentarlo.",
+      },
     },
   },
 
@@ -495,7 +516,7 @@ export const T = {
     langName: 'English', skip: 'Skip to content', menu: 'Main', langNav: 'Language',
     nav: { home: 'Home', babies: 'Babies & toddlers', kids: 'Kids', teens: 'Teens', camps: 'Camps & workshops', about: 'About me' },
     waBtn: "Let's talk", waShort: 'Send us a message', stepsBtn: 'Take the first step', waAria: 'Message us on WhatsApp', callAria: 'Call',
-    footerLegal: 'Legal notice', footerPrivacy: 'Privacy',
+    footerLegal: 'Legal notice', footerPrivacy: 'Privacy', footerAudio: "Audio stories",
     otherStages: 'Other ages', reviewsTitle: 'What families say', reviewsNote: 'Real reviews from our students’ families, all 5 stars on Google (originals in Catalan and Spanish).', starsLabel: '5 out of 5 stars on Google',
     contactTitle: 'Shall we talk?', contactText: "Every child is different. Tell me about yours and together we'll find where they fit best.",
     where: 'Sant Pere de Vilamajor and nearby towns',
@@ -666,6 +687,12 @@ export const T = {
           ['Your rights', 'You can request access, rectification, erasure, restriction, objection and portability by emailing contact.eyup@gmail.com. You can also complain to the Spanish Data Protection Agency.'],
           ['Cookies', 'This website uses no cookies or analytics tools, and the fonts are hosted on the same server.'],
         ],
+      },
+      audio: {
+        title: "Story of the month | Ey up!", desc: "Listen to this month's English story at home, read by Sheila. Just press the button.", h1: "Story of the month",
+        lead: "Press the button and listen together. A little every week goes a long way!",
+        play: "Listen to the story", pause: "Pause", soon: "The first story is coming soon.",
+        olderTitle: "Stories from other months", error: "The audio could not be loaded. Please check your connection and try again.",
       },
     },
   },

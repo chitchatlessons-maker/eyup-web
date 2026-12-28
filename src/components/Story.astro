@@ -1,0 +1,20 @@
+---
+import { T } from '../data/site.js';
+
+const { lang, story, big = false } = Astro.props;
+const p = T[lang].pages.audio;
+const [y, m] = story.month.split('-').map(Number);
+const month = new Intl.DateTimeFormat({ ca: 'ca-ES', es: 'es-ES', en: 'en-GB' }[lang], { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, 1)));
+const H = big ? 'h2' : 'h3';
+---
+<article class:list={['story', { big }]} data-story>
+  <p class="story-month">{month}{story.level && ` · ${story.level[lang]}`}</p>
+  <H lang="en">{story.title}</H>
+  {/* El botó gran només surt si hi ha JavaScript; sense, queda el reproductor del navegador */}
+  <button class="btn" type="button" data-play data-pause={p.pause} hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z" /><path class="i-pause" d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z" /></svg>
+    <span>{p.play}</span>
+  </button>
+  <audio controls preload="metadata" src={`/audios/${story.file}`} aria-label={story.title}></audio>
+  <p class="story-error" role="alert" data-error={p.error}></p>
+</article>
