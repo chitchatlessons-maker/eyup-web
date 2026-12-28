@@ -93,6 +93,7 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 - **Imatges**: `public/img/` (WebP). Cada imatge substituïda porta un nom nou (vegeu «Regles de les il·lustracions»). Personatges amb fons transparent: `spud.webp`, `drizzle.webp`, `wobbly.webp`, `berry.webp`, `berry-saltant.webp`, `spud-pensant.webp`, `colla-preguntes.webp`. Fotos d'aula a `public/img/fotos/`.
 - **Publicació**: GitHub Pages a **www.eyup.es**. Cada fusió a `main` publica sola (`.github/workflows/deploy.yml`, uns 30 s). GitHub i el navegador guarden les imatges fins a 10 minuts: per veure canvis, Ctrl/Cmd+Shift+R o pestanya privada.
 - **Contacte**: WhatsApp i telèfon 611 002 210, sempre visibles al mòbil. No hi ha formulari.
+- **Tarifes**: grup Babies, 45 €/mes, curs 2026-27, revisar abans de les matrícules. A la web surt com a preu «des de» i es canvia a `PRICE` i `COURSE` (`src/data/site.js`).
 - **SEO local**: JSON-LD `EducationalOrganization` amb població i zona de servei (sense adreça pública). Ressenyes sense dades estructurades.
 - **Galetes**: cap, per això no hi ha bàner. Si s'afegeix analítica, ha de ser sense galetes o amb consentiment previ.
 
