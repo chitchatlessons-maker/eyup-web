@@ -94,6 +94,7 @@ Kit comú: mans de manyopla i peus ovals blau marí, ulls de punt, boca en D, se
 - **Publicació**: GitHub Pages a **www.eyup.es**. Cada fusió a `main` publica sola (`.github/workflows/deploy.yml`, uns 30 s). GitHub i el navegador guarden les imatges fins a 10 minuts: per veure canvis, Ctrl/Cmd+Shift+R o pestanya privada.
 - **Contacte**: WhatsApp i telèfon 611 002 210, sempre visibles al mòbil. No hi ha formulari.
 - **Tarifes**: grup Babies, 45 €/mes, curs 2026-27, revisar abans de les matrícules. A la web surt com a preu «des de» i es canvia a `PRICE` i `COURSE` (`src/data/site.js`).
+- **Horaris**: classes, de dilluns a dijous de 15 a 20 h (inici). Atenció, de dilluns a dijous de 9 a 20 h i divendres de 9 a 15.30 h (secció de contacte i `OFFICE_HOURS`); ha de coincidir amb el Perfil d'Empresa de Google.
 - **SEO local**: JSON-LD `EducationalOrganization` amb població i zona de servei (sense adreça pública). Ressenyes sense dades estructurades.
 - **Galetes**: cap, per això no hi ha bàner. Si s'afegeix analítica, ha de ser sense galetes o amb consentiment previ.
 

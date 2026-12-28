@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, ROUTES, LANGS, T, NOINDEX, PHONE, PHONE_TXT, EMAIL, BRAND, TOWNS, wa } from '../data/site.js';
+import { SITE, ROUTES, LANGS, T, NOINDEX, PHONE, PHONE_TXT, EMAIL, BRAND, TOWNS, OFFICE_HOURS, wa } from '../data/site.js';
 import WaIcon from '../components/WaIcon.astro';
 
 const { lang, key } = Astro.props;
@@ -24,6 +24,14 @@ const jsonld = key === 'home' ? {
   description: p.desc,
   address: { '@type': 'PostalAddress', addressLocality: 'Sant Pere de Vilamajor', addressRegion: 'Barcelona', addressCountry: 'ES' },
   areaServed: TOWNS.map((n) => ({ '@type': 'City', name: n })),
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer service',
+    telephone: PHONE,
+    email: EMAIL,
+    availableLanguage: LANGS,
+    hoursAvailable: OFFICE_HOURS.map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days.map((d) => 'https://schema.org/' + d), opens: h.opens, closes: h.closes })),
+  },
   inLanguage: lang,
 } : null;
 ---
